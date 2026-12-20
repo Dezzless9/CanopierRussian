@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_VehicleShootingAccuracy.label>точность стрельбы</SAN_VehicleShootingAccuracy.label>
+  <SAN_VehicleShootingAccuracy.description>Шанс, что орудие техники не промахнётся, на каждую клетку дальности выстрела.</SAN_VehicleShootingAccuracy.description>
+</LanguageData>

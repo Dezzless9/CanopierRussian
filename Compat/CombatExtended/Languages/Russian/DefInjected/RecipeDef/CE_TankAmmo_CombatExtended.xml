@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MakeSAN_Ammo_45x310mmR_AP.label>сделать 15 бронебойных снарядов 45×310 мм R</MakeSAN_Ammo_45x310mmR_AP.label>
+  <MakeSAN_Ammo_45x310mmR_AP.description>Делает 15 бронебойных снарядов 45×310 мм R.</MakeSAN_Ammo_45x310mmR_AP.description>
+  <MakeSAN_Ammo_45x310mmR_AP.jobString>делает бронебойные снаряды 45×310 мм R.</MakeSAN_Ammo_45x310mmR_AP.jobString>
+  <MakeSAN_Ammo_45x310mmR_HE.label>сделать 15 фугасных снарядов 45×310 мм R</MakeSAN_Ammo_45x310mmR_HE.label>
+  <MakeSAN_Ammo_45x310mmR_HE.description>Делает 15 фугасных снарядов 45×310 мм R.</MakeSAN_Ammo_45x310mmR_HE.description>
+  <MakeSAN_Ammo_45x310mmR_HE.jobString>делает фугасные снаряды 45×310 мм R.</MakeSAN_Ammo_45x310mmR_HE.jobString>
+  <MakeSAN_Ammo_50x419mmR_AP.label>сделать 10 бронебойных снарядов 50×419 мм R</MakeSAN_Ammo_50x419mmR_AP.label>
+  <MakeSAN_Ammo_50x419mmR_AP.description>Делает 10 бронебойных снарядов 50×419 мм R.</MakeSAN_Ammo_50x419mmR_AP.description>
+  <MakeSAN_Ammo_50x419mmR_AP.jobString>делает бронебойные снаряды 50×419 мм R.</MakeSAN_Ammo_50x419mmR_AP.jobString>
+  <MakeSAN_Ammo_50x419mmR_HE.label>сделать 10 фугасных снарядов 50×419 мм R</MakeSAN_Ammo_50x419mmR_HE.label>
+  <MakeSAN_Ammo_50x419mmR_HE.description>Делает 10 фугасных снарядов 50×419 мм R.</MakeSAN_Ammo_50x419mmR_HE.description>
+  <MakeSAN_Ammo_50x419mmR_HE.jobString>делает фугасные снаряды 50×419 мм R.</MakeSAN_Ammo_50x419mmR_HE.jobString>
+  <MakeSAN_Ammo_114mmHowitzer_HEAT.label>сделать 4 кумулятивных снаряда для 114-мм гаубицы</MakeSAN_Ammo_114mmHowitzer_HEAT.label>
+  <MakeSAN_Ammo_114mmHowitzer_HEAT.description>Делает 4 кумулятивных снаряда для 114-мм гаубицы.</MakeSAN_Ammo_114mmHowitzer_HEAT.description>
+  <MakeSAN_Ammo_114mmHowitzer_HEAT.jobString>делает кумулятивные снаряды для 114-мм гаубицы.</MakeSAN_Ammo_114mmHowitzer_HEAT.jobString>
+  <MakeSAN_Ammo_114mmHowitzer_HE.label>сделать 4 фугасных снаряда для 114-мм гаубицы</MakeSAN_Ammo_114mmHowitzer_HE.label>
+  <MakeSAN_Ammo_114mmHowitzer_HE.description>Делает 4 фугасных снаряда для 114-мм гаубицы.</MakeSAN_Ammo_114mmHowitzer_HE.description>
+  <MakeSAN_Ammo_114mmHowitzer_HE.jobString>делает фугасные снаряды для 114-мм гаубицы.</MakeSAN_Ammo_114mmHowitzer_HE.jobString>
+</LanguageData>

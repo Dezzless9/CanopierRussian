@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Ammo_45x310mmR_AP.label>бронебойный снаряд 45×310 мм R</SAN_Ammo_45x310mmR_AP.label>
+  <SAN_Ammo_45x310mmR_AP.description>Бронебойный снаряд для главного орудия бронеавтомобиля. Глубоко пробивает броню, но при промахе почти не задевает то, что стоит рядом.</SAN_Ammo_45x310mmR_AP.description>
+  <SAN_Bullet_45x310mmR_AP.label>бронебойный снаряд 45×310 мм R</SAN_Bullet_45x310mmR_AP.label>
+  <SAN_Ammo_45x310mmR_HE.label>фугасный снаряд 45×310 мм R</SAN_Ammo_45x310mmR_HE.label>
+  <SAN_Ammo_45x310mmR_HE.description>Фугасный снаряд для главного орудия бронеавтомобиля. Взрыв поражает людей и стены вокруг, но почти не пробивает броню.</SAN_Ammo_45x310mmR_HE.description>
+  <SAN_Bullet_45x310mmR_HE.label>фугасный снаряд 45×310 мм R</SAN_Bullet_45x310mmR_HE.label>
+  <SAN_Ammo_50x419mmR_AP.label>бронебойный снаряд 50×419 мм R</SAN_Ammo_50x419mmR_AP.label>
+  <SAN_Ammo_50x419mmR_AP.description>Бронебойный снаряд для главного орудия бронеавтомобиля. Глубоко пробивает броню, но при промахе почти не задевает то, что стоит рядом.</SAN_Ammo_50x419mmR_AP.description>
+  <SAN_Bullet_50x419mmR_AP.label>бронебойный снаряд 50×419 мм R</SAN_Bullet_50x419mmR_AP.label>
+  <SAN_Ammo_50x419mmR_HE.label>фугасный снаряд 50×419 мм R</SAN_Ammo_50x419mmR_HE.label>
+  <SAN_Ammo_50x419mmR_HE.description>Фугасный снаряд для главного орудия бронеавтомобиля. Взрыв поражает людей и стены вокруг, но почти не пробивает броню.</SAN_Ammo_50x419mmR_HE.description>
+  <SAN_Bullet_50x419mmR_HE.label>фугасный снаряд 50×419 мм R</SAN_Bullet_50x419mmR_HE.label>
+  <SAN_Ammo_114mmHowitzer_HEAT.label>114-мм кумулятивный гаубичный снаряд</SAN_Ammo_114mmHowitzer_HEAT.label>
+  <SAN_Ammo_114mmHowitzer_HEAT.description>Кумулятивный противотанковый снаряд для гаубицы бронеавтомобиля. Пробивает толстую броню, но охватывает меньшую площадь, чем фугасный снаряд.</SAN_Ammo_114mmHowitzer_HEAT.description>
+  <SAN_Bullet_114mmHowitzer_HEAT.label>114-мм кумулятивный гаубичный снаряд</SAN_Bullet_114mmHowitzer_HEAT.label>
+  <SAN_Ammo_114mmHowitzer_HE.label>114-мм фугасный гаубичный снаряд</SAN_Ammo_114mmHowitzer_HE.label>
+  <SAN_Ammo_114mmHowitzer_HE.description>Фугасный снаряд для главного орудия бронеавтомобиля. Взрыв поражает людей и стены вокруг, но почти не пробивает броню.</SAN_Ammo_114mmHowitzer_HE.description>
+  <SAN_Bullet_114mmHowitzer_HE.label>114-мм фугасный гаубичный снаряд</SAN_Bullet_114mmHowitzer_HE.label>
+  <SAN_Projectile_37mm_HE.label>37-мм фугасный снаряд</SAN_Projectile_37mm_HE.label>
+  <SAN_Projectile_45mm_HE.label>фугасный снаряд 45×310 мм R</SAN_Projectile_45mm_HE.label>
+  <SAN_Projectile_50mm_HE.label>фугасный снаряд 50×419 мм R</SAN_Projectile_50mm_HE.label>
+  <SAN_Projectile_114mm_HEAT.label>114-мм кумулятивный гаубичный снаряд</SAN_Projectile_114mm_HEAT.label>
+  <SAN_Projectile_Coax_Springfield.label>пулемётная пуля .30-06</SAN_Projectile_Coax_Springfield.label>
+  <SAN_Projectile_Coax_Mosin.label>пулемётная пуля 7,62×54 мм R</SAN_Projectile_Coax_Mosin.label>
+  <SAN_Projectile_Coax_Mauser.label>пулемётная пуля 7,92×57 мм</SAN_Projectile_Coax_Mauser.label>
+</LanguageData>

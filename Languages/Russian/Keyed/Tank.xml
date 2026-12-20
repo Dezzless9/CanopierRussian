@@ -36,6 +36,12 @@
   <SAN_Tank_DesignateDesc>Выберите цель для стрельбы. Башня разворачивается и ведёт огонь, пока цель не будет уничтожена; если она вне дальности, машина приближается.\n\nАтака по правому клику делает то же самое.</SAN_Tank_DesignateDesc>
   <SAN_Tank_Shells>{0}: {1}/{2}</SAN_Tank_Shells>
   <SAN_Tank_ShellsGauge>{0}</SAN_Tank_ShellsGauge>
+  <SAN_Tank_RoundAntiArmor>бронебойный снаряд</SAN_Tank_RoundAntiArmor>
+  <SAN_Tank_RoundHighExplosive>фугасный снаряд</SAN_Tank_RoundHighExplosive>
+  <SAN_Tank_RoundMachineGun>пулемётный патрон</SAN_Tank_RoundMachineGun>
+  <SAN_Tank_RoundAuto>автовыбор</SAN_Tank_RoundAuto>
+  <SAN_Tank_RoundChoice>Снаряд: {0}</SAN_Tank_RoundChoice>
+  <SAN_Tank_RoundChoiceDesc>Выберите, чем стреляет главное орудие.\n\nАвтовыбор: бронебойные снаряды по технике и механоидам, фугасные — по всему остальному. Если выбранный тип закончится, орудие будет стрелять тем, что осталось.</SAN_Tank_RoundChoiceDesc>
   <SAN_Tank_AutoLoadDesc>Автозагрузка: пока включена, грузчики пополняют боеукладку до заданного запаса ({0}). Пока на карте есть активные враги, они делают это только тогда, когда запас опускается до {1} от заданного. Перетащите полосу, чтобы задать запас.</SAN_Tank_AutoLoadDesc>
   <SAN_Settings_TankFireOnTheMove>Стрельба бронеавтомобиля на ходу (по умолчанию: выкл.)</SAN_Settings_TankFireOnTheMove>
   <SAN_Settings_TankFireOnTheMoveDesc>Когда включено, бронеавтомобиль в режиме призыва с «Стрелять по усмотрению» продолжает стрелять из главного орудия на ходу. Интервал между выстрелами в {0} раз больше, чем при стрельбе с места, башня сначала должна быть наведена на цель, а точность ниже (множитель стрелка ×{1}). Когда выключено, бронеавтомобиль, как и любой колонист, останавливается для стрельбы. Применяется сразу.</SAN_Settings_TankFireOnTheMoveDesc>
