@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_EmptyVeyraFuneral.descOverride>Для верующего, чьё тело так и не вернулось, в пустой могиле хоронят пустой парашют.\n\nДля товарища, оставшегося на земле, где он приземлился, эти похороны могут облегчить боль от того, что его оставили.</SAN_EmptyVeyraFuneral.descOverride>
+  <SAN_EmptyVeyraFuneral.ritualExpectedDesc>Тело верующего по имени {PAWN_nameDef} так и не вернулось. В пустой могиле можно похоронить пустой парашют и проводить его по обряду «{IDEOLIGION_adjective}».</SAN_EmptyVeyraFuneral.ritualExpectedDesc>
+  <SAN_EmptyVeyraFuneral.ritualExpectedDescNoAdjective>Тело верующего по имени {PAWN_nameDef} так и не вернулось. В пустой могиле можно похоронить пустой парашют и проводить его в последний путь.</SAN_EmptyVeyraFuneral.ritualExpectedDescNoAdjective>
+  <SAN_LastDropFuneral.descOverride>Когда верующий умирает и его хоронят, все собираются у могилы, чтобы проводить покойного в последний прыжок. Духовный наставник читает надгробную речь на древнем языке: «Si avera na-ena, va si kadavie ena» — у него нет дыхания, но жизнь остаётся.\n\nЕсли тело утеряно, в пустой могиле хоронят пустой парашют.</SAN_LastDropFuneral.descOverride>
+  <SAN_LastDropFuneral.ritualExpectedDesc>Можно проводить в последний прыжок верующего по имени {PAWN_nameDef} по обряду «{IDEOLIGION_adjective}».</SAN_LastDropFuneral.ritualExpectedDesc>
+  <SAN_LastDropFuneral.ritualExpectedDescNoAdjective>Можно проводить в последний прыжок верующего по имени {PAWN_nameDef}.</SAN_LastDropFuneral.ritualExpectedDescNoAdjective>
+</LanguageData>

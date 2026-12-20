@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Kettenkrad_Board>Сесть на борт</SAN_Kettenkrad_Board>
+  <SAN_Kettenkrad_BoardDesc>Отправьте колониста на тягач «Варан». Первый севший управляет им, и для движения достаточно {0} чел.; вместе с задним сиденьем помещаются трое.</SAN_Kettenkrad_BoardDesc>
+  <SAN_Kettenkrad_CrewFull>Все места заняты</SAN_Kettenkrad_CrewFull>
+  <SAN_Kettenkrad_NotOurCrew>На тягаче «Варан» могут ездить только колонисты</SAN_Kettenkrad_NotOurCrew>
+  <SAN_Kettenkrad_CrewNoPath>{0} не может добраться до тягача «Варан»</SAN_Kettenkrad_CrewNoPath>
+  <SAN_Kettenkrad_NoCrew>Чтобы двигаться, нужен водитель</SAN_Kettenkrad_NoCrew>
+  <SAN_Kettenkrad_CrewShort>На борту {0}/{1} ({2})</SAN_Kettenkrad_CrewShort>
+  <SAN_Kettenkrad_CrewReady>На борту: {0}</SAN_Kettenkrad_CrewReady>
+  <SAN_Kettenkrad_EjectCrew>Высадить всех</SAN_Kettenkrad_EjectCrew>
+  <SAN_Kettenkrad_EjectCrewDesc>Высадить всех, кто находится на тягаче «Варан».</SAN_Kettenkrad_EjectCrewDesc>
+  <SAN_Kettenkrad_CrewLost>Тягач «Варан» потерял пассажиров и остановился</SAN_Kettenkrad_CrewLost>
+  <SAN_Kettenkrad_CrewDowned>{0} выведен из строя, и все высадились из тягача «Варан»</SAN_Kettenkrad_CrewDowned>
+  <SAN_Kettenkrad_CrewMental>У {0} случился психический срыв, и все высадились из тягача «Варан»</SAN_Kettenkrad_CrewMental>
+  <SAN_Kettenkrad_CrewHit>Ранение вывело {0} из строя, и все высадились из тягача «Варан»</SAN_Kettenkrad_CrewHit>
+  <SAN_Kettenkrad_Destroyed>Тягач «Варан» уничтожен, а все, кто был на борту, успели выбраться</SAN_Kettenkrad_Destroyed>
+  <SAN_Kettenkrad_CrewUnfit>{0} в таком состоянии не может ехать на тягаче «Варан»</SAN_Kettenkrad_CrewUnfit>
+  <SAN_Kettenkrad_CrewTooYoung>Возраст {0} не позволяет ехать на тягаче «Варан»</SAN_Kettenkrad_CrewTooYoung>
+  <SAN_Kettenkrad_CrewCannotHandle>{0} не может пользоваться руками и потому не может ехать на тягаче «Варан»</SAN_Kettenkrad_CrewCannotHandle>
+  <SAN_Kettenkrad_RepairWhileDrafted>Нельзя ремонтировать тягач «Варан», пока на борту кто-то есть</SAN_Kettenkrad_RepairWhileDrafted>
+  <SAN_Kettenkrad_Repaired>Ремонт тягача «Варан» завершён</SAN_Kettenkrad_Repaired>
+  <SAN_Kettenkrad_Deploy>Вывести тягач «Варан»</SAN_Kettenkrad_Deploy>
+  <SAN_Kettenkrad_DeployDesc>Выставить готовый тягач «Варан» рядом с этим местом.</SAN_Kettenkrad_DeployDesc>
+  <SAN_Kettenkrad_DeployNoRoom>Здесь негде поставить тягач «Варан»</SAN_Kettenkrad_DeployNoRoom>
+  <SAN_Kettenkrad_DeployNoMap>Здесь тягач «Варан» поставить нельзя</SAN_Kettenkrad_DeployNoMap>
+  <SAN_Kettenkrad_NoFuel>Топливо кончилось — чтобы двигаться, нужно химтопливо</SAN_Kettenkrad_NoFuel>
+  <SAN_Kettenkrad_Immobile>Тягач «Варан» не может двигаться: {0} — уничтожено</SAN_Kettenkrad_Immobile>
+  <SAN_Kettenkrad_GunLost>Не может стрелять: {0} — уничтожено</SAN_Kettenkrad_GunLost>
+</LanguageData>

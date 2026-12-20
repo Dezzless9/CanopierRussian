@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Body_AAGun.corePart.parts.0.customLabel>левое колесо</SAN_Body_AAGun.corePart.parts.0.customLabel>
+  <SAN_Body_AAGun.corePart.parts.1.customLabel>правое колесо</SAN_Body_AAGun.corePart.parts.1.customLabel>
+  <SAN_Body_AAGun.label>зенитное орудие</SAN_Body_AAGun.label>
+  <SAN_Body_ArmoredCar.corePart.parts.1.customLabel>переднее левое колесо</SAN_Body_ArmoredCar.corePart.parts.1.customLabel>
+  <SAN_Body_ArmoredCar.corePart.parts.2.customLabel>переднее правое колесо</SAN_Body_ArmoredCar.corePart.parts.2.customLabel>
+  <SAN_Body_ArmoredCar.corePart.parts.3.customLabel>заднее левое колесо</SAN_Body_ArmoredCar.corePart.parts.3.customLabel>
+  <SAN_Body_ArmoredCar.corePart.parts.4.customLabel>заднее правое колесо</SAN_Body_ArmoredCar.corePart.parts.4.customLabel>
+  <SAN_Body_ArmoredCar.label>бронеавтомобиль</SAN_Body_ArmoredCar.label>
+  <SAN_Body_FieldGun.corePart.parts.0.customLabel>левое колесо</SAN_Body_FieldGun.corePart.parts.0.customLabel>
+  <SAN_Body_FieldGun.corePart.parts.1.customLabel>правое колесо</SAN_Body_FieldGun.corePart.parts.1.customLabel>
+  <SAN_Body_FieldGun.label>полевое орудие</SAN_Body_FieldGun.label>
+  <SAN_Body_Halftrack.corePart.parts.1.customLabel>левая гусеница</SAN_Body_Halftrack.corePart.parts.1.customLabel>
+  <SAN_Body_Halftrack.corePart.parts.2.customLabel>правая гусеница</SAN_Body_Halftrack.corePart.parts.2.customLabel>
+  <SAN_Body_Halftrack.corePart.parts.3.customLabel>переднее колесо</SAN_Body_Halftrack.corePart.parts.3.customLabel>
+  <SAN_Body_Halftrack.label>полугусеничный автомобиль</SAN_Body_Halftrack.label>
+  <SAN_Body_Tank.corePart.parts.1.customLabel>левая гусеница</SAN_Body_Tank.corePart.parts.1.customLabel>
+  <SAN_Body_Tank.corePart.parts.2.customLabel>правая гусеница</SAN_Body_Tank.corePart.parts.2.customLabel>
+  <SAN_Body_Tank.label>бронеавтомобиль</SAN_Body_Tank.label>
+</LanguageData>

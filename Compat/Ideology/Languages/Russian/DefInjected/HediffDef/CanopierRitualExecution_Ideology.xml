@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_CanopyHangingBreak.description>Шея сломана: во время казни под куполом стропы резко натянулись.</SAN_CanopyHangingBreak.description>
+  <SAN_CanopyHangingBreak.injuryProps.destroyedLabel>сломана</SAN_CanopyHangingBreak.injuryProps.destroyedLabel>
+  <SAN_CanopyHangingBreak.injuryProps.destroyedOutLabel>сломана</SAN_CanopyHangingBreak.injuryProps.destroyedOutLabel>
+  <SAN_CanopyHangingBreak.label>сломанная шея</SAN_CanopyHangingBreak.label>
+  <SAN_CanopyHangingBreak.labelNoun>сломанная шея</SAN_CanopyHangingBreak.labelNoun>
+  <SAN_CanopyNoose.description>Стропы парашюта закреплены на шее, а не на поясе. К моменту касания земли человек уже мёртв.</SAN_CanopyNoose.description>
+  <SAN_CanopyNoose.label>парашют с петлёй</SAN_CanopyNoose.label>
+</LanguageData>

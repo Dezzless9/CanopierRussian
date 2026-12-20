@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Job_Accept>Принять</SAN_Job_Accept>
+  <SAN_Job_Refuse>Отказаться</SAN_Job_Refuse>
+  <SAN_Job_NoLongerPossible>Это задание больше нельзя взять.</SAN_Job_NoLongerPossible>
+  <SAN_Job_CannotSettle>Обосноваться здесь можно только после того, как задание там будет выполнено.</SAN_Job_CannotSettle>
+  <SAN_Job_CancelledLabel>Задание отменено</SAN_Job_CancelledLabel>
+  <SAN_Job_CancelledHostileText>Мы поссорились с {0}. Взятое для них задание отменено.</SAN_Job_CancelledHostileText>
+  <SAN_Job_CancelledFellText>{0} больше нет. Выполнять задание больше не для кого.</SAN_Job_CancelledFellText>
+  <SAN_Job_EnemyGoneText>{1} больше не враждует с нами. Воевать с ними сейчас нельзя; задание отменено, и вины на нас нет.</SAN_Job_EnemyGoneText>
+  <SAN_Job_EnemyFellText>{1} больше нет. Воевать больше не с кем; задание отменено, и вины на нас нет.</SAN_Job_EnemyFellText>
+  <SAN_Job_EnemyPeaceText>{1} больше не воюет с {0}. Воевать больше незачем; задание отменено, и вины на нас нет.</SAN_Job_EnemyPeaceText>
+  <SAN_Job_PeaceSettled>{1} больше не воюет. Задание для {0} на этом окончено; за сделанное мы получаем плату.</SAN_Job_PeaceSettled>
+
+  <SAN_Job_Supply_Label>Запрос на сброс припасов: {0}</SAN_Job_Supply_Label>
+  <SAN_Job_Supply_Text>Звонок от {0}: один из их передовых форпостов осаждает {1}. Спрашивают, может ли наш транспорт сбросить им припасы.\n\nТребуется: {2}\nСрок: {3} дн. после принятия\nРасстояние: {4} клеток от нашей колонии — достаточно близко, чтобы воздушный транспорт слетал туда и обратно.\nНаграда: {5} серебра, доброжелательность +{6}\n\nФорпост окружён мешками с песком. До защитников доходит только то, что упадёт внутрь кольца; всё, что упадёт снаружи, подберут осаждающие. Выбирайте место сброса с умом. Если высадить людей и прорвать осаду, награда вырастет.\n\nОтказ не в обиду. Но если принять задание и заполнить меньше половины, доброжелательность −{7}.</SAN_Job_Supply_Text>
+  <SAN_Job_Supply_SiteLabel>Форпост {0} (осаждён)</SAN_Job_Supply_SiteLabel>
+  <SAN_Job_Supply_Accepted>Осаждённый форпост {0} отмечен на карте мира. Сбросьте припасы в течение {1} дн.</SAN_Job_Supply_Accepted>
+  <SAN_Job_Supply_Received>Защитники {0} приняли припасы: {1}</SAN_Job_Supply_Received>
+  <SAN_Job_Supply_Taken>Осаждающие идут подбирать то, что упало за кольцом: {0}.</SAN_Job_Supply_Taken>
+  <SAN_Job_Supply_SiegeBroken>Осада форпоста {0} прорвана.</SAN_Job_Supply_SiegeBroken>
+  <SAN_Job_Supply_DoneLabel>Припасы доставлены</SAN_Job_Supply_DoneLabel>
+  <SAN_Job_Supply_DoneText>Форпост {0} получил всё, что запрашивал.\n\n{1} серебра спускается на парашюте. Доброжелательность с {0}: +{2}.</SAN_Job_Supply_DoneText>
+  <SAN_Job_Supply_SiegeBonus>Мы ещё и прорвали осаду: серебро +{0}, доброжелательность +{1}.</SAN_Job_Supply_SiegeBonus>
+  <SAN_Job_Supply_PartialLabel>Припасы доставлены частично</SAN_Job_Supply_PartialLabel>
+  <SAN_Job_Supply_PartialText>Срок истёк. Форпост {0} получил {1} из запрошенного.\n\nЗа это на парашюте спускается {2} серебра. Доброжелательность с {0}: +{3}.</SAN_Job_Supply_PartialText>
+  <SAN_Job_Supply_PeaceLabel>Расчёт по припасам</SAN_Job_Supply_PeaceLabel>
+  <SAN_Job_Supply_PeaceText>Форпост {0} получил {1} из запрошенного.\n\nЗа это на парашюте спускается {2} серебра. Доброжелательность с {0}: +{3}.</SAN_Job_Supply_PeaceText>
+  <SAN_Job_Supply_FailLabel>Форпост пал</SAN_Job_Supply_FailLabel>
+  <SAN_Job_Supply_FailText>Вовремя пришло недостаточно. Форпост {0} получил лишь {1} из запрошенного и пал.\n\nМы взяли задание и не выполнили его. Доброжелательность с {0}: −{2}.</SAN_Job_Supply_FailText>
+
+  <SAN_Job_Extract_Label>Эвакуация отряда: {0}</SAN_Job_Extract_Label>
+  <SAN_Job_Extract_Text>Срочный вызов от {0}: отряд из {2} чел. отрезан и преследуется патрулями {1}. Половина уже лежит. Своим ходом им не выйти. Нас просят поднять их по воздуху.\n\nСрок: {3} дн. после принятия\nРасстояние: {4} клеток от нашей колонии\nНаграда: доброжелательность +{5} (зависит от того, скольких вывезем)\n\nСпуститесь с подъёмными аэростатами и связистом с парашютной рацией, прикрепите аэростат к каждому и вызовите транспорт: они поднимутся по одному. Каждый поднятый опускается в нашей колонии и дальше идёт домой своим ходом. Если враг увидит нашу высадку, патрули пойдут один за другим. Последними должны выбраться и наши собственные люди.\n\nОтказ не в обиду. Но если принять задание и не вывезти никого, доброжелательность −{6}.</SAN_Job_Extract_Text>
+  <SAN_Job_Extract_Chained>Форпост {0} пал. Выжившие отрезаны неподалёку.</SAN_Job_Extract_Chained>
+  <SAN_Job_Extract_SiteLabel>Отрезанный отряд {0}</SAN_Job_Extract_SiteLabel>
+  <SAN_Job_Extract_Accepted>Отрезанный отряд {0} отмечен на карте мира. Вывезите его в течение {1} дн.</SAN_Job_Extract_Accepted>
+  <SAN_Job_Extract_Landed>{0} видели, как спустились наши купола. Патрули скоро будут здесь.</SAN_Job_Extract_Landed>
+  <SAN_Job_Extract_Wave>Патруль от {0} приближается: {1} чел.</SAN_Job_Extract_Wave>
+  <SAN_Job_Extract_Rescued>Подняли на борт: {0} ({1}/{2})</SAN_Job_Extract_Rescued>
+  <SAN_Job_Extract_InCaravan>{0} идёт с нашим караваном и засчитывается как вывезенный. ({1}/{2})</SAN_Job_Extract_InCaravan>
+  <SAN_Job_Extract_DoneLabel>Отряд эвакуирован</SAN_Job_Extract_DoneLabel>
+  <SAN_Job_Extract_DoneText>Мы вывезли {1} из {2} бойцов отряда {0}. Никого не оставили.\n\nДоброжелательность с {0}: +{3}.</SAN_Job_Extract_DoneText>
+  <SAN_Job_Extract_Joined>{0} остаётся с нами по собственному выбору.</SAN_Job_Extract_Joined>
+  <SAN_Job_Extract_PartialLabel>Отряд эвакуирован частично</SAN_Job_Extract_PartialLabel>
+  <SAN_Job_Extract_PartialText>Мы вывезли лишь {1} из {2} бойцов отряда {0}. Остальные не вернулись.\n\nДоброжелательность с {0}: +{3}.</SAN_Job_Extract_PartialText>
+  <SAN_Job_Extract_PeaceText>Мы вывезли {1} из {2} бойцов отряда {0}.\n\nДоброжелательность с {0}: +{3}.</SAN_Job_Extract_PeaceText>
+  <SAN_Job_TendShare>Сюда входит и +{0} за лечение, которое мы им оказали.</SAN_Job_TendShare>
+  <SAN_Job_Extract_FailLabel>Отряд потерян</SAN_Job_Extract_FailLabel>
+  <SAN_Job_Extract_FailText>Мы не вывезли никого из отрезанного отряда {0}.\n\nМы взяли задание и не выполнили его. Доброжелательность с {0}: −{1}.</SAN_Job_Extract_FailText>
+
+  <SAN_Job_Medevac_Label>Запрос на медэвакуацию: {0}</SAN_Job_Medevac_Label>
+  <SAN_Job_Medevac_Text>Вызов от {0}: в одном из их форпостов тяжелораненый, и своими силами там его уже не спасти. На него уже прикрепили подъёмный аэростат и просят нас пролететь, подхватить трос и вылечить его в нашей больнице.\n\nПосле принятия у нас есть {1} дн., чтобы его подхватить. Дольше он не протянет.\nРасстояние: {2} клеток от нашей колонии. Спускаться никому не нужно — выберите форпост на карте мира и используйте «Подхватить транспортом».\nНаграда: когда он вылечится и вернётся домой, {3} серебра и доброжелательность +{4}. Если через {6} дн. после срока подхвата он так и не встанет на ноги, задание закончится без награды и без вины.\n\nЕго спустят на парашюте без сознания. Спасите его, уложите в постель и лечите.\n\nОтказ не в обиду. Но если принять задание и не спасти его, доброжелательность −{5}.</SAN_Job_Medevac_Text>
+  <SAN_Job_Medevac_SiteLabel>Раненый: {0}</SAN_Job_Medevac_SiteLabel>
+  <SAN_Job_Medevac_Accepted>Раненый из {0} отмечен на карте мира. Подхватите его транспортом в течение {1} дн.</SAN_Job_Medevac_Accepted>
+  <SAN_Job_Medevac_Call>Подхватить транспортом</SAN_Job_Medevac_Call>
+  <SAN_Job_Medevac_CallDesc>Воздушный транспорт с нашей колонии пролетает над этим форпостом, подхватывает трос аэростата {0} и возвращается, не садясь. Нужны топливо на путь туда и обратно и пилот на борту.</SAN_Job_Medevac_CallDesc>
+  <SAN_Job_Medevac_AlreadyBooked>Транспорт уже в пути.</SAN_Job_Medevac_AlreadyBooked>
+  <SAN_Job_Medevac_OnTheGround>Наши люди уже там — прикрепите аэростат с земли и вызовите транспорт.</SAN_Job_Medevac_OnTheGround>
+  <SAN_Job_Medevac_Caught>Трос аэростата {0} подхвачен. Возвращаемся домой.</SAN_Job_Medevac_Caught>
+  <SAN_Job_Medevac_NothingToCatch>Подхватывать было некого. Транспорт возвращается.</SAN_Job_Medevac_NothingToCatch>
+  <SAN_Job_Medevac_DoneLabel>Лечение {0} завершено</SAN_Job_Medevac_DoneLabel>
+  <SAN_Job_Medevac_DoneText>После лечения {0} возвращается к {1}. Наша больница спасла жизнь.\n\nВ благодарность на парашюте спускается {2} серебра. Доброжелательность с {1}: +{3}.</SAN_Job_Medevac_DoneText>
+  <SAN_Job_Medevac_DiedLabel>Смерть: {0}</SAN_Job_Medevac_DiedLabel>
+  <SAN_Job_Medevac_DiedHereText>Мы доставили {0} в свою колонию, но спасти не смогли.\n\nМы взяли задание и не выполнили его. Доброжелательность с {1}: −{2}.</SAN_Job_Medevac_DiedHereText>
+  <SAN_Job_Medevac_DiedThereText>Транспорт так и не пришёл. {0}, ожидая на тросе аэростата, умер.\n\nМы взяли задание и не выполнили его. Доброжелательность с {1}: −{2}.</SAN_Job_Medevac_DiedThereText>
+  <SAN_Job_Medevac_OverLabel>Медэвакуация окончена: {0}</SAN_Job_Medevac_OverLabel>
+  <SAN_Job_Medevac_OverText>{0} так и не удалось встать на ноги и пойти домой. {1} больше не ждёт и заканчивает задание здесь.\n\nЭтот человек жив, так что вины на нас нет — но и награды не будет: она полагалась за то, чтобы вернуться домой вылеченным. Если {0} когда-нибудь встанет на ноги, то домой пойдёт самостоятельно.</SAN_Job_Medevac_OverText>
+
+  <SAN_Job_Quest_TimeLeft>Осталось: {0}</SAN_Job_Quest_TimeLeft>
+  <SAN_Job_Quest_TimeLeftTip>Срок: {0}</SAN_Job_Quest_TimeLeftTip>
+  <SAN_Job_Quest_AlertTime>Осталось: {0}</SAN_Job_Quest_AlertTime>
+  <SAN_Job_Quest_AlertDesc>Взятое нами задание на транспорт. Его нужно выполнить в срок — осталось {0}.\n\nПодробности — во вкладке «Задания», раздел «Активные». Нажмите, чтобы перейти к месту.</SAN_Job_Quest_AlertDesc>
+  <SAN_Job_Quest_ProgressSupply>Сброшено припасов: {0}</SAN_Job_Quest_ProgressSupply>
+  <SAN_Job_Quest_ProgressExtract>Вывезено {0}/{1}, потеряно {2}</SAN_Job_Quest_ProgressExtract>
+  <SAN_Job_Quest_ProgressMedevacWaiting>Ещё не подхвачен. Отправьте транспорт до истечения срока.</SAN_Job_Quest_ProgressMedevacWaiting>
+  <SAN_Job_Quest_ProgressMedevacPicked>Подхвачен. Обеспечьте лечение в нашей больнице до полного выздоровления.</SAN_Job_Quest_ProgressMedevacPicked>
+</LanguageData>

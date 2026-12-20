@@ -1,0 +1,762 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Section>Задания</SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Section>
+  <SAN_Tuning_SAN_OperationsTuning_jobAnswerDays>Окно ответа на задание</SAN_Tuning_SAN_OperationsTuning_jobAnswerDays>
+  <SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Desc>Когда канопьерская фракция предлагает задание, у вас есть столько дней на согласие, прежде чем оно исчезнет. Увеличьте значение, чтобы было больше времени на раздумья.</SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobRestDays>Перерыв между заданиями</SAN_Tuning_SAN_OperationsTuning_jobRestDays>
+  <SAN_Tuning_SAN_OperationsTuning_jobRestDays_Desc>Дней затишья после завершения задания, прежде чем появится следующее. Увеличьте значение, чтобы заданий было меньше.</SAN_Tuning_SAN_OperationsTuning_jobRestDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobMinTiles>Мин. расстояние до места задания</SAN_Tuning_SAN_OperationsTuning_jobMinTiles>
+  <SAN_Tuning_SAN_OperationsTuning_jobMinTiles_Desc>Места заданий появляются не ближе этого расстояния в клетках карты мира от вашей колонии. Увеличьте значение, чтобы исключить ближние задания.</SAN_Tuning_SAN_OperationsTuning_jobMinTiles_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobMaxTiles>Макс. расстояние до места задания</SAN_Tuning_SAN_OperationsTuning_jobMaxTiles>
+  <SAN_Tuning_SAN_OperationsTuning_jobMaxTiles_Desc>Места заданий появляются в пределах этого расстояния в клетках карты мира от вашей колонии. Увеличьте значение, чтобы задания были дальше и требовали больше топлива.</SAN_Tuning_SAN_OperationsTuning_jobMaxTiles_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobFailGoodwill>Потеря доброжелательности при провале задания</SAN_Tuning_SAN_OperationsTuning_jobFailGoodwill>
+  <SAN_Tuning_SAN_OperationsTuning_jobFailGoodwill_Desc>Доброжелательность, теряемая с фракцией-заказчиком при провале принятого задания. Увеличьте значение, чтобы провал был болезненнее.</SAN_Tuning_SAN_OperationsTuning_jobFailGoodwill_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobPartialEnough>Порог частичного успеха</SAN_Tuning_SAN_OperationsTuning_jobPartialEnough>
+  <SAN_Tuning_SAN_OperationsTuning_jobPartialEnough_Desc>Если доставлена хотя бы такая доля припасов или спасена такая доля отряда, это считается частичным успехом и оплачивается. Увеличьте значение, чтобы частичный успех давался труднее.</SAN_Tuning_SAN_OperationsTuning_jobPartialEnough_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDays_Section>Задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyDays_Section>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDays>Срок задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyDays>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDays_Desc>Сколько дней отведено на сброс припасов осаждённому форпосту, прежде чем задание провалится. Увеличьте значение для большего запаса времени.</SAN_Tuning_SAN_OperationsTuning_supplyDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyRingRadius>Радиус кольца форпоста снабжения</SAN_Tuning_SAN_OperationsTuning_supplyRingRadius>
+  <SAN_Tuning_SAN_OperationsTuning_supplyRingRadius_Desc>Радиус кольца из мешков с песком вокруг форпоста снабжения. Припасы засчитываются, только если упадут внутрь него. Чем шире, тем проще сбрасывать.</SAN_Tuning_SAN_OperationsTuning_supplyRingRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue>Множитель оплаты задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue>
+  <SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue_Desc>Оплата — рыночная стоимость требуемых припасов, умноженная на это значение, в серебре. Увеличьте значение, чтобы платили больше.</SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyGoodwill>Доброжелательность за задание на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyGoodwill>
+  <SAN_Tuning_SAN_OperationsTuning_supplyGoodwill_Desc>Доброжелательность, получаемая от заказчика за полную доставку. За частичную доставку начисляется соответствующая доля.</SAN_Tuning_SAN_OperationsTuning_supplyGoodwill_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_siegeBonusShare>Доплата за разгром осаждающих</SAN_Tuning_SAN_OperationsTuning_siegeBonusShare>
+  <SAN_Tuning_SAN_OperationsTuning_siegeBonusShare_Desc>Разгром осаждающих у места снабжения добавляет эту долю оплаты как дополнительное серебро. Увеличьте значение, чтобы бой лучше вознаграждался.</SAN_Tuning_SAN_OperationsTuning_siegeBonusShare_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_siegeBonusGoodwill>Доп. доброжелательность за разгром осаждающих</SAN_Tuning_SAN_OperationsTuning_siegeBonusGoodwill>
+  <SAN_Tuning_SAN_OperationsTuning_siegeBonusGoodwill_Desc>Дополнительная доброжелательность за разгром осаждающих у места снабжения.</SAN_Tuning_SAN_OperationsTuning_siegeBonusGoodwill_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionDays_Section>Задания на эвакуацию</SAN_Tuning_SAN_OperationsTuning_extractionDays_Section>
+  <SAN_Tuning_SAN_OperationsTuning_extractionDays>Срок задания на эвакуацию</SAN_Tuning_SAN_OperationsTuning_extractionDays>
+  <SAN_Tuning_SAN_OperationsTuning_extractionDays_Desc>Сколько дней отведено, чтобы вывезти застрявший отряд небесным крюком (пролетающий самолёт подхватывает трос аэростата). Увеличьте значение для большего запаса времени.</SAN_Tuning_SAN_OperationsTuning_extractionDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionGoodwill>Доброжелательность за задание на эвакуацию</SAN_Tuning_SAN_OperationsTuning_extractionGoodwill>
+  <SAN_Tuning_SAN_OperationsTuning_extractionGoodwill_Desc>Доброжелательность, получаемая от заказчика за спасение всего отряда. За спасение части начисляется соответствующая доля.</SAN_Tuning_SAN_OperationsTuning_extractionGoodwill_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionFirstWaveTicks>Первая вражеская волна при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionFirstWaveTicks>
+  <SAN_Tuning_SAN_OperationsTuning_extractionFirstWaveTicks_Desc>Время после высадки ваших людей на месте эвакуации до прихода первой вражеской волны. Увеличьте значение, чтобы было больше времени на подготовку.</SAN_Tuning_SAN_OperationsTuning_extractionFirstWaveTicks_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionWaveEveryTicks>Интервал вражеских волн при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionWaveEveryTicks>
+  <SAN_Tuning_SAN_OperationsTuning_extractionWaveEveryTicks_Desc>Время между вражескими волнами на месте эвакуации. Уменьшите значение, чтобы передышки было меньше.</SAN_Tuning_SAN_OperationsTuning_extractionWaveEveryTicks_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionMaxWaves>Число вражеских волн при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionMaxWaves>
+  <SAN_Tuning_SAN_OperationsTuning_extractionMaxWaves_Desc>Наибольшее число вражеских волн на месте эвакуации; после этого они больше не приходят. Увеличьте значение, чтобы задерживаться было труднее.</SAN_Tuning_SAN_OperationsTuning_extractionMaxWaves_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionWaveShare>Сила вражеских волн при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionWaveShare>
+  <SAN_Tuning_SAN_OperationsTuning_extractionWaveShare_Desc>Очки угрозы одной вражеской волны на месте эвакуации как доля очков угрозы задания. Увеличьте значение, чтобы волны были сильнее.</SAN_Tuning_SAN_OperationsTuning_extractionWaveShare_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionJoinChance>Шанс присоединения спасённого</SAN_Tuning_SAN_OperationsTuning_extractionJoinChance>
+  <SAN_Tuning_SAN_OperationsTuning_extractionJoinChance_Desc>Когда спасено достаточно членов отряда для частичного успеха или лучше, это шанс, что один из них останется в вашей колонии. Увеличьте значение, чтобы получать больше новобранцев.</SAN_Tuning_SAN_OperationsTuning_extractionJoinChance_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionSquadSize>Размер застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_extractionSquadSize>
+  <SAN_Tuning_SAN_OperationsTuning_extractionSquadSize_Desc>Сколько человек в застрявшем отряде. Чем больше, тем больше аэростатов и вылетов понадобится для эвакуации.</SAN_Tuning_SAN_OperationsTuning_extractionSquadSize_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionChainedTiles>Расстояние до следующей эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionChainedTiles>
+  <SAN_Tuning_SAN_OperationsTuning_extractionChainedTiles_Desc>Когда форпост пал и за этим следует задание на эвакуацию, на каком расстоянии (в клетках карты мира) находится место отряда от павшего форпоста. Увеличьте значение для более дальних полётов.</SAN_Tuning_SAN_OperationsTuning_extractionChainedTiles_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacPickupDays_Section>Задания на медэвакуацию</SAN_Tuning_SAN_OperationsTuning_medevacPickupDays_Section>
+  <SAN_Tuning_SAN_OperationsTuning_medevacPickupDays>Срок медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacPickupDays>
+  <SAN_Tuning_SAN_OperationsTuning_medevacPickupDays_Desc>Сколько дней отведено, чтобы забрать раненого пациента небесным крюком, прежде чем задание провалится. Увеличьте значение для большего запаса времени.</SAN_Tuning_SAN_OperationsTuning_medevacPickupDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacCareDays>Ожидание лечения при медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacCareDays>
+  <SAN_Tuning_SAN_OperationsTuning_medevacCareDays_Desc>На сколько дней после срока эвакуации задание ждёт, пока пациент поправится и уйдёт. Если к этому времени он встал на ноги в нашей колонии — задание оплачивается. Если всё ещё лежит — оно завершается без награды и без штрафа.</SAN_Tuning_SAN_OperationsTuning_medevacCareDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacGoodwill>Доброжелательность за медэвакуацию</SAN_Tuning_SAN_OperationsTuning_medevacGoodwill>
+  <SAN_Tuning_SAN_OperationsTuning_medevacGoodwill_Desc>Доброжелательность, получаемая от заказчика за вывоз пациента.</SAN_Tuning_SAN_OperationsTuning_medevacGoodwill_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Section>Разведка</SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Section>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance>Базовый шанс успеха разведки</SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Desc>Базовый шанс успеха разведывательного полёта транспорта над вражеской базой. Навык пилота его повышает, вражеские зенитные орудия — понижают.</SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutFreshDays>Срок действия разведдонесения</SAN_Tuning_SAN_OperationsTuning_ownScoutFreshDays>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutFreshDays_Desc>Сколько дней успешное разведдонесение остаётся актуальным. В это время десантирование на ту базу даёт меньше происшествий. Увеличьте значение, чтобы донесение действовало дольше.</SAN_Tuning_SAN_OperationsTuning_ownScoutFreshDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutRetryDays>Ожидание повторной разведки</SAN_Tuning_SAN_OperationsTuning_ownScoutRetryDays>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutRetryDays_Desc>Сколько дней должно пройти, прежде чем снова разведать базу после неудачного полёта. Уменьшите значение, чтобы повторить попытку раньше.</SAN_Tuning_SAN_OperationsTuning_ownScoutRetryDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutDropMishapBonus>Поправка к шансу происшествий при десантировании на разведанную базу</SAN_Tuning_SAN_OperationsTuning_ownScoutDropMishapBonus>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutDropMishapBonus_Desc>Поправка к шансу происшествия при приземлении при десантировании на разведанную базу. Должна быть отрицательной; чем ниже, тем меньше происшествий.</SAN_Tuning_SAN_OperationsTuning_ownScoutDropMishapBonus_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_scoutMaxPilotBonus_Section>Риски разведки</SAN_Tuning_SAN_OperationsTuning_scoutMaxPilotBonus_Section>
+  <SAN_Tuning_SAN_OperationsTuning_scoutMaxPilotBonus>Макс. бонус пилота к разведке</SAN_Tuning_SAN_OperationsTuning_scoutMaxPilotBonus>
+  <SAN_Tuning_SAN_OperationsTuning_scoutMaxPilotBonus_Desc>Максимум, который навык пилотирования пилота и второго пилота (по умолчанию — Интеллект) может добавить к шансу разведки; достигается при максимальном навыке.</SAN_Tuning_SAN_OperationsTuning_scoutMaxPilotBonus_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_scoutChancePerGun>Штраф к разведке за зенитное орудие</SAN_Tuning_SAN_OperationsTuning_scoutChancePerGun>
+  <SAN_Tuning_SAN_OperationsTuning_scoutChancePerGun_Desc>Насколько падает шанс разведки за каждую «Велвару» (зенитное орудие), которую держит вражеская база. Увеличьте значение, чтобы защищённые базы было труднее разведать.</SAN_Tuning_SAN_OperationsTuning_scoutChancePerGun_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_scoutLowestUnderGuns>Минимальный шанс разведки при зенитном огне</SAN_Tuning_SAN_OperationsTuning_scoutLowestUnderGuns>
+  <SAN_Tuning_SAN_OperationsTuning_scoutLowestUnderGuns_Desc>Сколько бы зенитных орудий ни было на базе, шанс разведки никогда не опускается ниже этого значения.</SAN_Tuning_SAN_OperationsTuning_scoutLowestUnderGuns_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_scoutHitPerGun>Шанс попадания при неудачной разведке</SAN_Tuning_SAN_OperationsTuning_scoutHitPerGun>
+  <SAN_Tuning_SAN_OperationsTuning_scoutHitPerGun_Desc>При неудачном разведывательном полёте — шанс каждого вражеского зенитного орудия поразить транспорт. Увеличьте значение, чтобы неудача обходилась дороже.</SAN_Tuning_SAN_OperationsTuning_scoutHitPerGun_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_scoutHitDamage>Урон при попадании в разведке</SAN_Tuning_SAN_OperationsTuning_scoutHitDamage>
+  <SAN_Tuning_SAN_OperationsTuning_scoutHitDamage_Desc>Прочность, которую транспорт теряет за попадание во время разведки, как доля от общей. При этом его никогда не сбивают.</SAN_Tuning_SAN_OperationsTuning_scoutHitDamage_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck_Section>Посадка планера</SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck_Section>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck>Базовый шанс крушения планера</SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck_Desc>Шанс, что планер разобьётся даже при идеальных пилотах и свободной полосе приземления. Увеличьте значение, чтобы планеры были рискованнее.</SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBaseRough>Базовый шанс жёсткой посадки планера</SAN_Tuning_SAN_OperationsTuning_gliderBaseRough>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBaseRough_Desc>Шанс жёсткой посадки даже при идеальных пилотах и свободной полосе — в дополнение к шансу крушения.</SAN_Tuning_SAN_OperationsTuning_gliderBaseRough_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass_Section>Небесный крюк</SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass_Section>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass>Грузоподъёмность аэростата</SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass_Desc>Вес груза, который поднимает один подъёмный аэростат. Для более тяжёлого груза нужно больше аэростатов. Увеличьте значение, чтобы аэростатов требовалось меньше.</SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallBlowMin>Урон при падении с троса (мин.)</SAN_Tuning_SAN_OperationsTuning_skyhookFallBlowMin>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallBlowMin_Desc>Наименьший тупой урон за каждый удар, который получает человек, падающий при сбитии самолёта, тянувшего его трос.</SAN_Tuning_SAN_OperationsTuning_skyhookFallBlowMin_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallBlowMax>Урон при падении с троса (макс.)</SAN_Tuning_SAN_OperationsTuning_skyhookFallBlowMax>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallBlowMax_Desc>Наибольший тупой урон за каждый удар, который получает человек, падающий при сбитии самолёта, тянувшего его трос. Увеличьте значение, чтобы падения были смертоноснее.</SAN_Tuning_SAN_OperationsTuning_skyhookFallBlowMax_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallGoodsMin>Урон груза при падении с троса (мин.)</SAN_Tuning_SAN_OperationsTuning_skyhookFallGoodsMin>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallGoodsMin_Desc>Наименьший урон, который получает груз, падающий при сбитии буксирующего самолёта.</SAN_Tuning_SAN_OperationsTuning_skyhookFallGoodsMin_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallGoodsMax>Урон груза при падении с троса (макс.)</SAN_Tuning_SAN_OperationsTuning_skyhookFallGoodsMax>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallGoodsMax_Desc>Наибольший урон, который получает груз, падающий при сбитии буксирующего самолёта. Увеличьте значение, чтобы хрупкие вещи бились чаще.</SAN_Tuning_SAN_OperationsTuning_skyhookFallGoodsMax_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookApproachTicks_Section>Вызовы небесного крюка</SAN_Tuning_SAN_OperationsTuning_skyhookApproachTicks_Section>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookApproachTicks>Подлёт самолёта небесного крюка</SAN_Tuning_SAN_OperationsTuning_skyhookApproachTicks>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookApproachTicks_Desc>Время от выпуска подъёмного аэростата до прихода самолёта, который подхватит трос (плюс половина его прохода). Все, кто на тросе, тем временем ждут на месте. Чем выше, тем дольше ожидание.</SAN_Tuning_SAN_OperationsTuning_skyhookApproachTicks_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookAttachTicks>Время крепления аэростата</SAN_Tuning_SAN_OperationsTuning_skyhookAttachTicks>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookAttachTicks_Desc>Сколько времени нужно, чтобы прикрепить трос аэростата к человеку или грузу. Чем выше, тем дольше.</SAN_Tuning_SAN_OperationsTuning_skyhookAttachTicks_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookResearch>Исследование для заданий небесного крюка</SAN_Tuning_SAN_OperationsTuning_skyhookResearch>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookResearch_Desc>Исследование, которое должно быть завершено, прежде чем начнут предлагаться задания на эвакуацию застрявшего отряда и медэвакуацию. Если пусто, они доступны с самого начала.</SAN_Tuning_SAN_OperationsTuning_skyhookResearch_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookCallExpiryTicks>Тайм-аут вызова небесного крюка</SAN_Tuning_SAN_OperationsTuning_skyhookCallExpiryTicks>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookCallExpiryTicks_Desc>Если вызванный самолёт не прибыл за это время (сбит, лишился базы), вызов сбрасывается, и его можно повторить.</SAN_Tuning_SAN_OperationsTuning_skyhookCallExpiryTicks_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyKinds_Section>Размер задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyKinds_Section>
+  <SAN_Tuning_SAN_OperationsTuning_supplyKinds>Число видов предметов в снабжении</SAN_Tuning_SAN_OperationsTuning_supplyKinds>
+  <SAN_Tuning_SAN_OperationsTuning_supplyKinds_Desc>Сколько видов товаров требует одно задание на снабжение; выбираются случайно из списка предметов ниже. Увеличьте значение для более крупных партий.</SAN_Tuning_SAN_OperationsTuning_supplyKinds_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyMenu>Список предметов для снабжения</SAN_Tuning_SAN_OperationsTuning_supplyMenu>
+  <SAN_Tuning_SAN_OperationsTuning_supplyMenu_Desc>Товары, которые может потребовать задание на снабжение, с диапазонами количества.</SAN_Tuning_SAN_OperationsTuning_supplyMenu_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobMinPoints>Минимальная угроза задания</SAN_Tuning_SAN_OperationsTuning_jobMinPoints>
+  <SAN_Tuning_SAN_OperationsTuning_jobMinPoints_Desc>Минимальные очки угрозы, по которым определяются силы врагов в каждом задании, чтобы даже на раннем этапе места заданий никогда не были слабее этого.</SAN_Tuning_SAN_OperationsTuning_jobMinPoints_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefenderShare>Сила защитников форпоста</SAN_Tuning_SAN_OperationsTuning_supplyDefenderShare>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefenderShare_Desc>Очки угрозы гарнизона заказчика на форпосте снабжения как доля очков угрозы задания. Увеличьте значение, чтобы союзники были сильнее.</SAN_Tuning_SAN_OperationsTuning_supplyDefenderShare_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefenderMinPoints>Мин. угроза защитников форпоста</SAN_Tuning_SAN_OperationsTuning_supplyDefenderMinPoints>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefenderMinPoints_Desc>Наименьшие очки угрозы гарнизона форпоста снабжения.</SAN_Tuning_SAN_OperationsTuning_supplyDefenderMinPoints_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefenderMaxPoints>Макс. угроза защитников форпоста</SAN_Tuning_SAN_OperationsTuning_supplyDefenderMaxPoints>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefenderMaxPoints_Desc>Наибольшие очки угрозы гарнизона форпоста снабжения.</SAN_Tuning_SAN_OperationsTuning_supplyDefenderMaxPoints_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefendersMax>Макс. число защитников форпоста</SAN_Tuning_SAN_OperationsTuning_supplyDefendersMax>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefendersMax_Desc>Наибольшее число союзных защитников на форпосте снабжения.</SAN_Tuning_SAN_OperationsTuning_supplyDefendersMax_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyBesiegersMax>Макс. число осаждающих</SAN_Tuning_SAN_OperationsTuning_supplyBesiegersMax>
+  <SAN_Tuning_SAN_OperationsTuning_supplyBesiegersMax_Desc>Наибольшее число врагов, осаждающих форпост снабжения. Увеличьте значение, чтобы осаду было труднее разгромить.</SAN_Tuning_SAN_OperationsTuning_supplyBesiegersMax_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionRefillShare_Section>Размер задания на спасение</SAN_Tuning_SAN_OperationsTuning_extractionRefillShare_Section>
+  <SAN_Tuning_SAN_OperationsTuning_extractionRefillShare>Сила застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_extractionRefillShare>
+  <SAN_Tuning_SAN_OperationsTuning_extractionRefillShare_Desc>Очки угрозы, используемые для создания членов застрявшего отряда, как доля очков угрозы задания. Увеличьте значение, чтобы члены отряда были крепче.</SAN_Tuning_SAN_OperationsTuning_extractionRefillShare_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionRefillMinPoints>Мин. угроза застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_extractionRefillMinPoints>
+  <SAN_Tuning_SAN_OperationsTuning_extractionRefillMinPoints_Desc>Наименьшие очки угрозы, используемые для создания членов застрявшего отряда.</SAN_Tuning_SAN_OperationsTuning_extractionRefillMinPoints_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver>Базовая оплата медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver>
+  <SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver_Desc>Базовое серебро за задание на медэвакуацию; сверху добавляется доля, зависящая от очков угрозы.</SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacSilverPerPoint>Оплата медэвакуации за очко угрозы</SAN_Tuning_SAN_OperationsTuning_medevacSilverPerPoint>
+  <SAN_Tuning_SAN_OperationsTuning_medevacSilverPerPoint_Desc>Серебро, добавляемое к оплате медэвакуации за каждое очко угрозы. Увеличьте значение, чтобы в поздней игре платили больше.</SAN_Tuning_SAN_OperationsTuning_medevacSilverPerPoint_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare_Section>Шансы происшествий с планером</SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare_Section>
+  <SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare>Доля второго пилота планера</SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare>
+  <SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare_Desc>Доля навыка пилотирования (по умолчанию — Интеллект) второго по мастерству пассажира, учитываемая в навыке посадки планера. Увеличьте значение, чтобы второй пилот значил больше.</SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckPerShortfall>Крушение планера из-за слабого пилотирования</SAN_Tuning_SAN_OperationsTuning_gliderWreckPerShortfall>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckPerShortfall_Desc>Добавочный шанс крушения, когда на борту вообще некому пилотировать; уменьшается по мере роста навыка посадки.</SAN_Tuning_SAN_OperationsTuning_gliderWreckPerShortfall_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckPerRoughness>Крушение планера из-за препятствий</SAN_Tuning_SAN_OperationsTuning_gliderWreckPerRoughness>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckPerRoughness_Desc>Добавочный шанс крушения, когда полоса приземления планера полна препятствий; зависит от того, во сколько он врежется.</SAN_Tuning_SAN_OperationsTuning_gliderWreckPerRoughness_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBadPerShortfall>Происшествие с планером из-за слабого пилотирования</SAN_Tuning_SAN_OperationsTuning_gliderBadPerShortfall>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBadPerShortfall_Desc>Суммарный добавочный шанс жёсткой посадки или крушения, когда на борту некому пилотировать. Не должен быть ниже шанса крушения.</SAN_Tuning_SAN_OperationsTuning_gliderBadPerShortfall_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBadPerRoughness>Происшествие с планером из-за препятствий</SAN_Tuning_SAN_OperationsTuning_gliderBadPerRoughness>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBadPerRoughness_Desc>Суммарный добавочный шанс жёсткой посадки или крушения, когда полоса приземления полна препятствий. Не должен быть ниже шанса крушения.</SAN_Tuning_SAN_OperationsTuning_gliderBadPerRoughness_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughTree>Шероховатость деревьев на полосе приземления</SAN_Tuning_SAN_OperationsTuning_gliderRoughTree>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughTree_Desc>Шероховатость, добавляемая за каждое дерево, сбитое скользящим планером. Делится на длину скольжения (10) и даёт 0–1; при 1 применяются полные шансы происшествий от препятствий. Трава и кусты не учитываются.</SAN_Tuning_SAN_OperationsTuning_gliderRoughTree_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughBuilding>Шероховатость построек на полосе приземления</SAN_Tuning_SAN_OperationsTuning_gliderRoughBuilding>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughBuilding_Desc>Шероховатость, добавляемая за каждую постройку, которую задел скользящий планер, разрушена она или нет.</SAN_Tuning_SAN_OperationsTuning_gliderRoughBuilding_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughWall>Шероховатость стен на полосе приземления</SAN_Tuning_SAN_OperationsTuning_gliderRoughWall>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughWall_Desc>Дополнительная шероховатость сверх значения постройки, если то, во что он врезался, непроходимо, как стена; здесь планер останавливается.</SAN_Tuning_SAN_OperationsTuning_gliderRoughWall_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughStop>Шероховатость остановки на полосе приземления</SAN_Tuning_SAN_OperationsTuning_gliderRoughStop>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughStop_Desc>Шероховатость, добавляемая за каждый объект, когда планер останавливает что-то, что он не может разрушить (склон горы и т. п.).</SAN_Tuning_SAN_OperationsTuning_gliderRoughStop_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughStopSoft>Шероховатость мягкой остановки на полосе приземления</SAN_Tuning_SAN_OperationsTuning_gliderRoughStopSoft>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughStopSoft_Desc>Шероховатость, добавляемая за каждый объект, когда планер останавливается о другой корпус планера или, если это наш или союзный планер, о что-то наше (оба не разрушены).</SAN_Tuning_SAN_OperationsTuning_gliderRoughStopSoft_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Section>Урон от происшествий с планером</SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Section>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage>Урон от наезда планера</SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Desc>Тупой урон, который один раз получает каждый, кто окажется на пути скользящего на посадку планера.</SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRunBuildingDamage>Урон планера по постройкам</SAN_Tuning_SAN_OperationsTuning_gliderRunBuildingDamage>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRunBuildingDamage_Desc>Тупой урон, который скользящий на посадку планер наносит каждой постройке на пути; урон идёт по прочности материала: деревянные стены обычно ломаются, сталь и камень выдерживают. Планер останавливается перед тем, что устояло.</SAN_Tuning_SAN_OperationsTuning_gliderRunBuildingDamage_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderVehicleRoughKnocks>Ударов по технике при жёсткой посадке</SAN_Tuning_SAN_OperationsTuning_gliderVehicleRoughKnocks>
+  <SAN_Tuning_SAN_OperationsTuning_gliderVehicleRoughKnocks_Desc>Число ударов, которые получает перевозимая техника при жёсткой посадке планера.</SAN_Tuning_SAN_OperationsTuning_gliderVehicleRoughKnocks_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderVehicleWreckKnocks>Ударов по технике при крушении</SAN_Tuning_SAN_OperationsTuning_gliderVehicleWreckKnocks>
+  <SAN_Tuning_SAN_OperationsTuning_gliderVehicleWreckKnocks_Desc>Число ударов, которые получает перевозимая техника при крушении планера.</SAN_Tuning_SAN_OperationsTuning_gliderVehicleWreckKnocks_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderVehicleKnockDamage>Урон от удара по технике</SAN_Tuning_SAN_OperationsTuning_gliderVehicleKnockDamage>
+  <SAN_Tuning_SAN_OperationsTuning_gliderVehicleKnockDamage_Desc>Тупой урон за удар по технике, перевозимой при происшествии с планером.</SAN_Tuning_SAN_OperationsTuning_gliderVehicleKnockDamage_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughBruiseChance>Шанс ушиба при жёсткой посадке</SAN_Tuning_SAN_OperationsTuning_gliderRoughBruiseChance>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughBruiseChance_Desc>Шанс, что каждый пассажир получит ушиб при жёсткой посадке планера. Увеличьте значение, чтобы травм было больше.</SAN_Tuning_SAN_OperationsTuning_gliderRoughBruiseChance_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughBruiseDamage>Урон ушиба при жёсткой посадке</SAN_Tuning_SAN_OperationsTuning_gliderRoughBruiseDamage>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRoughBruiseDamage_Desc>Тупой урон пассажиру, получившему ушиб при жёсткой посадке планера.</SAN_Tuning_SAN_OperationsTuning_gliderRoughBruiseDamage_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckBlows>Ударов на пассажира при крушении</SAN_Tuning_SAN_OperationsTuning_gliderWreckBlows>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckBlows_Desc>Число ударов, которые получает каждый пассажир при крушении планера.</SAN_Tuning_SAN_OperationsTuning_gliderWreckBlows_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckBlowDamage>Урон удара при крушении</SAN_Tuning_SAN_OperationsTuning_gliderWreckBlowDamage>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckBlowDamage_Desc>Тупой урон за удар по пассажирам при крушении планера. Увеличьте значение, чтобы чаще ломались кости.</SAN_Tuning_SAN_OperationsTuning_gliderWreckBlowDamage_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckCutChance>Шанс пореза при крушении</SAN_Tuning_SAN_OperationsTuning_gliderWreckCutChance>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckCutChance_Desc>Шанс, что каждый пассажир будет порезан обломками при крушении планера. Резаные раны кровоточат.</SAN_Tuning_SAN_OperationsTuning_gliderWreckCutChance_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckCutDamage>Урон пореза при крушении</SAN_Tuning_SAN_OperationsTuning_gliderWreckCutDamage>
+  <SAN_Tuning_SAN_OperationsTuning_gliderWreckCutDamage_Desc>Режущий урон пассажиру, порезанному при крушении планера.</SAN_Tuning_SAN_OperationsTuning_gliderWreckCutDamage_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallBlows_Section>Падения с небесного крюка</SAN_Tuning_SAN_OperationsTuning_skyhookFallBlows_Section>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallBlows>Удары при падении с небесного крюка</SAN_Tuning_SAN_OperationsTuning_skyhookFallBlows>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookFallBlows_Desc>Число ударов, которые получает человек (или техника), падающий с троса сбитого самолёта. Увеличьте значение, чтобы выживать удавалось реже.</SAN_Tuning_SAN_OperationsTuning_skyhookFallBlows_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderTowHeadway_Section>Буксировка планеров</SAN_Tuning_SAN_OperationsTuning_gliderTowHeadway_Section>
+  <SAN_Tuning_SAN_OperationsTuning_gliderTowHeadway>Длина буксировочного троса планера</SAN_Tuning_SAN_OperationsTuning_gliderTowHeadway>
+  <SAN_Tuning_SAN_OperationsTuning_gliderTowHeadway_Desc>Расстояние от центра транспортного самолёта до первого буксируемого планера. Только визуальный эффект.</SAN_Tuning_SAN_OperationsTuning_gliderTowHeadway_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderTowSpacing>Интервал между буксируемыми планерами</SAN_Tuning_SAN_OperationsTuning_gliderTowSpacing>
+  <SAN_Tuning_SAN_OperationsTuning_gliderTowSpacing_Desc>Расстояние между планерами, буксируемыми друг за другом. Только визуальный эффект.</SAN_Tuning_SAN_OperationsTuning_gliderTowSpacing_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_strandedCoverRadius_Section>Место эвакуации</SAN_Tuning_SAN_OperationsTuning_strandedCoverRadius_Section>
+  <SAN_Tuning_SAN_OperationsTuning_strandedCoverRadius>Радиус укрытия застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_strandedCoverRadius>
+  <SAN_Tuning_SAN_OperationsTuning_strandedCoverRadius_Desc>Радиус укрытия вокруг застрявшего отряда на месте эвакуации. Чем шире, тем сильнее отряд рассредоточивается.</SAN_Tuning_SAN_OperationsTuning_strandedCoverRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderFlakShortfall_Section>Планеры под зенитным огнём</SAN_Tuning_SAN_OperationsTuning_gliderFlakShortfall_Section>
+  <SAN_Tuning_SAN_OperationsTuning_gliderFlakShortfall>Падение навыка пилотирования планера при зенитном попадании</SAN_Tuning_SAN_OperationsTuning_gliderFlakShortfall>
+  <SAN_Tuning_SAN_OperationsTuning_gliderFlakShortfall_Desc>Насколько ухудшается пилотирование планера за каждое попадание зенитного орудия (100% — как будто некому пилотировать). Увеличьте значение, чтобы после попаданий было больше происшествий.</SAN_Tuning_SAN_OperationsTuning_gliderFlakShortfall_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBreakupWood>Древесина разбитого планера</SAN_Tuning_SAN_OperationsTuning_gliderBreakupWood>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBreakupWood_Desc>Сколько обломков («Обломки разбитого планера») оставляет планер, разрушенный зенитным огнём. Те, кто на борту, живут или умирают согласно «Шансу выживания при разрушении планера».</SAN_Tuning_SAN_OperationsTuning_gliderBreakupWood_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBreakupBlastRadius>Радиус взрыва разрушенного планера</SAN_Tuning_SAN_OperationsTuning_gliderBreakupBlastRadius>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBreakupBlastRadius_Desc>Радиус взрыва в месте падения планера, разрушенного зенитным огнём; урон берётся из настройки «Урон взрыва при крушении». Чем шире, тем сильнее страдает всё вокруг.</SAN_Tuning_SAN_OperationsTuning_gliderBreakupBlastRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints_Section>Место медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints_Section>
+  <SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints>Сила медиков медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints>
+  <SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints_Desc>Очки угрозы медиков заказчика, охраняющих пациента на месте медэвакуации. Увеличьте значение, чтобы медики были крепче.</SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacMedicMax>Макс. число медиков медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacMedicMax>
+  <SAN_Tuning_SAN_OperationsTuning_medevacMedicMax_Desc>Наибольшее число медиков, охраняющих пациента на месте медэвакуации.</SAN_Tuning_SAN_OperationsTuning_medevacMedicMax_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionWaveMax_Section>Прочее по заданиям</SAN_Tuning_SAN_OperationsTuning_extractionWaveMax_Section>
+  <SAN_Tuning_SAN_OperationsTuning_extractionWaveMax>Макс. размер волны при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionWaveMax>
+  <SAN_Tuning_SAN_OperationsTuning_extractionWaveMax_Desc>Наибольшее число врагов в одной волне на месте эвакуации, какими бы высокими ни были очки.</SAN_Tuning_SAN_OperationsTuning_extractionWaveMax_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobClientWeight>Предпочтение фракций по заданиям</SAN_Tuning_SAN_OperationsTuning_jobClientWeight>
+  <SAN_Tuning_SAN_OperationsTuning_jobClientWeight_Desc>Фракции, спасающие товарищей, предлагают задания на эвакуацию во столько раз чаще остальных. 1 — без предпочтения.</SAN_Tuning_SAN_OperationsTuning_jobClientWeight_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyGuardRadius>Дистанция охраны припасов</SAN_Tuning_SAN_OperationsTuning_supplyGuardRadius>
+  <SAN_Tuning_SAN_OperationsTuning_supplyGuardRadius_Desc>Пока наш колонист находится в пределах этой дистанции от ящика с припасами, осаждающие не забирают его. Чем выше, тем издалека можно охранять.</SAN_Tuning_SAN_OperationsTuning_supplyGuardRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_strandedCoverDensity>Плотность укрытия застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_strandedCoverDensity>
+  <SAN_Tuning_SAN_OperationsTuning_strandedCoverDensity_Desc>Шанс, что в каждой клетке кольца из мешков с песком вокруг застрявшего отряда будет мешок (остальные — промежутки). Чем выше, тем плотнее укрытие.</SAN_Tuning_SAN_OperationsTuning_strandedCoverDensity_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_strandedDefendRadius>Радиус обороны застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_strandedDefendRadius>
+  <SAN_Tuning_SAN_OperationsTuning_strandedDefendRadius_Desc>Насколько далеко застрявший отряд отходит, удерживая позицию. Чем выше, тем шире они перемещаются.</SAN_Tuning_SAN_OperationsTuning_strandedDefendRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_extractionPatrolMinDistance>Дистанция патруля застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_extractionPatrolMinDistance>
+  <SAN_Tuning_SAN_OperationsTuning_extractionPatrolMinDistance_Desc>Вражеский патруль входит с края не ближе этого расстояния от отряда. Чем выше, тем издалека он приходит.</SAN_Tuning_SAN_OperationsTuning_extractionPatrolMinDistance_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacDefendRadius>Радиус обороны медиков медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacDefendRadius>
+  <SAN_Tuning_SAN_OperationsTuning_medevacDefendRadius_Desc>Насколько далеко медики места медэвакуации отходят, удерживая его. Чем выше, тем шире они перемещаются.</SAN_Tuning_SAN_OperationsTuning_medevacDefendRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacCampRoom>Размер места медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacCampRoom>
+  <SAN_Tuning_SAN_OperationsTuning_medevacCampRoom_Desc>Место пациента выбирается там, где земля в этом радиусе в основном сухая. Чем выше, тем шире ищется полянка (на маленькой карте её может не быть).</SAN_Tuning_SAN_OperationsTuning_medevacCampRoom_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacClearRadius>Расчистка места медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacClearRadius>
+  <SAN_Tuning_SAN_OperationsTuning_medevacClearRadius_Desc>Деревья, камни и крыша в этом радиусе от пациента убираются. Чем выше, тем шире освобождается пространство.</SAN_Tuning_SAN_OperationsTuning_medevacClearRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefendExtraRadius>Доп. радиус защитников снабжения</SAN_Tuning_SAN_OperationsTuning_supplyDefendExtraRadius>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDefendExtraRadius_Desc>Защитники места снабжения держатся до радиуса кольца плюс это значение. Чем выше, тем шире они рассредоточены.</SAN_Tuning_SAN_OperationsTuning_supplyDefendExtraRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyBesiegerSpreadRadius>Разброс осаждающих у места снабжения</SAN_Tuning_SAN_OperationsTuning_supplyBesiegerSpreadRadius>
+  <SAN_Tuning_SAN_OperationsTuning_supplyBesiegerSpreadRadius_Desc>Насколько далеко осаждающие места снабжения стоят и бродят вокруг своего лагеря. Чем выше, тем шире они расходятся.</SAN_Tuning_SAN_OperationsTuning_supplyBesiegerSpreadRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyBesiegerDefendRadius>Радиус обороны осаждающих у места снабжения</SAN_Tuning_SAN_OperationsTuning_supplyBesiegerDefendRadius>
+  <SAN_Tuning_SAN_OperationsTuning_supplyBesiegerDefendRadius_Desc>Насколько далеко осаждающие места снабжения отходят, удерживая лагерь. Чем выше, тем дальше они выходят.</SAN_Tuning_SAN_OperationsTuning_supplyBesiegerDefendRadius_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBreakupSurviveChance>Шанс выживания при разрушении планера</SAN_Tuning_SAN_OperationsTuning_gliderBreakupSurviveChance>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBreakupSurviveChance_Desc>Шанс, что каждый человек на борту разрушенного в воздухе планера выживет. Выжившие получают ранения осколками. Чем выше, тем больше выживших.</SAN_Tuning_SAN_OperationsTuning_gliderBreakupSurviveChance_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBreakupWoodDef>Обломки разбитого планера</SAN_Tuning_SAN_OperationsTuning_gliderBreakupWoodDef>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBreakupWoodDef_Desc>Что оставляет разрушенный планер в количестве «Древесины разбитого планера». По умолчанию — древесина.</SAN_Tuning_SAN_OperationsTuning_gliderBreakupWoodDef_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacTendQuality>Качество обработки ран в заданиях эвакуации и медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacTendQuality>
+  <SAN_Tuning_SAN_OperationsTuning_medevacTendQuality_Desc>Качество первой помощи, уже оказанной раненым на местах эвакуации застрявшего отряда и медэвакуации (обработанная рана перестаёт кровоточить независимо от качества). Чем выше, тем меньше инфекций и быстрее заживление.</SAN_Tuning_SAN_OperationsTuning_medevacTendQuality_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyCampDistance>Расстояние до лагеря осаждающих</SAN_Tuning_SAN_OperationsTuning_supplyCampDistance>
+  <SAN_Tuning_SAN_OperationsTuning_supplyCampDistance_Desc>На каком расстоянии от центра кольца снабжения осаждающие ставят лагерь (меньше на маленьких картах). Чем выше, тем дальше лагерь.</SAN_Tuning_SAN_OperationsTuning_supplyCampDistance_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyCampEdgeMargin>Отступ лагеря осаждающих от края карты</SAN_Tuning_SAN_OperationsTuning_supplyCampEdgeMargin>
+  <SAN_Tuning_SAN_OperationsTuning_supplyCampEdgeMargin_Desc>На сколько клеток лагерь осаждающих отступает от края карты. Чем выше, тем дальше он забирается внутрь.</SAN_Tuning_SAN_OperationsTuning_supplyCampEdgeMargin_Desc>
+  <SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill_Section>Радиоторговля</SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill_Section>
+  <SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill>Комиссия радиоторговли (плохие отношения)</SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill>
+  <SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill_Desc>Доля, удерживаемая при радиоторговле с фракцией при доброжелательности 0 и ниже: покупка дороже, продажа дешевле. Чем выше, тем вам хуже.</SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill_Desc>
+  <SAN_Tuning_SAN_RadioTuning_feeAtFullGoodwill>Комиссия радиоторговли (хорошие отношения)</SAN_Tuning_SAN_RadioTuning_feeAtFullGoodwill>
+  <SAN_Tuning_SAN_RadioTuning_feeAtFullGoodwill_Desc>Доля, удерживаемая при радиоторговле с фракцией при доброжелательности 100. Между 0 и 100 комиссия плавно меняется между двумя значениями. Чем выше, тем дороже.</SAN_Tuning_SAN_RadioTuning_feeAtFullGoodwill_Desc>
+  <SAN_Tuning_SAN_RadioTuning_restockDays>Обновление ассортимента радиоторговли</SAN_Tuning_SAN_RadioTuning_restockDays>
+  <SAN_Tuning_SAN_RadioTuning_restockDays_Desc>Как часто обновляется ассортимент радиоторговца. Даже если скупить всё, новое не поступит, пока не пройдёт этот срок.</SAN_Tuning_SAN_RadioTuning_restockDays_Desc>
+  <SAN_Tuning_SAN_RadioTuning_deliveryHours>Время доставки по радио</SAN_Tuning_SAN_RadioTuning_deliveryHours>
+  <SAN_Tuning_SAN_RadioTuning_deliveryHours_Desc>Через сколько после радиосделки транспортный самолёт Ретара прилетит к грузовому крюку (диапазон): он подхватывает проданное вами и сбрасывает на парашютах купленное.</SAN_Tuning_SAN_RadioTuning_deliveryHours_Desc>
+  <SAN_Tuning_SAN_RadioTuning_crateSize>Размер ящика для доставки по радио</SAN_Tuning_SAN_RadioTuning_crateSize>
+  <SAN_Tuning_SAN_RadioTuning_crateSize_Desc>Сколько стопок товаров упаковывается в один парашютный ящик. Чем ниже, тем больше мелких ящиков.</SAN_Tuning_SAN_RadioTuning_crateSize_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel_Section>Тягач «Варан»</SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel_Section>
+  <SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel>Экономичность тягача «Варан»</SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel>
+  <SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel_Desc>Сколько клеток тягач «Варан» (полугусеничный мотоцикл) проезжает на 1 топлива. Чем выше, тем меньше топлива расходуется.</SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_kettenkradTowingFuelFactor>Расход топлива тягача «Варан» при буксировке</SAN_Tuning_SAN_VehicleTuning_kettenkradTowingFuelFactor>
+  <SAN_Tuning_SAN_VehicleTuning_kettenkradTowingFuelFactor_Desc>Множитель расхода топлива, когда тягач «Варан» буксирует орудие. 1 — как при движении без прицепа.</SAN_Tuning_SAN_VehicleTuning_kettenkradTowingFuelFactor_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel_Section>Бронеавтомобили</SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel_Section>
+  <SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel>Экономичность бронеавтомобиля</SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel>
+  <SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel_Desc>Сколько клеток бронеавтомобиль проезжает на 1 топлива. Чем выше, тем меньше топлива расходуется.</SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankMoveFireIntervalFactor>Интервал стрельбы бронеавтомобиля на ходу</SAN_Tuning_SAN_VehicleTuning_tankMoveFireIntervalFactor>
+  <SAN_Tuning_SAN_VehicleTuning_tankMoveFireIntervalFactor_Desc>Если в настройках включена стрельба на ходу, время между выстрелами движущегося бронеавтомобиля умножается на это значение. Чем выше, тем медленнее он стреляет.</SAN_Tuning_SAN_VehicleTuning_tankMoveFireIntervalFactor_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankMoveFireAccuracyFactor>Точность стрельбы бронеавтомобиля на ходу</SAN_Tuning_SAN_VehicleTuning_tankMoveFireAccuracyFactor>
+  <SAN_Tuning_SAN_VehicleTuning_tankMoveFireAccuracyFactor_Desc>Множитель шанса попадания при стрельбе бронеавтомобиля на ходу. Чем ниже, тем чаще промахи.</SAN_Tuning_SAN_VehicleTuning_tankMoveFireAccuracyFactor_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankOnTargetDegrees>Допуск наведения башни бронеавтомобиля</SAN_Tuning_SAN_VehicleTuning_tankOnTargetDegrees>
+  <SAN_Tuning_SAN_VehicleTuning_tankOnTargetDegrees_Desc>Башня, оказавшаяся в пределах этого угла от цели, считается наведённой и стреляет. Чем выше, тем раньше она открывает огонь и меньше доворачивается.</SAN_Tuning_SAN_VehicleTuning_tankOnTargetDegrees_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankTeaTimeSlack>Допуск угла чаепития бронеавтомобиля</SAN_Tuning_SAN_VehicleTuning_tankTeaTimeSlack>
+  <SAN_Tuning_SAN_VehicleTuning_tankTeaTimeSlack_Desc>Если угол чаепития (корпус развёрнут так, чтобы лобовая броня смотрела на врага) отклоняется меньше чем на это значение, бронеавтомобиль не доворачивается. Чем ниже, тем чаще он будет перестраиваться.</SAN_Tuning_SAN_VehicleTuning_tankTeaTimeSlack_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankDismountSight>Дистанция спешивания пехоты с вражеского бронеавтомобиля</SAN_Tuning_SAN_VehicleTuning_tankDismountSight>
+  <SAN_Tuning_SAN_VehicleTuning_tankDismountSight_Desc>Пехота, едущая на вражеском бронеавтомобиле, спрыгивает в бой, как только наши люди оказываются в пределах этой дистанции.</SAN_Tuning_SAN_VehicleTuning_tankDismountSight_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankLoadTicks_Section>Снаряды бронеавтомобиля</SAN_Tuning_SAN_VehicleTuning_tankLoadTicks_Section>
+  <SAN_Tuning_SAN_VehicleTuning_tankLoadTicks>Время загрузки снарядов в бронеавтомобиль</SAN_Tuning_SAN_VehicleTuning_tankLoadTicks>
+  <SAN_Tuning_SAN_VehicleTuning_tankLoadTicks_Desc>Сколько времени колонист загружает снаряды в боеукладку бронеавтомобиля. Это не перезарядка между выстрелами.</SAN_Tuning_SAN_VehicleTuning_tankLoadTicks_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankShotHoldTicks>Пауза после выстрела главного орудия бронеавтомобиля</SAN_Tuning_SAN_VehicleTuning_tankShotHoldTicks>
+  <SAN_Tuning_SAN_VehicleTuning_tankShotHoldTicks_Desc>Сколько времени спаренный пулемёт молчит после выстрела главного орудия (из-за дульной волны и отдачи). Затем начинается перезарядка главного орудия.</SAN_Tuning_SAN_VehicleTuning_tankShotHoldTicks_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Section>Ремонт техники</SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Section>
+  <SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity>Время ремонта техники</SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity>
+  <SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Desc>Сколько времени колонист со скоростью строительства 100% тратит на исправление 1 единицы повреждения техники. Чем выше, тем медленнее идёт ремонт.</SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_repairXpPerTick>Опыт за ремонт техники</SAN_Tuning_SAN_VehicleTuning_repairXpPerTick>
+  <SAN_Tuning_SAN_VehicleTuning_repairXpPerTick_Desc>Опыт строительства, получаемый за каждый тик ремонта техники. Увеличьте значение, чтобы быстрее учиться.</SAN_Tuning_SAN_VehicleTuning_repairXpPerTick_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraOneGunDefenders_Section>ПВО вражеской базы</SAN_Tuning_SAN_VehicleTuning_velvaraOneGunDefenders_Section>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraOneGunDefenders>Вражеская база: 1 зенитное орудие (защитников от)</SAN_Tuning_SAN_VehicleTuning_velvaraOneGunDefenders>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraOneGunDefenders_Desc>Вражеская база, где не меньше этого числа защитников, держит одну «Велвару» (зенитное орудие).</SAN_Tuning_SAN_VehicleTuning_velvaraOneGunDefenders_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraTwoGunDefenders>Вражеская база: 2 зенитных орудия (защитников от)</SAN_Tuning_SAN_VehicleTuning_velvaraTwoGunDefenders>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraTwoGunDefenders_Desc>Вражеская база, где не меньше этого числа защитников, держит две «Велвары» (зенитных орудия).</SAN_Tuning_SAN_VehicleTuning_velvaraTwoGunDefenders_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds>Запасные снаряды зенитного орудия</SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds_Desc>Запасные снаряды, сложенные рядом с зенитными орудиями вражеских баз и рейдов, а также с одолженными союзниками орудиями. Снаряды, заряженные в орудие, не считаются.</SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing>Интервал между зенитными орудиями</SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing_Desc>На каком расстоянии друг от друга ставят зенитные орудия, когда размещают несколько сразу: орудия вражеских баз и фронтовых штабов, а также одолженные союзником. Чем выше, тем шире они расставлены (может поместиться меньше орудий, в том числе одолженных).</SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius>Поиск места для зенитного орудия (ближний)</SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius_Desc>Первое кольцо, в котором ищется место для зенитных орудий вражеских баз, фронтовых штабов и одолженных союзником. Здесь рассматриваются только просторные клетки, куда помещается корпус.</SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotMidRadius>Поиск места для зенитного орудия (средний)</SAN_Tuning_SAN_VehicleTuning_velvaraSpotMidRadius>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotMidRadius_Desc>Более широкое кольцо, которое ищется, если в ближнем места нет. Всё ещё только просторные клетки.</SAN_Tuning_SAN_VehicleTuning_velvaraSpotMidRadius_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotFarRadius>Поиск места для зенитного орудия (дальний)</SAN_Tuning_SAN_VehicleTuning_velvaraSpotFarRadius>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotFarRadius_Desc>Последнее проверяемое кольцо; здесь достаточно одной свободной клетки. Если её нет, орудие не размещается.</SAN_Tuning_SAN_VehicleTuning_velvaraSpotFarRadius_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotEdgeMargin>Отступ места зенитного орудия от края карты</SAN_Tuning_SAN_VehicleTuning_velvaraSpotEdgeMargin>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotEdgeMargin_Desc>Места для зенитных орудий ищутся только на таком расстоянии от края карты и дальше.</SAN_Tuning_SAN_VehicleTuning_velvaraSpotEdgeMargin_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_alarmHoldTicks_Section>Воздушная тревога</SAN_Tuning_SAN_VehicleTuning_alarmHoldTicks_Section>
+  <SAN_Tuning_SAN_VehicleTuning_alarmHoldTicks>Удержание воздушной тревоги</SAN_Tuning_SAN_VehicleTuning_alarmHoldTicks>
+  <SAN_Tuning_SAN_VehicleTuning_alarmHoldTicks_Desc>Сколько времени воздушная тревога остаётся включённой после того, как замечен последний вражеский самолёт.</SAN_Tuning_SAN_VehicleTuning_alarmHoldTicks_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks_Section>Звукоулавливатель и прожектор</SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks_Section>
+  <SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks>Раннее предупреждение звукоулавливателя</SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks>
+  <SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks_Desc>Со звукоулавливателем вражеские самолёты слышны, и тревога звучит за столько времени до их появления. Чем выше, тем раньше предупреждение.</SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_searchlightReach>Дальность прожектора</SAN_Tuning_SAN_VehicleTuning_searchlightReach>
+  <SAN_Tuning_SAN_VehicleTuning_searchlightReach_Desc>Ночью включённый прожектор подсвечивает самолёты в этом радиусе; по подсвеченным целям зенитные орудия попадают так же хорошо, как днём.</SAN_Tuning_SAN_VehicleTuning_searchlightReach_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_searchlightSweepDegrees>Угол сканирования прожектора</SAN_Tuning_SAN_VehicleTuning_searchlightSweepDegrees>
+  <SAN_Tuning_SAN_VehicleTuning_searchlightSweepDegrees_Desc>Насколько луч отклоняется в обе стороны, когда цели нет. Только визуальный эффект.</SAN_Tuning_SAN_VehicleTuning_searchlightSweepDegrees_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_searchlightSweepLength>Длина луча прожектора</SAN_Tuning_SAN_VehicleTuning_searchlightSweepLength>
+  <SAN_Tuning_SAN_VehicleTuning_searchlightSweepLength_Desc>Длина луча, отрисовываемого при отсутствии цели. Только визуальный эффект.</SAN_Tuning_SAN_VehicleTuning_searchlightSweepLength_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_tankThreatMinRange_Section>Поведение техники</SAN_Tuning_SAN_VehicleTuning_tankThreatMinRange_Section>
+  <SAN_Tuning_SAN_VehicleTuning_tankThreatMinRange>Дальность поиска врагов бронеавтомобилем</SAN_Tuning_SAN_VehicleTuning_tankThreatMinRange>
+  <SAN_Tuning_SAN_VehicleTuning_tankThreatMinRange_Desc>Минимальная дистанция, на которой бронеавтомобиль ищет врагов, выбирая угол чаепития. Если дальность главного орудия больше, используется она.</SAN_Tuning_SAN_VehicleTuning_tankThreatMinRange_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_fieldGunTurnCooldownTicks>Задержка поворота вражеского полевого орудия</SAN_Tuning_SAN_VehicleTuning_fieldGunTurnCooldownTicks>
+  <SAN_Tuning_SAN_VehicleTuning_fieldGunTurnCooldownTicks_Desc>Сколько времени вражеское полевое орудие ждёт после поворота, прежде чем повернуться снова. Чем ниже, тем чаще оно поворачивается.</SAN_Tuning_SAN_VehicleTuning_fieldGunTurnCooldownTicks_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_fieldGunTargetPickTicks>Интервал выбора цели полевым или зенитным орудием</SAN_Tuning_SAN_VehicleTuning_fieldGunTargetPickTicks>
+  <SAN_Tuning_SAN_VehicleTuning_fieldGunTargetPickTicks_Desc>Как часто полевое или зенитное орудие, стреляющее по своей воле, заново выбирает цель. Чем ниже, тем быстрее реакция (немного тяжелее для производительности).</SAN_Tuning_SAN_VehicleTuning_fieldGunTargetPickTicks_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_enemyOwnTargetTicks>Удержание цели вражеским бронеавтомобилем</SAN_Tuning_SAN_VehicleTuning_enemyOwnTargetTicks>
+  <SAN_Tuning_SAN_VehicleTuning_enemyOwnTargetTicks_Desc>Сколько времени вражеский бронеавтомобиль держится выбранной им цели, прежде чем снова подчиниться приказам своего рейда.</SAN_Tuning_SAN_VehicleTuning_enemyOwnTargetTicks_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_aboutFaceCostFactor>Время поворота техники</SAN_Tuning_SAN_VehicleTuning_aboutFaceCostFactor>
+  <SAN_Tuning_SAN_VehicleTuning_aboutFaceCostFactor_Desc>Дополнительное время, которое техника тратит на поворот при движении; полный разворот занимает 1 + это значение обычного шага. Чем выше, тем медленнее поворот.</SAN_Tuning_SAN_VehicleTuning_aboutFaceCostFactor_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders_Section>Размер вражеской базы</SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders_Section>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders>Диапазон защитников вражеской базы</SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders_Desc>Каждая вражеская база получает постоянное число защитников из этого диапазона; сравнение с порогами для 1 и 2 орудий определяет число её зенитных орудий.</SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders_Desc>
+  <SAN_Tuning_SAN_RaidTuning_tankPoints_Section>Бронеавтомобили в рейдах</SAN_Tuning_SAN_RaidTuning_tankPoints_Section>
+  <SAN_Tuning_SAN_RaidTuning_tankPoints>Порог бронеавтомобиля в рейде</SAN_Tuning_SAN_RaidTuning_tankPoints>
+  <SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>Начиная с такого числа очков угрозы вражеский канопьерский рейд приводит один бронеавтомобиль с шансом «Шанс бронеавтомобиля в рейде». Бронеавтомобиль и его экипаж берутся из очков рейда, поэтому пехоты будет на столько же меньше (как в ванили). Увеличьте значение, чтобы бронеавтомобили приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_twoTankPoints>Порог двух бронеавтомобилей</SAN_Tuning_SAN_RaidTuning_twoTankPoints>
+  <SAN_Tuning_SAN_RaidTuning_twoTankPoints_Desc>Начиная с такого числа очков угрозы один бронеавтомобиль приходит всегда, а второй — с шансом «Шанс бронеавтомобиля в рейде». Увеличьте значение, чтобы рейды с двумя бронеавтомобилями появлялись позже.</SAN_Tuning_SAN_RaidTuning_twoTankPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_tankChance>Шанс бронеавтомобиля в рейде</SAN_Tuning_SAN_RaidTuning_tankChance>
+  <SAN_Tuning_SAN_RaidTuning_tankChance_Desc>Шанс, что рейд выше порога приведёт бронеавтомобиль; выше порога двух бронеавтомобилей — шанс второго. Увеличьте значение, чтобы чаще встречать бронеавтомобили.</SAN_Tuning_SAN_RaidTuning_tankChance_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryPoints_Section>Полевые и зенитные орудия в рейдах</SAN_Tuning_SAN_RaidTuning_batteryPoints_Section>
+  <SAN_Tuning_SAN_RaidTuning_batteryPoints>Порог орудия в рейде</SAN_Tuning_SAN_RaidTuning_batteryPoints>
+  <SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>Начиная с такого числа очков угрозы вражеский рейд приводит одно полевое или зенитное орудие с шансом «Шанс орудия в рейде». Орудие, тягач «Варан» и их расчёты берутся из очков рейда, поэтому пехоты будет на столько же меньше (как в ванили). Увеличьте значение, чтобы орудия приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_sureBatteryPoints>Порог гарантированного орудия в рейде</SAN_Tuning_SAN_RaidTuning_sureBatteryPoints>
+  <SAN_Tuning_SAN_RaidTuning_sureBatteryPoints_Desc>Начиная с такого числа очков угрозы рейд всегда приводит одно полевое или зенитное орудие. Увеличьте значение, чтобы это происходило позже.</SAN_Tuning_SAN_RaidTuning_sureBatteryPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryChance>Шанс орудия в рейде</SAN_Tuning_SAN_RaidTuning_batteryChance>
+  <SAN_Tuning_SAN_RaidTuning_batteryChance_Desc>Шанс, что рейд выше порога орудий приведёт полевое или зенитное орудие. Увеличьте значение, чтобы чаще встречать орудия.</SAN_Tuning_SAN_RaidTuning_batteryChance_Desc>
+  <SAN_Tuning_SAN_RaidTuning_gliderSquad_Section>Планеры</SAN_Tuning_SAN_RaidTuning_gliderSquad_Section>
+  <SAN_Tuning_SAN_RaidTuning_gliderSquad>Пехоты на планер</SAN_Tuning_SAN_RaidTuning_gliderSquad>
+  <SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>Солдат, перевозимых одним планером, — и во вражеских рейдах, и в союзных планерных штурмах. Уменьшите значение, и те же силы придут на большем числе планеров.</SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>
+  <SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode>Расчёт очков планерного штурма по</SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode>
+  <SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode_Desc>Планерный штурм Ретара урезает пехоту так же, как ванильный рейд, прибывающий этим способом, — по множителю и минимуму очков для этого способа прибытия. Если при таких очках угрозы этот способ не выбирается, штурм не приходит. По умолчанию — ванильное «Высадка в центре» (×0,5 до ×0,3, ничего при 300 очках и ниже).</SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryCacheShells_Section>Размещение вражеских орудий</SAN_Tuning_SAN_RaidTuning_batteryCacheShells_Section>
+  <SAN_Tuning_SAN_RaidTuning_batteryCacheShells>Запасные снаряды вражеского полевого орудия</SAN_Tuning_SAN_RaidTuning_batteryCacheShells>
+  <SAN_Tuning_SAN_RaidTuning_batteryCacheShells_Desc>Снаряды, сложенные рядом с полевым орудием рейда, помимо заряженного. Зенитные орудия используют «Запасные снаряды зенитного орудия» из настроек техники. Больше снарядов — дольше обстрел.</SAN_Tuning_SAN_RaidTuning_batteryCacheShells_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryShellReach>Дальность подноса снарядов вражеским заряжающим</SAN_Tuning_SAN_RaidTuning_batteryShellReach>
+  <SAN_Tuning_SAN_RaidTuning_batteryShellReach_Desc>Как далеко заряжающий вражеского орудия готов идти за снарядом. Увеличьте значение, и будут использоваться снаряды, лежащие дальше.</SAN_Tuning_SAN_RaidTuning_batteryShellReach_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryStandOff>Дистанция вражеского полевого орудия</SAN_Tuning_SAN_RaidTuning_batteryStandOff>
+  <SAN_Tuning_SAN_RaidTuning_batteryStandOff_Desc>Расстояние от места вражеского полевого орудия до наших построек. Уменьшите значение, и орудие встанет ближе.</SAN_Tuning_SAN_RaidTuning_batteryStandOff_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryAAStandOff>Дистанция вражеского зенитного орудия</SAN_Tuning_SAN_RaidTuning_batteryAAStandOff>
+  <SAN_Tuning_SAN_RaidTuning_batteryAAStandOff_Desc>Расстояние от места вражеского зенитного орудия до наших построек; ближе, чем у полевого орудия, чтобы оно доставало до неба над колонией. Уменьшите значение, и оно встанет ближе.</SAN_Tuning_SAN_RaidTuning_batteryAAStandOff_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryTooClose>Мин. дистанция вражеского орудия</SAN_Tuning_SAN_RaidTuning_batteryTooClose>
+  <SAN_Tuning_SAN_RaidTuning_batteryTooClose_Desc>Вражеские орудия никогда не встают ближе этого расстояния к нашим постройкам. Уменьшите значение, и они могут встать прямо рядом с ними.</SAN_Tuning_SAN_RaidTuning_batteryTooClose_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryReach>Расчётная дальность вражеского орудия</SAN_Tuning_SAN_RaidTuning_batteryReach>
+  <SAN_Tuning_SAN_RaidTuning_batteryReach_Desc>Дальность, на которую вражеское орудие ориентируется при выборе места; настоящая дальность не меняется. Увеличьте значение, и оно может выбирать места дальше от целей.</SAN_Tuning_SAN_RaidTuning_batteryReach_Desc>
+  <SAN_Tuning_SAN_RaidTuning_claimSteel_Section>Захват вражеской техники</SAN_Tuning_SAN_RaidTuning_claimSteel_Section>
+  <SAN_Tuning_SAN_RaidTuning_claimSteel>Сталь для захвата техники</SAN_Tuning_SAN_RaidTuning_claimSteel>
+  <SAN_Tuning_SAN_RaidTuning_claimSteel_Desc>Сталь, необходимая, чтобы подлатать брошенную вражескую технику и сделать её нашей. Увеличьте значение, чтобы захват был дороже.</SAN_Tuning_SAN_RaidTuning_claimSteel_Desc>
+  <SAN_Tuning_SAN_RaidTuning_claimComponents>Компоненты для захвата техники</SAN_Tuning_SAN_RaidTuning_claimComponents>
+  <SAN_Tuning_SAN_RaidTuning_claimComponents_Desc>Компоненты, необходимые для захвата вражеской техники. Увеличьте значение, чтобы захват был дороже.</SAN_Tuning_SAN_RaidTuning_claimComponents_Desc>
+  <SAN_Tuning_SAN_RaidTuning_claimWork>Работы для захвата техники</SAN_Tuning_SAN_RaidTuning_claimWork>
+  <SAN_Tuning_SAN_RaidTuning_claimWork_Desc>Сколько времени колонист с обычной скоростью строительства тратит на захват техники; более быстрые строители справляются раньше. Увеличьте значение, чтобы работа заняла дольше.</SAN_Tuning_SAN_RaidTuning_claimWork_Desc>
+  <SAN_Tuning_SAN_RaidTuning_claimXpPerTick>Опыт за захват техники</SAN_Tuning_SAN_RaidTuning_claimXpPerTick>
+  <SAN_Tuning_SAN_RaidTuning_claimXpPerTick_Desc>Опыт строительства, получаемый за каждый тик захвата вражеской техники. Увеличьте значение, чтобы быстрее учиться.</SAN_Tuning_SAN_RaidTuning_claimXpPerTick_Desc>
+  <SAN_Tuning_SAN_RaidTuning_ridersPerTank>Пехотинцев на бронеавтомобиле</SAN_Tuning_SAN_RaidTuning_ridersPerTank>
+  <SAN_Tuning_SAN_RaidTuning_ridersPerTank_Desc>Наибольшее число солдат, едущих на броне вражеского бронеавтомобиля (всего — до «Доли пехоты на бронеавтомобилях»). Увеличьте значение, чтобы с бронеавтомобилями приходило больше пехоты.</SAN_Tuning_SAN_RaidTuning_ridersPerTank_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqMinPoints_Section>Фронтовой штаб</SAN_Tuning_SAN_RaidTuning_hqMinPoints_Section>
+  <SAN_Tuning_SAN_RaidTuning_hqMinPoints>Порог фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqMinPoints>
+  <SAN_Tuning_SAN_RaidTuning_hqMinPoints_Desc>Наименьшие очки угрозы для фронтового штаба — вражеского лагеря на карте мира, который раз за разом шлёт волны на колонию. Увеличьте значение, чтобы штабы появлялись позже.</SAN_Tuning_SAN_RaidTuning_hqMinPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqMinTiles>Мин. расстояние до штаба</SAN_Tuning_SAN_RaidTuning_hqMinTiles>
+  <SAN_Tuning_SAN_RaidTuning_hqMinTiles_Desc>Ближайшее расстояние от колонии, на котором может появиться фронтовой штаб или лагерь похитителей. Увеличьте значение, чтобы они держались дальше.</SAN_Tuning_SAN_RaidTuning_hqMinTiles_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqMaxTiles>Макс. расстояние до штаба</SAN_Tuning_SAN_RaidTuning_hqMaxTiles>
+  <SAN_Tuning_SAN_RaidTuning_hqMaxTiles_Desc>Самое дальнее расстояние от колонии, на котором может появиться фронтовой штаб или лагерь похитителей, по расстоянию пешего пути. Увеличьте значение, и до них будет труднее добраться.</SAN_Tuning_SAN_RaidTuning_hqMaxTiles_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqDeadlineDays>Срок дани фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqDeadlineDays>
+  <SAN_Tuning_SAN_RaidTuning_hqDeadlineDays_Desc>Если фронтовой штаб всё ещё стоит спустя столько дней, его командир требует дань. Увеличьте значение, чтобы было больше времени на удар.</SAN_Tuning_SAN_RaidTuning_hqDeadlineDays_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqGarrisonShare>Размер гарнизона штаба</SAN_Tuning_SAN_RaidTuning_hqGarrisonShare>
+  <SAN_Tuning_SAN_RaidTuning_hqGarrisonShare_Desc>Размер сил, охраняющих фронтовой штаб, как доля очков угрозы операции. Увеличьте значение, чтобы штаб было труднее взять.</SAN_Tuning_SAN_RaidTuning_hqGarrisonShare_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqWaveShare>Размер волны штаба</SAN_Tuning_SAN_RaidTuning_hqWaveShare>
+  <SAN_Tuning_SAN_RaidTuning_hqWaveShare_Desc>Волна отправляется к колонии, когда подкрепления достигают этой доли от исходной численности. Увеличьте значение для более крупных волн; промежуток между ними задаёт «Интервал волн штаба».</SAN_Tuning_SAN_RaidTuning_hqWaveShare_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqDaysPerWave>Интервал волн штаба</SAN_Tuning_SAN_RaidTuning_hqDaysPerWave>
+  <SAN_Tuning_SAN_RaidTuning_hqDaysPerWave_Desc>Сколько дней нужно подкреплениям, чтобы набрать одну волну. Уменьшите значение, чтобы волны приходили чаще.</SAN_Tuning_SAN_RaidTuning_hqDaysPerWave_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqMaxGatheredShare>Предел подкреплений штаба</SAN_Tuning_SAN_RaidTuning_hqMaxGatheredShare>
+  <SAN_Tuning_SAN_RaidTuning_hqMaxGatheredShare_Desc>Наибольшая доля подкреплений, которая может накопиться, от исходной численности, чтобы они не росли бесконечно, пока волны сдерживаются. Не должна быть ниже «Размера волны штаба».</SAN_Tuning_SAN_RaidTuning_hqMaxGatheredShare_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqShellsPerDay>Снарядов штаба в день</SAN_Tuning_SAN_RaidTuning_hqShellsPerDay>
+  <SAN_Tuning_SAN_RaidTuning_hqShellsPerDay_Desc>Сколько снарядов фронтовой штаб получает каждый день для своих полевых орудий, которые стреляют по тем, кто его атакует (никогда по колонии). Увеличьте значение, чтобы штурм был труднее.</SAN_Tuning_SAN_RaidTuning_hqShellsPerDay_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqMaxShells>Предел снарядов штаба</SAN_Tuning_SAN_RaidTuning_hqMaxShells>
+  <SAN_Tuning_SAN_RaidTuning_hqMaxShells_Desc>Наибольшее число снарядов, которое может накопить фронтовой штаб. Увеличьте значение, и штаб, оставленный в покое дольше, будет обстреливать сильнее.</SAN_Tuning_SAN_RaidTuning_hqMaxShells_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomDelayDays>Задержка предложения выкупа</SAN_Tuning_SAN_RaidTuning_hqRansomDelayDays>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomDelayDays_Desc>Сколько дней проходит после захвата командира фронтового штаба, прежде чем его фракция предложит выкуп.</SAN_Tuning_SAN_RaidTuning_hqRansomDelayDays_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomGoodwill>Доброжелательность за выкуп</SAN_Tuning_SAN_RaidTuning_hqRansomGoodwill>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomGoodwill_Desc>Доброжелательность, получаемая с фракцией за возвращение командира за выкуп.</SAN_Tuning_SAN_RaidTuning_hqRansomGoodwill_Desc>
+  <SAN_Tuning_SAN_RaidTuning_commanderWaitTicks_Section>Тактика рейдов</SAN_Tuning_SAN_RaidTuning_commanderWaitTicks_Section>
+  <SAN_Tuning_SAN_RaidTuning_commanderWaitTicks>Ожидание замены командира</SAN_Tuning_SAN_RaidTuning_commanderWaitTicks>
+  <SAN_Tuning_SAN_RaidTuning_commanderWaitTicks_Desc>Если в рейде фракции, у которой есть командиры, ни одного не видно, сколько времени пройдёт, прежде чем самый сильный боец примет командование. Уменьшите значение, чтобы замена появлялась быстрее.</SAN_Tuning_SAN_RaidTuning_commanderWaitTicks_Desc>
+  <SAN_Tuning_SAN_RaidTuning_carrierShare>Доля бойцов, выносящих сбитых с ног</SAN_Tuning_SAN_RaidTuning_carrierShare>
+  <SAN_Tuning_SAN_RaidTuning_carrierShare_Desc>В рейде Ретара — доля бойцов, которые могут одновременно выносить сбитых с ног товарищей. Увеличьте значение, и больше бойцов выйдут из боя, чтобы их вынести.</SAN_Tuning_SAN_RaidTuning_carrierShare_Desc>
+  <SAN_Tuning_SAN_RaidTuning_carrySearchRadius>Дальность поиска сбитых с ног товарищей</SAN_Tuning_SAN_RaidTuning_carrySearchRadius>
+  <SAN_Tuning_SAN_RaidTuning_carrySearchRadius_Desc>Как далеко рейдеры Ретара ходят за сбитыми с ног товарищами. Увеличьте значение, и они будут забирать тех, кто лежит дальше.</SAN_Tuning_SAN_RaidTuning_carrySearchRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays_Section>Похищенные колонисты</SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays_Section>
+  <SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays>Срок спасения похищенного колониста</SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays>
+  <SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays_Desc>Сколько дней колонист, уведённый врагом, содержится в лагере на карте мира. Успейте добраться туда — и он вернётся; после этого он исчезает, как при обычном похищении. Увеличьте значение, чтобы было больше времени на спасение.</SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryDriveTimeout_Section>ИИ вражеских орудий</SAN_Tuning_SAN_RaidTuning_batteryDriveTimeout_Section>
+  <SAN_Tuning_SAN_RaidTuning_batteryDriveTimeout>Тайм-аут подъезда вражеского орудия</SAN_Tuning_SAN_RaidTuning_batteryDriveTimeout>
+  <SAN_Tuning_SAN_RaidTuning_batteryDriveTimeout_Desc>Сколько времени тягач «Варан» (полугусеничная машина, везущая орудие) пытается добраться до выбранного места, прежде чем развернуть орудие там, где оно оказалось. Уменьшите значение, и оно встанет раньше, где бы ни находилось.</SAN_Tuning_SAN_RaidTuning_batteryDriveTimeout_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryFailedPostTicks>Память вражеского орудия о неудачном месте</SAN_Tuning_SAN_RaidTuning_batteryFailedPostTicks>
+  <SAN_Tuning_SAN_RaidTuning_batteryFailedPostTicks_Desc>Сколько времени вражеское орудие избегает места, до которого не смогло добраться, прежде чем попробовать снова.</SAN_Tuning_SAN_RaidTuning_batteryFailedPostTicks_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryIdleBeforeMoving>Простой вражеского орудия перед переездом</SAN_Tuning_SAN_RaidTuning_batteryIdleBeforeMoving>
+  <SAN_Tuning_SAN_RaidTuning_batteryIdleBeforeMoving_Desc>Если стрелять не по чему, сколько времени вражеское полевое орудие ждёт, прежде чем переехать на лучшее место (зенитные орудия остаются). Уменьшите значение, и оно будет двигаться чаще.</SAN_Tuning_SAN_RaidTuning_batteryIdleBeforeMoving_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryPushTimeout>Тайм-аут перекатывания вражеского орудия</SAN_Tuning_SAN_RaidTuning_batteryPushTimeout>
+  <SAN_Tuning_SAN_RaidTuning_batteryPushTimeout_Desc>Сколько времени расчёт вражеского орудия толкает сложенное орудие, прежде чем сдаться и развернуть его на месте.</SAN_Tuning_SAN_RaidTuning_batteryPushTimeout_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryLeaveTimeout>Тайм-аут отхода вражеского орудия</SAN_Tuning_SAN_RaidTuning_batteryLeaveTimeout>
+  <SAN_Tuning_SAN_RaidTuning_batteryLeaveTimeout_Desc>Сколько времени у отступающего рейда есть, чтобы сложить и увезти орудие; после этого всё, что не успели увезти, остаётся. Уменьшите значение, и орудия будут чаще оставаться.</SAN_Tuning_SAN_RaidTuning_batteryLeaveTimeout_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryFailedPostRadius>Радиус места, куда орудие не смогло доехать</SAN_Tuning_SAN_RaidTuning_batteryFailedPostRadius>
+  <SAN_Tuning_SAN_RaidTuning_batteryFailedPostRadius_Desc>Пока действует «Память вражеского орудия о неудачном месте», орудие избегает не только недостижимого места, но и всего в этом радиусе от него. Чем выше, тем дальше оно ищет от заблокированного участка.</SAN_Tuning_SAN_RaidTuning_batteryFailedPostRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryStuckRadius>Радиус застревания вражеского орудия</SAN_Tuning_SAN_RaidTuning_batteryStuckRadius>
+  <SAN_Tuning_SAN_RaidTuning_batteryStuckRadius_Desc>Тягач «Варан», сдавшийся, не отъехав от старта дальше этого расстояния, разворачивает орудие там и открывает огонь (дальше не буксирует).</SAN_Tuning_SAN_RaidTuning_batteryStuckRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batterySearchBackOff>Пауза в поиске места вражеским орудием</SAN_Tuning_SAN_RaidTuning_batterySearchBackOff>
+  <SAN_Tuning_SAN_RaidTuning_batterySearchBackOff_Desc>Если вражеское орудие искало лучшее место и не нашло, оно ждёт столько раз по «Простою вражеского орудия перед переездом», прежде чем искать снова. 1 не добавляет лишнего ожидания (только обычное).</SAN_Tuning_SAN_RaidTuning_batterySearchBackOff_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryGliderClearance>Запас дистанции при посадке вражеского орудия с планера</SAN_Tuning_SAN_RaidTuning_batteryGliderClearance>
+  <SAN_Tuning_SAN_RaidTuning_batteryGliderClearance_Desc>Если место посадки вражеского орудия, прибывшего на планере, ближе к центру колонии, чем «Дистанция вражеского полевого орудия» плюс это значение, оно садится в другом месте ближе к краю карты. Чем выше, тем чаще так происходит.</SAN_Tuning_SAN_RaidTuning_batteryGliderClearance_Desc>
+  <SAN_Tuning_SAN_RaidTuning_gliderScatter_Section>Вражеские планеры</SAN_Tuning_SAN_RaidTuning_gliderScatter_Section>
+  <SAN_Tuning_SAN_RaidTuning_gliderScatter>Разброс вражеских планеров</SAN_Tuning_SAN_RaidTuning_gliderScatter>
+  <SAN_Tuning_SAN_RaidTuning_gliderScatter_Desc>Радиус, в пределах которого вражеские планеры рассредоточиваются при посадке. Уменьшите значение, и они будут садиться кучно.</SAN_Tuning_SAN_RaidTuning_gliderScatter_Desc>
+  <SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Section>Массовое десантирование Ретара</SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Section>
+  <SAN_Tuning_SAN_RaidTuning_dropBlockRadius>Радиус массового десантирования</SAN_Tuning_SAN_RaidTuning_dropBlockRadius>
+  <SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Desc>При массовом десантировании Ретара (фракции с множеством солдат) — на каком расстоянии от места высадки приземляются десантники. Уменьшите значение, и их скопление будет плотнее.</SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_dropBlockSeparation>Интервал массового десантирования</SAN_Tuning_SAN_RaidTuning_dropBlockSeparation>
+  <SAN_Tuning_SAN_RaidTuning_dropBlockSeparation_Desc>Наименьшее расстояние между десантниками при массовом десантировании Ретара.</SAN_Tuning_SAN_RaidTuning_dropBlockSeparation_Desc>
+  <SAN_Tuning_SAN_RaidTuning_dropInsetFromEdge>Отступ массового десантирования от края</SAN_Tuning_SAN_RaidTuning_dropInsetFromEdge>
+  <SAN_Tuning_SAN_RaidTuning_dropInsetFromEdge_Desc>На каком расстоянии от края карты держится место массовой высадки Ретара. Увеличьте значение, и они приземлятся глубже внутрь.</SAN_Tuning_SAN_RaidTuning_dropInsetFromEdge_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeMaxHoldTicks_Section>Осадный лагерь</SAN_Tuning_SAN_RaidTuning_siegeMaxHoldTicks_Section>
+  <SAN_Tuning_SAN_RaidTuning_siegeMaxHoldTicks>Предел сбора осадного лагеря</SAN_Tuning_SAN_RaidTuning_siegeMaxHoldTicks>
+  <SAN_Tuning_SAN_RaidTuning_siegeMaxHoldTicks_Desc>При парашютной осаде — сколько времени проходит, прежде чем она считается собранной, даже если кто-то ещё в воздухе. Уменьшите значение, и лагерь начнёт строиться раньше.</SAN_Tuning_SAN_RaidTuning_siegeMaxHoldTicks_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeStockRadius>Радиус подсчёта припасов осадного лагеря</SAN_Tuning_SAN_RaidTuning_siegeStockRadius>
+  <SAN_Tuning_SAN_RaidTuning_siegeStockRadius_Desc>Радиус, в котором осадный лагерь считает свои миномёты и припасы; всё за его пределами считается отсутствующим.</SAN_Tuning_SAN_RaidTuning_siegeStockRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeLandingGraceTicks>Первый подсчёт припасов осадного лагеря</SAN_Tuning_SAN_RaidTuning_siegeLandingGraceTicks>
+  <SAN_Tuning_SAN_RaidTuning_siegeLandingGraceTicks_Desc>Время после десантирования до первого подсчёта орудий и припасов лагеря, чтобы орудия, ещё летящие в воздухе, не считались отсутствующими.</SAN_Tuning_SAN_RaidTuning_siegeLandingGraceTicks_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeSupplyGraceTicks>Ожидание пополнения осады</SAN_Tuning_SAN_RaidTuning_siegeSupplyGraceTicks>
+  <SAN_Tuning_SAN_RaidTuning_siegeSupplyGraceTicks_Desc>Сколько времени после сброса припасов проходит, прежде чем лагерь проверит необходимость следующего. Уменьшите значение, чтобы пополнения приходили чаще.</SAN_Tuning_SAN_RaidTuning_siegeSupplyGraceTicks_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeSupplySeparation>Интервал сброса припасов при осаде</SAN_Tuning_SAN_RaidTuning_siegeSupplySeparation>
+  <SAN_Tuning_SAN_RaidTuning_siegeSupplySeparation_Desc>Наименьшее расстояние между местами падения ящиков с припасами. Если места не хватает, они падают ближе, внутри лагеря.</SAN_Tuning_SAN_RaidTuning_siegeSupplySeparation_Desc>
+  <SAN_Tuning_SAN_RaidTuning_mortarPointsEach_Section>Размер осады</SAN_Tuning_SAN_RaidTuning_mortarPointsEach_Section>
+  <SAN_Tuning_SAN_RaidTuning_mortarPointsEach>Миномёты осады (очков на один)</SAN_Tuning_SAN_RaidTuning_mortarPointsEach>
+  <SAN_Tuning_SAN_RaidTuning_mortarPointsEach_Desc>Осада приводит один миномёт и ещё по одному за каждые столько очков угрозы. Уменьшите значение, чтобы миномётов было больше.</SAN_Tuning_SAN_RaidTuning_mortarPointsEach_Desc>
+  <SAN_Tuning_SAN_RaidTuning_mortarMax>Предел миномётов осады</SAN_Tuning_SAN_RaidTuning_mortarMax>
+  <SAN_Tuning_SAN_RaidTuning_mortarMax_Desc>Наибольшее число миномётов, которое приводит один осадный рейд.</SAN_Tuning_SAN_RaidTuning_mortarMax_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeMinPoints>Порог осадного рейда</SAN_Tuning_SAN_RaidTuning_siegeMinPoints>
+  <SAN_Tuning_SAN_RaidTuning_siegeMinPoints_Desc>Наименьшие очки угрозы для парашютного осадного рейда. Увеличьте значение, чтобы осады появлялись позже.</SAN_Tuning_SAN_RaidTuning_siegeMinPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Section>Похищенные колонисты</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Section>
+  <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor>Охрана лагеря похитителей</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor>
+  <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Desc>Размер сил врага, охраняющих лагерь, где держат похищенных колонистов, как доля текущих очков угрозы. Увеличьте значение, чтобы спасение было труднее.</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Section>Фронтовой штаб</SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Section>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomPerPower>Выкуп (серебро за ед. боевой мощи)</SAN_Tuning_SAN_RaidTuning_hqRansomPerPower>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Desc>Выкуп за пойманного командира штаба: серебро за единицу его боевой мощи, с округлением до 50. Увеличьте значение для большего выкупа.</SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqDemandAnswerDays>Окно ответа на требование дани штаба</SAN_Tuning_SAN_RaidTuning_hqDemandAnswerDays>
+  <SAN_Tuning_SAN_RaidTuning_hqDemandAnswerDays_Desc>Сколько дней отведено на ответ на требование дани фронтового штаба; после этого оно считается отклонённым, и все оставшиеся силы штаба приходят разом.</SAN_Tuning_SAN_RaidTuning_hqDemandAnswerDays_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomAnswerDays>Окно ответа на выкуп</SAN_Tuning_SAN_RaidTuning_hqRansomAnswerDays>
+  <SAN_Tuning_SAN_RaidTuning_hqRansomAnswerDays_Desc>Сколько дней отведено на ответ на предложение выкупа за пойманного командира, прежде чем оно сгорит.</SAN_Tuning_SAN_RaidTuning_hqRansomAnswerDays_Desc>
+  <SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Section>Боевой порядок</SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Section>
+  <SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor>Дистанция линии огня фланговой группы</SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor>
+  <SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Desc>Дистанция линии огня фланговой группы у фракций, делящихся на отряды (умножается на собственную дистанцию линии огня фракции). Уменьшите значение, и они подойдут ближе.</SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor>Приоритет подавления орудий</SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor>
+  <SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor_Desc>Насколько сильно группа подавления орудий нацеливается на нашу технику и орудия (умножается на собственное значение фракции). Увеличьте значение, и они будут стрелять по ним раньше, чем по людям.</SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_lineRadiusMin>Мин. разброс линии огня</SAN_Tuning_SAN_RaidTuning_lineRadiusMin>
+  <SAN_Tuning_SAN_RaidTuning_lineRadiusMin_Desc>Наименьший радиус, на который рейд рассредоточивается по линии огня; он растёт на каждого бойца согласно «Разбросу линии огня на бойца».</SAN_Tuning_SAN_RaidTuning_lineRadiusMin_Desc>
+  <SAN_Tuning_SAN_RaidTuning_lineRadiusPerPawn>Разброс линии огня на бойца</SAN_Tuning_SAN_RaidTuning_lineRadiusPerPawn>
+  <SAN_Tuning_SAN_RaidTuning_lineRadiusPerPawn_Desc>Радиус, добавляемый к разбросу линии огня за каждого рейдера. Увеличьте значение, и крупные рейды будут шире рассредоточиваться.</SAN_Tuning_SAN_RaidTuning_lineRadiusPerPawn_Desc>
+  <SAN_Tuning_SAN_RaidTuning_lineRadiusMax>Макс. разброс линии огня</SAN_Tuning_SAN_RaidTuning_lineRadiusMax>
+  <SAN_Tuning_SAN_RaidTuning_lineRadiusMax_Desc>Наибольший радиус, на который рейд рассредоточивается по линии огня.</SAN_Tuning_SAN_RaidTuning_lineRadiusMax_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeSupplyFactor_Section>Припасы осады</SAN_Tuning_SAN_RaidTuning_siegeSupplyFactor_Section>
+  <SAN_Tuning_SAN_RaidTuning_siegeSupplyFactor>Множитель стройматериалов осады</SAN_Tuning_SAN_RaidTuning_siegeSupplyFactor>
+  <SAN_Tuning_SAN_RaidTuning_siegeSupplyFactor_Desc>Множитель на материалы, нужные постройкам осадного лагеря, которые сбрасываются вместе с ним (случайно в пределах диапазона). Увеличьте значение, чтобы оставался запас материалов.</SAN_Tuning_SAN_RaidTuning_siegeSupplyFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeMealsPerPawn>Пайков осады на человека</SAN_Tuning_SAN_RaidTuning_siegeMealsPerPawn>
+  <SAN_Tuning_SAN_RaidTuning_siegeMealsPerPawn_Desc>Сколько пайков осада сбрасывает в начале на каждого рейдера (случайно в пределах диапазона). Увеличьте значение, и они продержатся дольше без пополнения.</SAN_Tuning_SAN_RaidTuning_siegeMealsPerPawn_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeShellFallbackRadius>Запасной радиус для ящика снарядов осады</SAN_Tuning_SAN_RaidTuning_siegeShellFallbackRadius>
+  <SAN_Tuning_SAN_RaidTuning_siegeShellFallbackRadius_Desc>Если место для ящика со снарядами или припасами не найдено, на каком расстоянии от центра лагеря ищется снова (без сохранения интервала между ящиками). Держите значение хотя бы на 2 меньше «Радиуса подсчёта припасов осадного лагеря», иначе лагерь может не засчитать ящик.</SAN_Tuning_SAN_RaidTuning_siegeShellFallbackRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_mortarSeparation>Интервал миномётов осады</SAN_Tuning_SAN_RaidTuning_mortarSeparation>
+  <SAN_Tuning_SAN_RaidTuning_mortarSeparation_Desc>Расстояние, которое выдерживается между миномётами и ящиками со снарядами. Всё должно помещаться в радиусе подсчёта припасов лагеря, поэтому держите это значение хотя бы на 10 меньше того радиуса.</SAN_Tuning_SAN_RaidTuning_mortarSeparation_Desc>
+  <SAN_Tuning_SAN_RaidTuning_cargoCrateMax_Section>Стартовое десантирование</SAN_Tuning_SAN_RaidTuning_cargoCrateMax_Section>
+  <SAN_Tuning_SAN_RaidTuning_cargoCrateMax>Ящики стартового десантирования</SAN_Tuning_SAN_RaidTuning_cargoCrateMax>
+  <SAN_Tuning_SAN_RaidTuning_cargoCrateMax_Desc>Наибольшее число парашютных ящиков, на которые делятся вещи колонистов при стартовом десантировании (сценарий). Увеличьте значение, и вещи приземлятся в большем числе мест.</SAN_Tuning_SAN_RaidTuning_cargoCrateMax_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeShellsPerMortar_Section>Припасы осады</SAN_Tuning_SAN_RaidTuning_siegeShellsPerMortar_Section>
+  <SAN_Tuning_SAN_RaidTuning_siegeShellsPerMortar>Снарядов на миномёт в осаде</SAN_Tuning_SAN_RaidTuning_siegeShellsPerMortar>
+  <SAN_Tuning_SAN_RaidTuning_siegeShellsPerMortar_Desc>Снаряды, сбрасываемые с каждым миномётом осады. Увеличьте значение для более долгого обстрела.</SAN_Tuning_SAN_RaidTuning_siegeShellsPerMortar_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeResupplyShellsBelow>Порог пополнения снарядов осады</SAN_Tuning_SAN_RaidTuning_siegeResupplyShellsBelow>
+  <SAN_Tuning_SAN_RaidTuning_siegeResupplyShellsBelow_Desc>Когда у осадного лагеря остаётся меньше снарядов, чем это значение, по парашюту спускают новые. Увеличьте значение, чтобы пополнение приходило раньше.</SAN_Tuning_SAN_RaidTuning_siegeResupplyShellsBelow_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeResupplyShells>Пополнение снарядов осады</SAN_Tuning_SAN_RaidTuning_siegeResupplyShells>
+  <SAN_Tuning_SAN_RaidTuning_siegeResupplyShells_Desc>Сколько снарядов приходит за один сброс пополнения.</SAN_Tuning_SAN_RaidTuning_siegeResupplyShells_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeResupplyMealsBelow>Порог пополнения пайков осады</SAN_Tuning_SAN_RaidTuning_siegeResupplyMealsBelow>
+  <SAN_Tuning_SAN_RaidTuning_siegeResupplyMealsBelow_Desc>Когда у осадного лагеря остаётся меньше пайков, чем это значение, по парашюту спускают новые. Увеличьте значение, чтобы пополнение приходило раньше.</SAN_Tuning_SAN_RaidTuning_siegeResupplyMealsBelow_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeResupplyMeals>Пополнение пайков осады</SAN_Tuning_SAN_RaidTuning_siegeResupplyMeals>
+  <SAN_Tuning_SAN_RaidTuning_siegeResupplyMeals_Desc>Сколько пайков приходит за один сброс пополнения.</SAN_Tuning_SAN_RaidTuning_siegeResupplyMeals_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeChance_Section>Форма парашютного рейда</SAN_Tuning_SAN_RaidTuning_siegeChance_Section>
+  <SAN_Tuning_SAN_RaidTuning_siegeChance>Шанс осадного рейда</SAN_Tuning_SAN_RaidTuning_siegeChance>
+  <SAN_Tuning_SAN_RaidTuning_siegeChance_Desc>Шанс, что вражеский парашютный рейд превратится в осаду с миномётным лагерем; фракция, которая не умеет её ставить, высаживается у края. Вместе с «Шансом десанта по периметру» — не более 100%.</SAN_Tuning_SAN_RaidTuning_siegeChance_Desc>
+  <SAN_Tuning_SAN_RaidTuning_perimeterDropChance>Шанс десанта по периметру</SAN_Tuning_SAN_RaidTuning_perimeterDropChance>
+  <SAN_Tuning_SAN_RaidTuning_perimeterDropChance_Desc>Шанс, что вражеский парашютный рейд высадится прямо вокруг колонии; остальные высаживаются у края карты. Увеличьте значение, чтобы чаще были неожиданные высадки.</SAN_Tuning_SAN_RaidTuning_perimeterDropChance_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqTributePerPoint_Section>Фронтовой штаб</SAN_Tuning_SAN_RaidTuning_hqTributePerPoint_Section>
+  <SAN_Tuning_SAN_RaidTuning_hqTributePerPoint>Дань штабу (серебро за очко)</SAN_Tuning_SAN_RaidTuning_hqTributePerPoint>
+  <SAN_Tuning_SAN_RaidTuning_hqTributePerPoint_Desc>Дань, требуемая в срок: серебро за каждое очко угрозы операции против штаба, с округлением вверх до 50. Увеличьте значение, чтобы дань была дороже.</SAN_Tuning_SAN_RaidTuning_hqTributePerPoint_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqStartShellDays>Начальные снаряды штаба (на дни)</SAN_Tuning_SAN_RaidTuning_hqStartShellDays>
+  <SAN_Tuning_SAN_RaidTuning_hqStartShellDays_Desc>Сколько снарядов фронтовой штаб имеет в начале, в днях по «Снарядов штаба в день». Увеличьте значение, и даже ранний штурм встретит сильный обстрел.</SAN_Tuning_SAN_RaidTuning_hqStartShellDays_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqTwoGunShells>Снаряды штаба для двух орудий</SAN_Tuning_SAN_RaidTuning_hqTwoGunShells>
+  <SAN_Tuning_SAN_RaidTuning_hqTwoGunShells_Desc>При таком числе снарядов и больше фронтовой штаб выставляет два полевых орудия, иначе одно. Уменьшите значение, чтобы раньше столкнуться с двумя орудиями.</SAN_Tuning_SAN_RaidTuning_hqTwoGunShells_Desc>
+  <SAN_Tuning_SAN_RaidTuning_reserveRallyFactor>Множитель времени сбора резерва</SAN_Tuning_SAN_RaidTuning_reserveRallyFactor>
+  <SAN_Tuning_SAN_RaidTuning_reserveRallyFactor_Desc>Сколько времени резервный отряд ждёт на сборном пункте (умножается на время сбора фракции). Чем выше, тем позже вводятся резервы.</SAN_Tuning_SAN_RaidTuning_reserveRallyFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeAssaultDays>Осада до штурма</SAN_Tuning_SAN_RaidTuning_siegeAssaultDays>
+  <SAN_Tuning_SAN_RaidTuning_siegeAssaultDays_Desc>Время до того, как парашютная осада перейдёт в штурм (выбирается случайно в этом диапазоне); полученный урон или тяжёлые потери тоже запускают штурм. Чем выше, тем дольше держится осада.</SAN_Tuning_SAN_RaidTuning_siegeAssaultDays_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeAssaultHarmChance>Штурм осады: шанс за попадание</SAN_Tuning_SAN_RaidTuning_siegeAssaultHarmChance>
+  <SAN_Tuning_SAN_RaidTuning_siegeAssaultHarmChance_Desc>Каждый раз, когда кто-то в высадившейся осаде получает ранение, — шанс, что она немедленно пойдёт на штурм (как ванильные осады). Чем выше, тем меньше попаданий нужно для штурма.</SAN_Tuning_SAN_RaidTuning_siegeAssaultHarmChance_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeAssaultLostShare>Штурм осады: доля потерь</SAN_Tuning_SAN_RaidTuning_siegeAssaultLostShare>
+  <SAN_Tuning_SAN_RaidTuning_siegeAssaultLostShare_Desc>Как только осада потеряла такую долю своих людей, она немедленно идёт на штурм. Чем выше, тем большие потери она переживёт, не переходя в штурм.</SAN_Tuning_SAN_RaidTuning_siegeAssaultLostShare_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeSandbagsBase>Базовое число мешков с песком в осаде</SAN_Tuning_SAN_RaidTuning_siegeSandbagsBase>
+  <SAN_Tuning_SAN_RaidTuning_siegeSandbagsBase_Desc>Мешки с песком, укладываемые вокруг осадного лагеря, до прибавления доли на солдата. Чем выше, тем сильнее укреплён лагерь.</SAN_Tuning_SAN_RaidTuning_siegeSandbagsBase_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeSandbagsPerPawn>Мешков с песком на солдата в осаде</SAN_Tuning_SAN_RaidTuning_siegeSandbagsPerPawn>
+  <SAN_Tuning_SAN_RaidTuning_siegeSandbagsPerPawn_Desc>Мешки с песком, добавляемые за каждого солдата в осаде. Чем выше, тем сильнее укреплены крупные осады.</SAN_Tuning_SAN_RaidTuning_siegeSandbagsPerPawn_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeSandbags>Диапазон мешков с песком в осаде</SAN_Tuning_SAN_RaidTuning_siegeSandbags>
+  <SAN_Tuning_SAN_RaidTuning_siegeSandbags_Desc>Число мешков с песком (базовое плюс на солдата) ограничивается этим диапазоном. Чем выше, тем сильнее укреплены лагеря.</SAN_Tuning_SAN_RaidTuning_siegeSandbags_Desc>
+  <SAN_Tuning_SAN_RaidTuning_edgeDropRadius>Разброс десанта у края</SAN_Tuning_SAN_RaidTuning_edgeDropRadius>
+  <SAN_Tuning_SAN_RaidTuning_edgeDropRadius_Desc>Насколько далеко десант у края и союзная поддержка рассеиваются вокруг места высадки. Чем выше, тем шире разброс.</SAN_Tuning_SAN_RaidTuning_edgeDropRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_perimeterBuildingDropRadius>Разброс десанта по периметру</SAN_Tuning_SAN_RaidTuning_perimeterBuildingDropRadius>
+  <SAN_Tuning_SAN_RaidTuning_perimeterBuildingDropRadius_Desc>Насколько далеко рейд, высаживающийся по периметру, рассеивается вокруг построек колонии. Чем выше, тем дальше они приземляются.</SAN_Tuning_SAN_RaidTuning_perimeterBuildingDropRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_centerDropBuildingRadius>Радиус центра десанта по периметру</SAN_Tuning_SAN_RaidTuning_centerDropBuildingRadius>
+  <SAN_Tuning_SAN_RaidTuning_centerDropBuildingRadius_Desc>На каком расстоянии от одной из наших построек десант по периметру (рейд или союзная поддержка) выбирает центр; союзная поддержка затем рассеивается вокруг него на «Разброс десанта у края». Чем выше, тем дальше от построек центр.</SAN_Tuning_SAN_RaidTuning_centerDropBuildingRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_tankRiderShareMax>Доля пехоты на бронеавтомобилях</SAN_Tuning_SAN_RaidTuning_tankRiderShareMax>
+  <SAN_Tuning_SAN_RaidTuning_tankRiderShareMax_Desc>Не более такой доли пехоты рейда едет на вражеских бронеавтомобилях (на каждый бронеавтомобиль — до «Пехотинцев на бронеавтомобиле»). Чем выше, тем больше пехоты прибывает с бронеавтомобилями.</SAN_Tuning_SAN_RaidTuning_tankRiderShareMax_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryRelocateCloser>Дистанция сближения вражеской батареи</SAN_Tuning_SAN_RaidTuning_batteryRelocateCloser>
+  <SAN_Tuning_SAN_RaidTuning_batteryRelocateCloser_Desc>На сколько клеток ближе к обычной позиции перемещается вражеское орудие, когда ему не по чему стрелять или оно теряет свой тягач (но никогда ближе минимально допустимой дистанции). Чем выше, тем теснее оно подходит.</SAN_Tuning_SAN_RaidTuning_batteryRelocateCloser_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqGunKind>Орудие фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqGunKind>
+  <SAN_Tuning_SAN_RaidTuning_hqGunKind_Desc>Орудие, устанавливаемое во фронтовом штабе (должно быть видом полевого орудия, а не зенитным). По умолчанию — полевое орудие.</SAN_Tuning_SAN_RaidTuning_hqGunKind_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqSandbagLineAhead>Дистанция линии мешков с песком фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqSandbagLineAhead>
+  <SAN_Tuning_SAN_RaidTuning_hqSandbagLineAhead_Desc>На каком расстоянии от штаба в сторону фронта выкладывается линия мешков с песком. Чем выше, тем дальше она выдвинута.</SAN_Tuning_SAN_RaidTuning_hqSandbagLineAhead_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqSandbagLineHalfWidth>Полуширина линии мешков с песком фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqSandbagLineHalfWidth>
+  <SAN_Tuning_SAN_RaidTuning_hqSandbagLineHalfWidth_Desc>На сколько клеток линия мешков с песком расходится в каждую сторону. Чем выше, тем она шире.</SAN_Tuning_SAN_RaidTuning_hqSandbagLineHalfWidth_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqGunAhead>Дистанция орудий фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqGunAhead>
+  <SAN_Tuning_SAN_RaidTuning_hqGunAhead_Desc>На каком расстоянии от штаба в сторону фронта ставятся его орудия. Чем выше, тем дальше они выдвинуты вперёд.</SAN_Tuning_SAN_RaidTuning_hqGunAhead_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqGunSpread>Разброс орудий фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqGunSpread>
+  <SAN_Tuning_SAN_RaidTuning_hqGunSpread_Desc>При двух орудиях — на сколько клеток каждое выносится в сторону. Чем выше, тем шире между ними расстояние.</SAN_Tuning_SAN_RaidTuning_hqGunSpread_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryAAReach>Дальность выбора позиции вражеским зенитным орудием</SAN_Tuning_SAN_RaidTuning_batteryAAReach>
+  <SAN_Tuning_SAN_RaidTuning_batteryAAReach_Desc>Наземная дальность, по которой вражеское зенитное орудие выбирает позицию (держите её меньше его наземной дальности 29,9); саму дальность это не меняет.</SAN_Tuning_SAN_RaidTuning_batteryAAReach_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryAARelocateCloser>Дистанция сближения вражеского зенитного орудия</SAN_Tuning_SAN_RaidTuning_batteryAARelocateCloser>
+  <SAN_Tuning_SAN_RaidTuning_batteryAARelocateCloser_Desc>На сколько клеток ближе к обычной позиции перемещается вражеское зенитное орудие, когда теряет буксирующий его тягач «Варан» (0 — дистанция сохраняется; оно никогда не переезжает просто от безделья). Чем выше, тем теснее оно подходит.</SAN_Tuning_SAN_RaidTuning_batteryAARelocateCloser_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryFieldGunKind>Полевое орудие вражеской батареи</SAN_Tuning_SAN_RaidTuning_batteryFieldGunKind>
+  <SAN_Tuning_SAN_RaidTuning_batteryFieldGunKind_Desc>Орудие, которое вражеская батарея привозит на тягаче «Варан» (должно быть орудием с расчётом). По умолчанию — полевое орудие.</SAN_Tuning_SAN_RaidTuning_batteryFieldGunKind_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryAAGunKind>Зенитное орудие вражеской батареи</SAN_Tuning_SAN_RaidTuning_batteryAAGunKind>
+  <SAN_Tuning_SAN_RaidTuning_batteryAAGunKind_Desc>Зенитное орудие, которое привозит вражеская зенитная батарея (должно быть зенитным орудием). По умолчанию — «Велвара».</SAN_Tuning_SAN_RaidTuning_batteryAAGunKind_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeShellDef>Снаряды осады</SAN_Tuning_SAN_RaidTuning_siegeShellDef>
+  <SAN_Tuning_SAN_RaidTuning_siegeShellDef_Desc>Миномётные снаряды, которые запасает парашютный осадный лагерь. По умолчанию — фугасные.</SAN_Tuning_SAN_RaidTuning_siegeShellDef_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeMealDef>Еда осады</SAN_Tuning_SAN_RaidTuning_siegeMealDef>
+  <SAN_Tuning_SAN_RaidTuning_siegeMealDef_Desc>Еда, которую запасает парашютный осадный лагерь. По умолчанию — упакованные пайки.</SAN_Tuning_SAN_RaidTuning_siegeMealDef_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeBaseRadius>Радиус осадного лагеря</SAN_Tuning_SAN_RaidTuning_siegeBaseRadius>
+  <SAN_Tuning_SAN_RaidTuning_siegeBaseRadius_Desc>Радиус парашютного осадного лагеря (как у ванильной осады). Чем выше, тем шире раскинут лагерь.</SAN_Tuning_SAN_RaidTuning_siegeBaseRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeBuilderShare>Доля строителей в осаде</SAN_Tuning_SAN_RaidTuning_siegeBuilderShare>
+  <SAN_Tuning_SAN_RaidTuning_siegeBuilderShare_Desc>Доля осаждающих, которые строят лагерь (как у ванильной осады). Чем выше, тем быстрее идёт стройка.</SAN_Tuning_SAN_RaidTuning_siegeBuilderShare_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeSandbagRing>Кольцо мешков с песком в осаде</SAN_Tuning_SAN_RaidTuning_siegeSandbagRing>
+  <SAN_Tuning_SAN_RaidTuning_siegeSandbagRing_Desc>Кольцо вокруг лагеря, где укладываются мешки с песком (клетки от центра). Чем выше, тем оно шире.</SAN_Tuning_SAN_RaidTuning_siegeSandbagRing_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeMortarDef>Осадный миномёт</SAN_Tuning_SAN_RaidTuning_siegeMortarDef>
+  <SAN_Tuning_SAN_RaidTuning_siegeMortarDef_Desc>Миномёт, который сбрасывает парашютная осада. Если он не принимает «Снаряды осады» или «Ствол осадного миномёта», используются те, что он принимает. По умолчанию — ванильный миномёт.</SAN_Tuning_SAN_RaidTuning_siegeMortarDef_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeBarrelDef>Ствол осадного миномёта</SAN_Tuning_SAN_RaidTuning_siegeBarrelDef>
+  <SAN_Tuning_SAN_RaidTuning_siegeBarrelDef_Desc>Чем пополняют осадные миномёты в качестве топлива (не используется с обычными миномётами). По умолчанию — усиленные стволы.</SAN_Tuning_SAN_RaidTuning_siegeBarrelDef_Desc>
+  <SAN_Tuning_SAN_TransportTuning_baseMishapChance_Section>Происшествия при приземлении</SAN_Tuning_SAN_TransportTuning_baseMishapChance_Section>
+  <SAN_Tuning_SAN_TransportTuning_baseMishapChance>Шанс происшествия при приземлении (необученный пилот)</SAN_Tuning_SAN_TransportTuning_baseMishapChance>
+  <SAN_Tuning_SAN_TransportTuning_baseMishapChance_Desc>Шанс, что каждый прыгающий приземлится с головокружением, когда навык пилотирования пилота равен 0. Снижается с ростом навыка. Чем выше, тем больше происшествий.</SAN_Tuning_SAN_TransportTuning_baseMishapChance_Desc>
+  <SAN_Tuning_SAN_TransportTuning_maxPilotLevel>Предел навыка пилотирования (без происшествий)</SAN_Tuning_SAN_TransportTuning_maxPilotLevel>
+  <SAN_Tuning_SAN_TransportTuning_maxPilotLevel_Desc>Когда навык пилотирования пилота плюс доля второго пилота достигают этого уровня, происшествия при приземлении прекращаются. Происшествия с планером и бонус пилота к разведке используют тот же предел. Чем выше, тем труднее исключить происшествия.</SAN_Tuning_SAN_TransportTuning_maxPilotLevel_Desc>
+  <SAN_Tuning_SAN_TransportTuning_navigationFuelFactor_Section>Дальность</SAN_Tuning_SAN_TransportTuning_navigationFuelFactor_Section>
+  <SAN_Tuning_SAN_TransportTuning_navigationFuelFactor>Расход топлива транспортом (после исследования навигации)</SAN_Tuning_SAN_TransportTuning_navigationFuelFactor>
+  <SAN_Tuning_SAN_TransportTuning_navigationFuelFactor_Desc>Топливо на клетку после исследования навигации, как доля от обычного расхода. Чем ниже, тем дальше можно лететь.</SAN_Tuning_SAN_TransportTuning_navigationFuelFactor_Desc>
+  <SAN_Tuning_SAN_TransportTuning_navigationResearch>Исследование навигационного множителя</SAN_Tuning_SAN_TransportTuning_navigationResearch>
+  <SAN_Tuning_SAN_TransportTuning_navigationResearch_Desc>Исследование, которое после завершения применяет «Расход топлива транспортом (после исследования навигации)». Если пусто, не применяется никогда.</SAN_Tuning_SAN_TransportTuning_navigationResearch_Desc>
+  <SAN_Tuning_SAN_TransportTuning_fuelTanksResearch>Исследование множителя топливных баков</SAN_Tuning_SAN_TransportTuning_fuelTanksResearch>
+  <SAN_Tuning_SAN_TransportTuning_fuelTanksResearch_Desc>Исследование, которое после завершения применяет «Расход топлива транспортом (после дополнительных топливных баков)» (вместо навигационного). Если пусто, не применяется никогда.</SAN_Tuning_SAN_TransportTuning_fuelTanksResearch_Desc>
+  <SAN_Tuning_SAN_TransportTuning_fuelTanksFuelFactor>Расход топлива транспортом (после дополнительных топливных баков)</SAN_Tuning_SAN_TransportTuning_fuelTanksFuelFactor>
+  <SAN_Tuning_SAN_TransportTuning_fuelTanksFuelFactor_Desc>Топливо на клетку после исследования дополнительных топливных баков, как доля от обычного расхода. Заменяет навигационное значение, поэтому не может быть выше него. Чем ниже, тем дальше можно лететь.</SAN_Tuning_SAN_TransportTuning_fuelTanksFuelFactor_Desc>
+  <SAN_Tuning_SAN_TransportTuning_minDropGapTicks_Section>Возобновление десантирования</SAN_Tuning_SAN_TransportTuning_minDropGapTicks_Section>
+  <SAN_Tuning_SAN_TransportTuning_minDropGapTicks>Интервал возобновлённого десантирования (мин.)</SAN_Tuning_SAN_TransportTuning_minDropGapTicks>
+  <SAN_Tuning_SAN_TransportTuning_minDropGapTicks_Desc>После загрузки сохранения — наименьшая пауза перед следующим прыгающим из десанта, который был в воздухе. Обычный интервал — «Интервал между прыгающими».</SAN_Tuning_SAN_TransportTuning_minDropGapTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_maxDropGapTicks>Интервал возобновлённого десантирования (макс.)</SAN_Tuning_SAN_TransportTuning_maxDropGapTicks>
+  <SAN_Tuning_SAN_TransportTuning_maxDropGapTicks_Desc>После загрузки сохранения — наибольшая пауза перед следующим прыгающим из десанта, который был в воздухе. Чем выше, тем сильнее растягивается колонна.</SAN_Tuning_SAN_TransportTuning_maxDropGapTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_maxDriftCells_Section>Снос прыгающих</SAN_Tuning_SAN_TransportTuning_maxDriftCells_Section>
+  <SAN_Tuning_SAN_TransportTuning_maxDriftCells>Боковой снос прыгающего</SAN_Tuning_SAN_TransportTuning_maxDriftCells>
+  <SAN_Tuning_SAN_TransportTuning_maxDriftCells_Desc>На сколько клеток прыгающий может сместиться в сторону от линии полёта самолёта. Меняется только точка старта в небе, но не место посадки. Чем ниже, тем ближе они к линии.</SAN_Tuning_SAN_TransportTuning_maxDriftCells_Desc>
+  <SAN_Tuning_SAN_TransportTuning_noHomeRetryTicks_Section>Нет родной базы</SAN_Tuning_SAN_TransportTuning_noHomeRetryTicks_Section>
+  <SAN_Tuning_SAN_TransportTuning_noHomeRetryTicks>Интервал повторного поиска базы</SAN_Tuning_SAN_TransportTuning_noHomeRetryTicks>
+  <SAN_Tuning_SAN_TransportTuning_noHomeRetryTicks_Desc>Как часто транспорт, которому некуда вернуться, снова ищет колонию. Чем короче, тем быстрее он вернётся, как только она появится.</SAN_Tuning_SAN_TransportTuning_noHomeRetryTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_noHomeGiveUpDays>Ожидание над местом без базы</SAN_Tuning_SAN_TransportTuning_noHomeGiveUpDays>
+  <SAN_Tuning_SAN_TransportTuning_noHomeGiveUpDays_Desc>Сколько дней транспорт, которому некуда вернуться, кружит над местом. После этого он покидает место и продолжает ждать колонию в воздухе.</SAN_Tuning_SAN_TransportTuning_noHomeGiveUpDays_Desc>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingCleanLevel_Section>Жёсткая посадка</SAN_Tuning_SAN_TransportTuning_hardLandingCleanLevel_Section>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingCleanLevel>Боевой навык для чистой посадки</SAN_Tuning_SAN_TransportTuning_hardLandingCleanLevel>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingCleanLevel_Desc>Прыгающие, у которых сумма «Навыков для жёсткой посадки» (по умолчанию — Стрельба и Ближний бой) равна этому значению или больше, приземляются невредимыми. Ниже — чем меньше навык, тем выше шанс травмы. Чем выше значение, тем больше травм.</SAN_Tuning_SAN_TransportTuning_hardLandingCleanLevel_Desc>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingMaxChance>Шанс травмы ноги при жёсткой посадке (макс.)</SAN_Tuning_SAN_TransportTuning_hardLandingMaxChance>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingMaxChance_Desc>Шанс, что прыгающий без всяких боевых навыков пострадает при приземлении (по умолчанию — ушиб ноги). Чем выше, тем чаще страдают необученные.</SAN_Tuning_SAN_TransportTuning_hardLandingMaxChance_Desc>
+  <SAN_Tuning_SAN_TransportTuning_airDeathChance_Section>Зенитные попадания</SAN_Tuning_SAN_TransportTuning_airDeathChance_Section>
+  <SAN_Tuning_SAN_TransportTuning_airDeathChance>Шанс мгновенной смерти подбитого прыгающего</SAN_Tuning_SAN_TransportTuning_airDeathChance>
+  <SAN_Tuning_SAN_TransportTuning_airDeathChance_Desc>Шанс, что прыгающий, поражённый зенитным огнём в воздухе, погибнет на месте (техника при этом разбивается, и все, кто на борту, погибают вместе с ней). Чем выше, тем смертоноснее зенитный огонь.</SAN_Tuning_SAN_TransportTuning_airDeathChance_Desc>
+  <SAN_Tuning_SAN_TransportTuning_canopyTearChance>Шанс разрыва купола при попадании</SAN_Tuning_SAN_TransportTuning_canopyTearChance>
+  <SAN_Tuning_SAN_TransportTuning_canopyTearChance_Desc>Шанс, что у подбитого, но выжившего прыгающего порвётся купол, и он жёстко упадёт, повредив ногу (или корпус техники). Чем выше, тем больше травм при приземлении.</SAN_Tuning_SAN_TransportTuning_canopyTearChance_Desc>
+  <SAN_Tuning_SAN_TransportTuning_gliderBreakupHits>Попадания, разрушающие планер</SAN_Tuning_SAN_TransportTuning_gliderBreakupHits>
+  <SAN_Tuning_SAN_TransportTuning_gliderBreakupHits_Desc>Сколько зенитных попаданий разрывают планер в воздухе и сбивают его. Чем выше, тем дольше он держится.</SAN_Tuning_SAN_TransportTuning_gliderBreakupHits_Desc>
+  <SAN_Tuning_SAN_TransportTuning_transportDownHits>Попадания, сбивающие транспорт</SAN_Tuning_SAN_TransportTuning_transportDownHits>
+  <SAN_Tuning_SAN_TransportTuning_transportDownHits_Desc>Сколько зенитных попаданий за один полёт сбивают транспорт. Чем выше, тем дольше он держится.</SAN_Tuning_SAN_TransportTuning_transportDownHits_Desc>
+  <SAN_Tuning_SAN_TransportTuning_podDestroyChance>Шанс уничтожения подбитой транспортной капсулы</SAN_Tuning_SAN_TransportTuning_podDestroyChance>
+  <SAN_Tuning_SAN_TransportTuning_podDestroyChance_Desc>Шанс, что транспортная капсула, поражённая зенитным огнём, развалится и убьёт всех внутри. Чем выше, тем рискованнее сброс капсулами.</SAN_Tuning_SAN_TransportTuning_podDestroyChance_Desc>
+  <SAN_Tuning_SAN_TransportTuning_hurriedDropShare>Подбитый вражеский транспорт: доля несброшенных</SAN_Tuning_SAN_TransportTuning_hurriedDropShare>
+  <SAN_Tuning_SAN_TransportTuning_hurriedDropShare_Desc>Доля рейдеров, которые не успевают покинуть подбитый зенитным огнём вражеский транспорт и улетают обратно с ним. Наши всегда сбрасывают всех. Чем выше, тем меньше становится подбитый рейд.</SAN_Tuning_SAN_TransportTuning_hurriedDropShare_Desc>
+  <SAN_Tuning_SAN_TransportTuning_flakPieces_Section>Зенитный урон</SAN_Tuning_SAN_TransportTuning_flakPieces_Section>
+  <SAN_Tuning_SAN_TransportTuning_flakPieces>Осколков за зенитное попадание</SAN_Tuning_SAN_TransportTuning_flakPieces>
+  <SAN_Tuning_SAN_TransportTuning_flakPieces_Desc>Сколько осколков попадает в человека за одно зенитное попадание. Используется также для выживших при крушении. Чем выше, тем тяжелее ранения.</SAN_Tuning_SAN_TransportTuning_flakPieces_Desc>
+  <SAN_Tuning_SAN_TransportTuning_flakPieceDamage>Урон осколка зенитного снаряда</SAN_Tuning_SAN_TransportTuning_flakPieceDamage>
+  <SAN_Tuning_SAN_TransportTuning_flakPieceDamage_Desc>Огнестрельный урон одного осколка. Никогда не попадает в голову или шею. Чем выше, тем тяжелее ранения.</SAN_Tuning_SAN_TransportTuning_flakPieceDamage_Desc>
+  <SAN_Tuning_SAN_TransportTuning_tornLandingDamage>Урон при падении с порванным куполом (техника и т. п.)</SAN_Tuning_SAN_TransportTuning_tornLandingDamage>
+  <SAN_Tuning_SAN_TransportTuning_tornLandingDamage_Desc>Тупой урон, который получает техника или тело без ног, падающее с порванным куполом. Чем выше, тем больше урон.</SAN_Tuning_SAN_TransportTuning_tornLandingDamage_Desc>
+  <SAN_Tuning_SAN_TransportTuning_tornLandingLegDamage>Урон ноге при падении с порванным куполом</SAN_Tuning_SAN_TransportTuning_tornLandingLegDamage>
+  <SAN_Tuning_SAN_TransportTuning_tornLandingLegDamage_Desc>Тупой урон ноге человека, падающего с порванным куполом. Сам по себе никогда не смертелен. Чем выше, тем тяжелее травмы ноги.</SAN_Tuning_SAN_TransportTuning_tornLandingLegDamage_Desc>
+  <SAN_Tuning_SAN_TransportTuning_wreckSteel_Section>Обломки</SAN_Tuning_SAN_TransportTuning_wreckSteel_Section>
+  <SAN_Tuning_SAN_TransportTuning_wreckSteel>Сталь в обломках сбитого транспорта</SAN_Tuning_SAN_TransportTuning_wreckSteel>
+  <SAN_Tuning_SAN_TransportTuning_wreckSteel_Desc>Сталь, остающаяся на месте падения сбитого транспорта. Чем выше, тем больше можно собрать.</SAN_Tuning_SAN_TransportTuning_wreckSteel_Desc>
+  <SAN_Tuning_SAN_TransportTuning_wreckComponents>Компоненты в обломках сбитого транспорта</SAN_Tuning_SAN_TransportTuning_wreckComponents>
+  <SAN_Tuning_SAN_TransportTuning_wreckComponents_Desc>Компоненты, остающиеся на месте падения сбитого транспорта. Чем выше, тем больше можно собрать.</SAN_Tuning_SAN_TransportTuning_wreckComponents_Desc>
+  <SAN_Tuning_SAN_TransportTuning_vehicleHardLandingDamage_Section>Сброс техники</SAN_Tuning_SAN_TransportTuning_vehicleHardLandingDamage_Section>
+  <SAN_Tuning_SAN_TransportTuning_vehicleHardLandingDamage>Урон технике при происшествии при приземлении</SAN_Tuning_SAN_TransportTuning_vehicleHardLandingDamage>
+  <SAN_Tuning_SAN_TransportTuning_vehicleHardLandingDamage_Desc>Тупой урон, который получает сброшенная на парашюте техника при происшествии при приземлении; экипаж может разделить его с ней. Чем выше, тем сильнее вредят происшествия.</SAN_Tuning_SAN_TransportTuning_vehicleHardLandingDamage_Desc>
+  <SAN_Tuning_SAN_TransportTuning_dropLineSpacing_Section>Колонна десанта</SAN_Tuning_SAN_TransportTuning_dropLineSpacing_Section>
+  <SAN_Tuning_SAN_TransportTuning_dropLineSpacing>Интервал в колонне десанта</SAN_Tuning_SAN_TransportTuning_dropLineSpacing>
+  <SAN_Tuning_SAN_TransportTuning_dropLineSpacing_Desc>Расстояние между десантниками вдоль нашей линии сброса. Чем выше, тем сильнее растянута колонна.</SAN_Tuning_SAN_TransportTuning_dropLineSpacing_Desc>
+  <SAN_Tuning_SAN_TransportTuning_dropLineJitter>Боковой разброс колонны десанта</SAN_Tuning_SAN_TransportTuning_dropLineJitter>
+  <SAN_Tuning_SAN_TransportTuning_dropLineJitter_Desc>Насколько десантники приземляются в стороне от линии сброса, попеременно в разные стороны. Чем выше, тем шире разброс колонны.</SAN_Tuning_SAN_TransportTuning_dropLineJitter_Desc>
+  <SAN_Tuning_SAN_TransportTuning_landingSeparation>Интервал между местами приземления</SAN_Tuning_SAN_TransportTuning_landingSeparation>
+  <SAN_Tuning_SAN_TransportTuning_landingSeparation_Desc>Минимальное расстояние между местами приземления — для наших десантов, стартового десантирования, а также вражеских и союзных парашютных рейдов. Чем выше, тем сильнее они рассеиваются.</SAN_Tuning_SAN_TransportTuning_landingSeparation_Desc>
+  <SAN_Tuning_SAN_TransportTuning_landingSearchRadius>Радиус поиска при занятом месте приземления</SAN_Tuning_SAN_TransportTuning_landingSearchRadius>
+  <SAN_Tuning_SAN_TransportTuning_landingSearchRadius_Desc>Если выбранная клетка приземления занята (крыша, вода, постройка или не хватает места для корпуса техники), в этом радиусе ищется другая. Если её нет — где угодно на карте.</SAN_Tuning_SAN_TransportTuning_landingSearchRadius_Desc>
+  <SAN_Tuning_SAN_TransportTuning_joinLandingCells>Радиус приземления присоединяющегося</SAN_Tuning_SAN_TransportTuning_joinLandingCells>
+  <SAN_Tuning_SAN_TransportTuning_joinLandingCells_Desc>Присоединяющийся спускается на парашюте в этом радиусе от колониста. Если места нет — берётся следующий радиус.</SAN_Tuning_SAN_TransportTuning_joinLandingCells_Desc>
+  <SAN_Tuning_SAN_TransportTuning_joinLandingFallbackCells>Радиус приземления присоединяющегося (широкий)</SAN_Tuning_SAN_TransportTuning_joinLandingFallbackCells>
+  <SAN_Tuning_SAN_TransportTuning_joinLandingFallbackCells_Desc>Более широкий радиус, который проверяется, когда в радиусе приземления присоединяющегося нет места.</SAN_Tuning_SAN_TransportTuning_joinLandingFallbackCells_Desc>
+  <SAN_Tuning_SAN_TransportTuning_minExitGapTicks>Интервал между прыгающими</SAN_Tuning_SAN_TransportTuning_minExitGapTicks>
+  <SAN_Tuning_SAN_TransportTuning_minExitGapTicks_Desc>Наименьшее время между выходом одного прыгающего из двери и следующим. Чем выше, тем длиннее колонна и медленнее десантирование.</SAN_Tuning_SAN_TransportTuning_minExitGapTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Section>Транспорт</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Section>
+  <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks>Ожидание экипажа вылета небесного крюка</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks>
+  <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Desc>Сколько времени вылет небесного крюка (подхвата на аэростаты) остаётся забронированным, пока экипаж не может подняться на борт. После этого бронь снимается.</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks>Окно разгрузки после посадки</SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks>
+  <SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks_Desc>Сколько времени севший транспорт продолжает пытаться разгрузиться. После этого он прекращает, даже если груз остался.</SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_copilotShare>Доля навыка второго пилота</SAN_Tuning_SAN_TransportTuning_copilotShare>
+  <SAN_Tuning_SAN_TransportTuning_copilotShare_Desc>Доля навыка пилотирования второго пилота, добавляемая к навыку пилотирования (50% — половина). Чем выше, тем сильнее второй пилот снижает число происшествий.</SAN_Tuning_SAN_TransportTuning_copilotShare_Desc>
+  <SAN_Tuning_SAN_TransportTuning_shotDownJumpGapTicks>Интервал выпрыгивания при сбитии</SAN_Tuning_SAN_TransportTuning_shotDownJumpGapTicks>
+  <SAN_Tuning_SAN_TransportTuning_shotDownJumpGapTicks_Desc>Время между прыгающими из нашего отряда, когда наш транспорт падает. Чем ниже, тем быстрее все выберутся.</SAN_Tuning_SAN_TransportTuning_shotDownJumpGapTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_exitCarryCells>Унос прыгающего вперёд</SAN_Tuning_SAN_TransportTuning_exitCarryCells>
+  <SAN_Tuning_SAN_TransportTuning_exitCarryCells_Desc>Насколько прыгающего уносит вперёд по направлению полёта после выхода из двери. Дверь открывается настолько раньше места приземления.</SAN_Tuning_SAN_TransportTuning_exitCarryCells_Desc>
+  <SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance_Section>Крушения</SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance_Section>
+  <SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance>Шанс выживания при крушении транспорта</SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance>
+  <SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance_Desc>Шанс, что каждый человек на борту сбитого транспорта выживет. Выжившие получают ранения осколками; техника всегда уничтожается. Чем выше, тем больше выживших.</SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance_Desc>
+  <SAN_Tuning_SAN_TransportTuning_transportCrashBlastRadius>Радиус взрыва при крушении транспорта</SAN_Tuning_SAN_TransportTuning_transportCrashBlastRadius>
+  <SAN_Tuning_SAN_TransportTuning_transportCrashBlastRadius_Desc>Радиус взрыва в месте падения транспорта. Чем шире, тем больше урона вокруг.</SAN_Tuning_SAN_TransportTuning_transportCrashBlastRadius_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashFallTicks>Время падения после сбития</SAN_Tuning_SAN_TransportTuning_crashFallTicks>
+  <SAN_Tuning_SAN_TransportTuning_crashFallTicks_Desc>Сколько времени сбитый транспорт падает, оставляя дым и огонь, прежде чем удариться о землю и взорваться — сначала полого, затем круче; у края карты короче. Чем выше, тем дольше и дальше он падает.</SAN_Tuning_SAN_TransportTuning_crashFallTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashFallFireSize>Пожар двигателя при падении</SAN_Tuning_SAN_TransportTuning_crashFallFireSize>
+  <SAN_Tuning_SAN_TransportTuning_crashFallFireSize_Desc>Размер пламени на поражённом двигателе падающего транспорта, в клетках.</SAN_Tuning_SAN_TransportTuning_crashFallFireSize_Desc>
+  <SAN_Tuning_SAN_TransportTuning_shedPartFallTicks>Время падения оторванного крыла</SAN_Tuning_SAN_TransportTuning_shedPartFallTicks>
+  <SAN_Tuning_SAN_TransportTuning_shedPartFallTicks_Desc>Сколько времени оторванное крыло сбитого транспорта падает до земли. Чем выше, тем дольше оно кувыркается.</SAN_Tuning_SAN_TransportTuning_shedPartFallTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_shedPartDrag>Торможение оторванного крыла</SAN_Tuning_SAN_TransportTuning_shedPartDrag>
+  <SAN_Tuning_SAN_TransportTuning_shedPartDrag_Desc>Какую долю своей поступательной скорости оторванное крыло сохраняет за тик (0–1). Чем ниже, тем быстрее оно отстаёт от транспорта.</SAN_Tuning_SAN_TransportTuning_shedPartDrag_Desc>
+  <SAN_Tuning_SAN_TransportTuning_shedPartDriftCells>Боковой снос оторванного крыла</SAN_Tuning_SAN_TransportTuning_shedPartDriftCells>
+  <SAN_Tuning_SAN_TransportTuning_shedPartDriftCells_Desc>Насколько оторванное крыло уносит в свою сторону. Чем выше, тем дальше от транспорта оно упадёт.</SAN_Tuning_SAN_TransportTuning_shedPartDriftCells_Desc>
+  <SAN_Tuning_SAN_TransportTuning_shedPartSpinDegrees>Вращение оторванного крыла</SAN_Tuning_SAN_TransportTuning_shedPartSpinDegrees>
+  <SAN_Tuning_SAN_TransportTuning_shedPartSpinDegrees_Desc>Насколько оторванное крыло поворачивается за тик в начале падения (дальше вращение затухает). Чем выше, тем быстрее оно вращается.</SAN_Tuning_SAN_TransportTuning_shedPartSpinDegrees_Desc>
+  <SAN_Tuning_SAN_TransportTuning_shedPartShadowSize>Размер тени оторванного крыла</SAN_Tuning_SAN_TransportTuning_shedPartShadowSize>
+  <SAN_Tuning_SAN_TransportTuning_shedPartShadowSize_Desc>Размер тени на земле под падающим крылом, в клетках. 0 — без тени.</SAN_Tuning_SAN_TransportTuning_shedPartShadowSize_Desc>
+  <SAN_Tuning_SAN_TransportTuning_shedPartSteel>Сталь в обломках оторванного крыла</SAN_Tuning_SAN_TransportTuning_shedPartSteel>
+  <SAN_Tuning_SAN_TransportTuning_shedPartSteel_Desc>Сталь, остающаяся на месте падения оторванного крыла, отдельно от обломков самого транспорта.</SAN_Tuning_SAN_TransportTuning_shedPartSteel_Desc>
+  <SAN_Tuning_SAN_TransportTuning_flyingFirePerTick>Частицы шлейфа огня за тик</SAN_Tuning_SAN_TransportTuning_flyingFirePerTick>
+  <SAN_Tuning_SAN_TransportTuning_flyingFirePerTick_Desc>Горящие частицы, отрывающиеся от загоревшегося двигателя падающего транспорта за каждый тик; оставшись в воздухе, они тянутся за ним шлейфом. 0 — без них.</SAN_Tuning_SAN_TransportTuning_flyingFirePerTick_Desc>
+  <SAN_Tuning_SAN_TransportTuning_flyingFireSize>Размер частиц шлейфа огня</SAN_Tuning_SAN_TransportTuning_flyingFireSize>
+  <SAN_Tuning_SAN_TransportTuning_flyingFireSize_Desc>Размер горящих частиц, тянущихся за падающим транспортом, в клетках.</SAN_Tuning_SAN_TransportTuning_flyingFireSize_Desc>
+  <SAN_Tuning_SAN_TransportTuning_wreckSwerveDegrees>Разворот обломков</SAN_Tuning_SAN_TransportTuning_wreckSwerveDegrees>
+  <SAN_Tuning_SAN_TransportTuning_wreckSwerveDegrees_Desc>Насколько обломки разбившегося транспорта повёрнуты относительно направления падения, в сторону поражённой стороны.</SAN_Tuning_SAN_TransportTuning_wreckSwerveDegrees_Desc>
+  <SAN_Tuning_SAN_TransportTuning_wreckSmokeTicks>Время дыма от обломков</SAN_Tuning_SAN_TransportTuning_wreckSmokeTicks>
+  <SAN_Tuning_SAN_TransportTuning_wreckSmokeTicks_Desc>Сколько времени обломки разбившегося транспорта продолжают дымить.</SAN_Tuning_SAN_TransportTuning_wreckSmokeTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashSlideCells>Длина скольжения при крушении</SAN_Tuning_SAN_TransportTuning_crashSlideCells>
+  <SAN_Tuning_SAN_TransportTuning_crashSlideCells_Desc>Как далеко сбитый транспорт пропахивает землю после удара, замедляясь до остановки, где и взрывается; у края карты короче. 0 — взрывается при касании.</SAN_Tuning_SAN_TransportTuning_crashSlideCells_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashTouchdownShake>Тряска при касании земли</SAN_Tuning_SAN_TransportTuning_crashTouchdownShake>
+  <SAN_Tuning_SAN_TransportTuning_crashTouchdownShake_Desc>Насколько сильно трясётся экран, когда сбитый транспорт ударяется о землю. 0 — без тряски.</SAN_Tuning_SAN_TransportTuning_crashTouchdownShake_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashBlastShake>Тряска от взрыва при крушении</SAN_Tuning_SAN_TransportTuning_crashBlastShake>
+  <SAN_Tuning_SAN_TransportTuning_crashBlastShake_Desc>Насколько сильно трясётся экран, когда разбившийся транспорт взрывается.</SAN_Tuning_SAN_TransportTuning_crashBlastShake_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashShockwaveStart>Ударная волна при крушении</SAN_Tuning_SAN_TransportTuning_crashShockwaveStart>
+  <SAN_Tuning_SAN_TransportTuning_crashShockwaveStart_Desc>Начальный размер мерцающего ударного кольца при взрыве транспорта, в клетках (как при детонации боеукладки бронеавтомобиля). 0 — без него.</SAN_Tuning_SAN_TransportTuning_crashShockwaveStart_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashBlastDust>Пыль от взрыва при крушении</SAN_Tuning_SAN_TransportTuning_crashBlastDust>
+  <SAN_Tuning_SAN_TransportTuning_crashBlastDust_Desc>Клубы пыли, разлетающиеся во все стороны при взрыве транспорта.</SAN_Tuning_SAN_TransportTuning_crashBlastDust_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashFireballPuffs>Огненный шар при крушении</SAN_Tuning_SAN_TransportTuning_crashFireballPuffs>
+  <SAN_Tuning_SAN_TransportTuning_crashFireballPuffs_Desc>Горящие клубы, вздымающиеся при взрыве транспорта.</SAN_Tuning_SAN_TransportTuning_crashFireballPuffs_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashBlastDamage>Урон взрыва при крушении</SAN_Tuning_SAN_TransportTuning_crashBlastDamage>
+  <SAN_Tuning_SAN_TransportTuning_crashBlastDamage_Desc>Урон взрыва при падении транспорта или планера. Чем выше, тем сильнее страдает всё вокруг.</SAN_Tuning_SAN_TransportTuning_crashBlastDamage_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashBlastArmorPenetration>Пробитие брони взрывом при крушении</SAN_Tuning_SAN_TransportTuning_crashBlastArmorPenetration>
+  <SAN_Tuning_SAN_TransportTuning_crashBlastArmorPenetration_Desc>Насколько хорошо взрыв при крушении пробивает броню. Чем выше, тем хуже броня защищает.</SAN_Tuning_SAN_TransportTuning_crashBlastArmorPenetration_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashSurvivorFlakHits>Попадания осколков в выживших при крушении</SAN_Tuning_SAN_TransportTuning_crashSurvivorFlakHits>
+  <SAN_Tuning_SAN_TransportTuning_crashSurvivorFlakHits_Desc>Сколько раз выживший при крушении поражается осколками; каждый раз применяется «Осколков за зенитное попадание». Чем выше, тем сильнее ранятся выжившие.</SAN_Tuning_SAN_TransportTuning_crashSurvivorFlakHits_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashFallReach>Смещение места крушения</SAN_Tuning_SAN_TransportTuning_crashFallReach>
+  <SAN_Tuning_SAN_TransportTuning_crashFallReach_Desc>Крушение над крышей или скалой переносится на открытую землю в пределах этого расстояния; если такой нет — на любую землю в пределах 30 клеток.</SAN_Tuning_SAN_TransportTuning_crashFallReach_Desc>
+  <SAN_Tuning_SAN_TransportTuning_podShakeSeverity_Section>Подбитые транспортные капсулы</SAN_Tuning_SAN_TransportTuning_podShakeSeverity_Section>
+  <SAN_Tuning_SAN_TransportTuning_podShakeSeverity>Ушиб пассажира подбитой транспортной капсулы</SAN_Tuning_SAN_TransportTuning_podShakeSeverity>
+  <SAN_Tuning_SAN_TransportTuning_podShakeSeverity_Desc>Размер ушиба, который получает каждый пассажир, когда транспортная капсула переживает зенитное попадание. Чем выше, тем больнее.</SAN_Tuning_SAN_TransportTuning_podShakeSeverity_Desc>
+  <SAN_Tuning_SAN_TransportTuning_podDriftCells>Снос подбитой транспортной капсулы с места посадки</SAN_Tuning_SAN_TransportTuning_podDriftCells>
+  <SAN_Tuning_SAN_TransportTuning_podDriftCells_Desc>Насколько транспортную капсулу, пережившую зенитное попадание, сносит с места посадки. Чем выше, тем дальше она приземлится.</SAN_Tuning_SAN_TransportTuning_podDriftCells_Desc>
+  <SAN_Tuning_SAN_TransportTuning_darkSkyGlow_Section>Ночь и погода при зенитном огне</SAN_Tuning_SAN_TransportTuning_darkSkyGlow_Section>
+  <SAN_Tuning_SAN_TransportTuning_darkSkyGlow>Яркость ночи для зенитного огня</SAN_Tuning_SAN_TransportTuning_darkSkyGlow>
+  <SAN_Tuning_SAN_TransportTuning_darkSkyGlow_Desc>Ниже этой яркости неба считается ночь, и «Велвары» (зенитные орудия) используют ночной шанс попадания. Чем выше, тем чаще сумерки считаются ночью.</SAN_Tuning_SAN_TransportTuning_darkSkyGlow_Desc>
+  <SAN_Tuning_SAN_TransportTuning_blindingAccuracyFactor>Порог слепящей погоды для зенитного огня</SAN_Tuning_SAN_TransportTuning_blindingAccuracyFactor>
+  <SAN_Tuning_SAN_TransportTuning_blindingAccuracyFactor_Desc>Погода с множителем точности на этом уровне или ниже заставляет зенитные орудия использовать ночной шанс попадания (ванильный туман — 50%). Чем выше, тем больше видов погоды их слепят.</SAN_Tuning_SAN_TransportTuning_blindingAccuracyFactor_Desc>
+  <SAN_Tuning_SAN_TransportTuning_blindingWeathers>Погода, слепящая зенитные орудия</SAN_Tuning_SAN_TransportTuning_blindingWeathers>
+  <SAN_Tuning_SAN_TransportTuning_blindingWeathers_Desc>Погода, при которой зенитные орудия используют ночной шанс попадания независимо от множителя точности.</SAN_Tuning_SAN_TransportTuning_blindingWeathers_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_practiceRelief_Section>Жажда падения</SAN_Tuning_SAN_CanopierTuning_practiceRelief_Section>
+  <SAN_Tuning_SAN_CanopierTuning_practiceRelief>Облегчение жажды падения тренировкой</SAN_Tuning_SAN_CanopierTuning_practiceRelief>
+  <SAN_Tuning_SAN_CanopierTuning_practiceRelief_Desc>Насколько одна тренировка прыжков снижает жажду падения (потребность прыгать). Чем выше, тем большего можно добиться одной тренировкой.</SAN_Tuning_SAN_CanopierTuning_practiceRelief_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFloor>Нижний предел жажды падения после тренировок</SAN_Tuning_SAN_CanopierTuning_practiceFloor>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFloor_Desc>Насколько низко тренировками можно опустить жажду падения; ниже помогает только настоящий прыжок. Чем ниже, тем сильнее тренировки облегчают её.</SAN_Tuning_SAN_CanopierTuning_practiceFloor_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild>Предел жажды падения у ребёнка после тренировок</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>Насколько низко тренировками на вышке можно опустить жажду падения у ребёнка. Ребёнок не может ни прыгать, ни принимать средство, поэтому по умолчанию — 0 (полностью облегчена). Чем выше, тем сильнее у детей остаётся жажда.</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_practiceMinShare>Доля тренировки для зачёта</SAN_Tuning_SAN_CanopierTuning_practiceMinShare>
+  <SAN_Tuning_SAN_CanopierTuning_practiceMinShare_Desc>Тренировка должна пройти не меньше этой доли своей длительности, чтобы засчитаться. Если позвали в середине — не засчитывается. Чем выше, тем ближе она должна быть к завершению.</SAN_Tuning_SAN_CanopierTuning_practiceMinShare_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Section>Вера Кадеры</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Section>
+  <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor>Скорбь о павших в операции товарищах</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor>
+  <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Desc>Множитель для прочих печальных мыслей, которые канопьер с жаждой падения получает из-за товарища, павшего в операции; Кадера (их вера) считает это последним прыжком. Чем выше, тем сильнее скорбь.</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_togetherWindowTicks>Окно совместного прыжка</SAN_Tuning_SAN_CanopierTuning_togetherWindowTicks>
+  <SAN_Tuning_SAN_CanopierTuning_togetherWindowTicks_Desc>Прыгающие должны приземлиться на одной карте в пределах этого времени, чтобы это засчиталось как совместный прыжок (догмат Кадеры «совместное падение»). Чем выше, тем проще.</SAN_Tuning_SAN_CanopierTuning_togetherWindowTicks_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_togetherMinimum>Минимум для совместного прыжка</SAN_Tuning_SAN_CanopierTuning_togetherMinimum>
+  <SAN_Tuning_SAN_CanopierTuning_togetherMinimum_Desc>Наименьшее число прыгающих, которое считается совместным прыжком; меньше — считается, что прыгали в одиночку. Чем выше, тем крупнее нужен отряд.</SAN_Tuning_SAN_CanopierTuning_togetherMinimum_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_jumpmasterMishapFactor_Section>Обряды прыжка</SAN_Tuning_SAN_CanopierTuning_jumpmasterMishapFactor_Section>
+  <SAN_Tuning_SAN_CanopierTuning_jumpmasterMishapFactor>Множитель происшествий с выпускающим</SAN_Tuning_SAN_CanopierTuning_jumpmasterMishapFactor>
+  <SAN_Tuning_SAN_CanopierTuning_jumpmasterMishapFactor_Desc>Множитель шанса происшествия при приземлении для колонны, на борту которой есть выпускающий (роль идеологии). Чем ниже, тем весомее роль выпускающего.</SAN_Tuning_SAN_CanopierTuning_jumpmasterMishapFactor_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_clothMishapFactor_Section>Парашюты</SAN_Tuning_SAN_CanopierTuning_clothMishapFactor_Section>
+  <SAN_Tuning_SAN_CanopierTuning_clothMishapFactor>Множитель происшествий для парашютов из ткани</SAN_Tuning_SAN_CanopierTuning_clothMishapFactor>
+  <SAN_Tuning_SAN_CanopierTuning_clothMishapFactor_Desc>Множитель шанса происшествия при приземлении для парашюта, сшитого из парашютной ткани. Чем ниже, тем они безопаснее.</SAN_Tuning_SAN_CanopierTuning_clothMishapFactor_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_ownParachuteApparelBonus>Предпочтение собственного парашюта</SAN_Tuning_SAN_CanopierTuning_ownParachuteApparelBonus>
+  <SAN_Tuning_SAN_CanopierTuning_ownParachuteApparelBonus_Desc>Балл, добавляемый собственному парашюту (вейре) при выборе одежды. Чем выше, тем крепче люди держатся за свой.</SAN_Tuning_SAN_CanopierTuning_ownParachuteApparelBonus_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_veyraCertaintyGain_Section>Вручение вейры</SAN_Tuning_SAN_CanopierTuning_veyraCertaintyGain_Section>
+  <SAN_Tuning_SAN_CanopierTuning_veyraCertaintyGain>Прибавка уверенности за вручение вейры</SAN_Tuning_SAN_CanopierTuning_veyraCertaintyGain>
+  <SAN_Tuning_SAN_CanopierTuning_veyraCertaintyGain_Desc>Уверенность, которую получатель приобретает за успешное вручение вейры (парашюта); лучшие исходы умножают её (хороший исход ×1, незабываемый ×2).</SAN_Tuning_SAN_CanopierTuning_veyraCertaintyGain_Desc>
+  <SAN_Tuning_SAN_TransportTuning_maxMishapChance>Макс. шанс происшествия при приземлении</SAN_Tuning_SAN_TransportTuning_maxMishapChance>
+  <SAN_Tuning_SAN_TransportTuning_maxMishapChance_Desc>Каким бы плохим ни было пилотирование и что бы ещё ни добавляло к нему, шанс происшествия при приземлении у прыгающего никогда не превышает это значение. Чем выше, тем больше происшествий может вызвать плохое пилотирование.</SAN_Tuning_SAN_TransportTuning_maxMishapChance_Desc>
+  <SAN_Tuning_SAN_TransportTuning_pilotSkill>Навык пилотирования</SAN_Tuning_SAN_TransportTuning_pilotSkill>
+  <SAN_Tuning_SAN_TransportTuning_pilotSkill_Desc>Навык, который считается пилотированием для транспортов и планеров (происшествия при десантировании, посадка планеров, бонус к разведке, выбор экипажа). По умолчанию — Интеллект.</SAN_Tuning_SAN_TransportTuning_pilotSkill_Desc>
+  <SAN_Tuning_SAN_TransportTuning_mishapHediff>Состояние при происшествии при приземлении</SAN_Tuning_SAN_TransportTuning_mishapHediff>
+  <SAN_Tuning_SAN_TransportTuning_mishapHediff_Desc>Состояние, которое оставляет происшествие при приземлении или жёсткая посадка планера. По умолчанию — головокружение (ванильная криосонная болезнь).</SAN_Tuning_SAN_TransportTuning_mishapHediff_Desc>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingSkills>Навыки для жёсткой посадки</SAN_Tuning_SAN_TransportTuning_hardLandingSkills>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingSkills_Desc>Навыки, которые учитываются при жёсткой посадке; при сумме, равной «Боевому навыку для чистой посадки», прыгающий приземляется невредимым. По умолчанию — Стрельба и Ближний бой.</SAN_Tuning_SAN_TransportTuning_hardLandingSkills_Desc>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingHediff>Травма от жёсткой посадки</SAN_Tuning_SAN_TransportTuning_hardLandingHediff>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingHediff_Desc>Травма, которую оставляет жёсткая посадка. По умолчанию — ушиб.</SAN_Tuning_SAN_TransportTuning_hardLandingHediff_Desc>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingPart>Часть тела при жёсткой посадке</SAN_Tuning_SAN_TransportTuning_hardLandingPart>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingPart_Desc>Часть тела, которую травмирует жёсткая посадка; пусто — любую. По умолчанию — нога.</SAN_Tuning_SAN_TransportTuning_hardLandingPart_Desc>
+  <SAN_Tuning_SAN_TransportTuning_wreckSteelDef>Обломки (основной материал)</SAN_Tuning_SAN_TransportTuning_wreckSteelDef>
+  <SAN_Tuning_SAN_TransportTuning_wreckSteelDef_Desc>Что оставляет сбитый транспорт в количестве «Сталь в обломках сбитого транспорта». По умолчанию — сталь.</SAN_Tuning_SAN_TransportTuning_wreckSteelDef_Desc>
+  <SAN_Tuning_SAN_TransportTuning_wreckComponentDef>Обломки (детали)</SAN_Tuning_SAN_TransportTuning_wreckComponentDef>
+  <SAN_Tuning_SAN_TransportTuning_wreckComponentDef_Desc>Что оставляет сбитый транспорт в количестве «Компоненты в обломках сбитого транспорта». По умолчанию — компоненты.</SAN_Tuning_SAN_TransportTuning_wreckComponentDef_Desc>
+  <SAN_Tuning_SAN_TransportTuning_wreckChunkDef>Обломок</SAN_Tuning_SAN_TransportTuning_wreckChunkDef>
+  <SAN_Tuning_SAN_TransportTuning_wreckChunkDef_Desc>Один кусок, который оставляет сбитый транспорт. По умолчанию — кусок стального шлака.</SAN_Tuning_SAN_TransportTuning_wreckChunkDef_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_veyraMakes>Вариант вейры по догмату</SAN_Tuning_SAN_CanopierTuning_veyraMakes>
+  <SAN_Tuning_SAN_CanopierTuning_veyraMakes_Desc>Получатель, чья вера содержит этот догмат, получает вейру того фракционного варианта; берётся первое совпадение сверху (DLC «Идеология»).</SAN_Tuning_SAN_CanopierTuning_veyraMakes_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_veyraMakeDefault>Вариант вейры (по умолчанию)</SAN_Tuning_SAN_CanopierTuning_veyraMakeDefault>
+  <SAN_Tuning_SAN_CanopierTuning_veyraMakeDefault_Desc>Фракция, чьё вариант вейры выдаётся, когда ни один догмат не совпал.</SAN_Tuning_SAN_CanopierTuning_veyraMakeDefault_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_veyraQualities>Качество вейры по исходу</SAN_Tuning_SAN_CanopierTuning_veyraQualities>
+  <SAN_Tuning_SAN_CanopierTuning_veyraQualities_Desc>Качество вейры в зависимости от того, как прошла церемония: первая строка — для невзрачного исхода или хуже, вторая — для хорошего, третья — для незабываемого; если строк меньше, используется последняя.</SAN_Tuning_SAN_CanopierTuning_veyraQualities_Desc>
+  <SAN_Tuning_SAN_TransportTuning_flakPieceArmorPenetration>Пробитие брони осколком зенитного снаряда</SAN_Tuning_SAN_TransportTuning_flakPieceArmorPenetration>
+  <SAN_Tuning_SAN_TransportTuning_flakPieceArmorPenetration_Desc>Насколько хорошо осколки зенитных снарядов пробивают броню. Чем выше, тем хуже броня защищает.</SAN_Tuning_SAN_TransportTuning_flakPieceArmorPenetration_Desc>
+  <SAN_Tuning_SAN_TransportTuning_flakStopBeforeLandingTicks>Зенитный огонь прекращается до приземления (прыгающие, планеры)</SAN_Tuning_SAN_TransportTuning_flakStopBeforeLandingTicks>
+  <SAN_Tuning_SAN_TransportTuning_flakStopBeforeLandingTicks_Desc>Зенитные орудия перестают стрелять по прыгающим и планерам за столько времени до касания земли. Чем выше, тем раньше прекращают.</SAN_Tuning_SAN_TransportTuning_flakStopBeforeLandingTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_flakStopBeforePodTicks>Зенитный огонь прекращается до приземления (транспортные капсулы)</SAN_Tuning_SAN_TransportTuning_flakStopBeforePodTicks>
+  <SAN_Tuning_SAN_TransportTuning_flakStopBeforePodTicks_Desc>Зенитные орудия перестают стрелять по транспортным капсулам за столько времени до их приземления. Чем выше, тем раньше прекращают.</SAN_Tuning_SAN_TransportTuning_flakStopBeforePodTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashFires>Пожары при крушении</SAN_Tuning_SAN_TransportTuning_crashFires>
+  <SAN_Tuning_SAN_TransportTuning_crashFires_Desc>Пожары, возникающие в месте падения транспорта или планера. Чем выше, тем сильнее горит.</SAN_Tuning_SAN_TransportTuning_crashFires_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crashFireSize>Размер пожара при крушении</SAN_Tuning_SAN_TransportTuning_crashFireSize>
+  <SAN_Tuning_SAN_TransportTuning_crashFireSize_Desc>Размер каждого очага пожара на месте крушения. Чем выше, тем крупнее горит.</SAN_Tuning_SAN_TransportTuning_crashFireSize_Desc>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingSeverity>Сила травмы от жёсткой посадки</SAN_Tuning_SAN_TransportTuning_hardLandingSeverity>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingSeverity_Desc>Насколько тяжёлая травма от жёсткой посадки. Чем выше, тем больнее.</SAN_Tuning_SAN_TransportTuning_hardLandingSeverity_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_coverDef_Section>Укрытие</SAN_Tuning_SAN_CanopierTuning_coverDef_Section>
+  <SAN_Tuning_SAN_CanopierTuning_coverDef>Укладываемое укрытие</SAN_Tuning_SAN_CanopierTuning_coverDef>
+  <SAN_Tuning_SAN_CanopierTuning_coverDef_Desc>Укрытие, которое раскладывают осадные лагеря, фронтовые штабы, места снабжения и застрявшие отряды (постройка в одну клетку, которую можно построить). По умолчанию — мешки с песком.</SAN_Tuning_SAN_CanopierTuning_coverDef_Desc>
+</LanguageData>

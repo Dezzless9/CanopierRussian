@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_PPSh41SMG.description>Пистолет-пулемёт с диском на 71 патрон. Высокая скорострельность позволяет в упор буквально засыпать противника свинцом. Замена диска занимает время.</SAN_Gun_PPSh41SMG.description>
+  <SAN_Gun_PPSh41SMG.label>пистолет-пулемёт «Реда»</SAN_Gun_PPSh41SMG.label>
+  <SAN_Gun_PPSh41SMG.verbs.Verb_ShootCanopier.label>пистолет-пулемёт «Реда»</SAN_Gun_PPSh41SMG.verbs.Verb_ShootCanopier.label>
+</LanguageData>

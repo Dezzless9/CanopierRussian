@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Canopier_DropCravingMood.stages.0.description>Какое-то время земля ещё терпима.</SAN_Canopier_DropCravingMood.stages.0.description>
+  <SAN_Canopier_DropCravingMood.stages.0.label>удовлетворение</SAN_Canopier_DropCravingMood.stages.0.label>
+  <SAN_Canopier_DropCravingMood.stages.1.description>С последнего прыжка прошло немало времени, но пока это ещё терпимо.</SAN_Canopier_DropCravingMood.stages.1.description>
+  <SAN_Canopier_DropCravingMood.stages.1.label>тоска</SAN_Canopier_DropCravingMood.stages.1.label>
+  <SAN_Canopier_DropCravingMood.stages.2.description>В груди тесно.</SAN_Canopier_DropCravingMood.stages.2.description>
+  <SAN_Canopier_DropCravingMood.stages.2.label>беспокойство</SAN_Canopier_DropCravingMood.stages.2.label>
+  <SAN_Canopier_DropCravingMood.stages.3.description>В груди тесно, и в голове ничего не держится. Прыгать нужно немедленно.</SAN_Canopier_DropCravingMood.stages.3.description>
+  <SAN_Canopier_DropCravingMood.stages.3.label>нестерпимое желание прыгнуть</SAN_Canopier_DropCravingMood.stages.3.label>
+  <SAN_Canopier_DropCravingMood.stages.4.description>Больше не могу. Всё равно что. Прыгать нужно сейчас же.</SAN_Canopier_DropCravingMood.stages.4.description>
+  <SAN_Canopier_DropCravingMood.stages.4.label>невыносимая жажда</SAN_Canopier_DropCravingMood.stages.4.label>
+  <SAN_Canopier_DropCravingMood.stages.5.description>Больше не могу. Всё равно что. Прыгать нужно сейчас же.</SAN_Canopier_DropCravingMood.stages.5.description>
+  <SAN_Canopier_DropCravingMood.stages.5.label>невыносимая жажда</SAN_Canopier_DropCravingMood.stages.5.label>
+  <SAN_Canopier_PostDropHighMood.stages.0.description>Прыжок только что закончился — наконец-то можно вздохнуть.</SAN_Canopier_PostDropHighMood.stages.0.description>
+  <SAN_Canopier_PostDropHighMood.stages.0.label>ощущение неба</SAN_Canopier_PostDropHighMood.stages.0.label>
+  <SAN_Canopier_PostDropHighMood.stages.1.description>Прыжок только что закончился! Кровь бурлит, тело лёгкое.</SAN_Canopier_PostDropHighMood.stages.1.description>
+  <SAN_Canopier_PostDropHighMood.stages.1.label>адреналин после десанта</SAN_Canopier_PostDropHighMood.stages.1.label>
+</LanguageData>

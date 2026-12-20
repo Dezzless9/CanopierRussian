@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_TankCommanded.description>Командир ищет цели и подсказывает их наводчику. Огонь ведётся быстрее и точнее.</SAN_TankCommanded.description>
+  <SAN_TankCommanded.label>командир управляет огнём</SAN_TankCommanded.label>
+</LanguageData>

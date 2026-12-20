@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_VeyraCeremony.comps.0.label>лидер вручает</SAN_VeyraCeremony.comps.0.label>
+  <SAN_VeyraCeremony.comps.1.label>число зрителей</SAN_VeyraCeremony.comps.1.label>
+  <SAN_VeyraCeremony.comps.2.label>социальное влияние {PAWN_labelShort}</SAN_VeyraCeremony.comps.2.label>
+  <SAN_VeyraCeremony.comps.2.labelAbstract>социальное влияние вручающего</SAN_VeyraCeremony.comps.2.labelAbstract>
+  <SAN_VeyraCeremony.description>В зависимости от качества ритуала зрители получат от {MINMOOD} до {MAXMOOD} к настроению на {MOODDAYS} дн.</SAN_VeyraCeremony.description>
+  <SAN_VeyraCeremony.extraPredictedOutcomeDescriptions.0>При любом исходе получатель получает собственный парашют («вейра (имя)») и надевает его. Чем лучше проходит ритуал, тем выше качество парашюта (обычный / хороший / отличный), тем сильнее радость и крепче уверенность.</SAN_VeyraCeremony.extraPredictedOutcomeDescriptions.0>
+  <SAN_VeyraCeremony.outcomeChances.0.description>Ритуал «{0}» прошёл сумбурно. Руки вручающего дрожали, и руки получающего тоже.</SAN_VeyraCeremony.outcomeChances.0.description>
+  <SAN_VeyraCeremony.outcomeChances.0.label>сумбурно</SAN_VeyraCeremony.outcomeChances.0.label>
+  <SAN_VeyraCeremony.outcomeChances.1.description>Ритуал «{0}» прошёл невзрачно. Парашют вручили, но все скоро об этом забудут.</SAN_VeyraCeremony.outcomeChances.1.description>
+  <SAN_VeyraCeremony.outcomeChances.1.label>невзрачно</SAN_VeyraCeremony.outcomeChances.1.label>
+  <SAN_VeyraCeremony.outcomeChances.2.description>Ритуал «{0}» прошёл хорошо. Клятва прозвучала чётко, и все запомнят нового владельца парашюта.</SAN_VeyraCeremony.outcomeChances.2.description>
+  <SAN_VeyraCeremony.outcomeChances.2.label>хорошо</SAN_VeyraCeremony.outcomeChances.2.label>
+  <SAN_VeyraCeremony.outcomeChances.3.description>Ритуал «{0}» прошёл незабываемо. «Mi-sa veyra» — когда клятва закончилась, все хором её повторили.</SAN_VeyraCeremony.outcomeChances.3.description>
+  <SAN_VeyraCeremony.outcomeChances.3.label>незабываемо</SAN_VeyraCeremony.outcomeChances.3.label>
+</LanguageData>

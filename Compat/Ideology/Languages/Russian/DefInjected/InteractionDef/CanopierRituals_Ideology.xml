@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Speech_LastDrop.label>надгробная речь о последнем прыжке</SAN_Speech_LastDrop.label>
+  <SAN_Speech_LastDrop.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] говорит о [speechtopic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] произносит на древнем языке: «[oldword]».</li>
+    <li>speechtopic-&gt;последнем прыжке</li>
+    <li>speechtopic-&gt;жизни, начавшейся в небе и закончившейся на земле</li>
+    <li>speechtopic-&gt;товарищах, приземлившихся первыми</li>
+    <li>speechtopic-&gt;жизни, которая остаётся без дыхания</li>
+    <li>speechtopic-&gt;том, что так и не отпустили</li>
+    <li>speechtopic-&gt;потерянном небе</li>
+    <li>speechtopic-&gt;последнем куполе, который раскрыл покойный</li>
+    <li>speechtopic-&gt;прыжках, которые продолжат оставшиеся</li>
+    <li>oldword-&gt;Si avera na-ena, va si kadavie ena.</li>
+    <li>oldword-&gt;Si ner-kadeta.</li>
+    <li>oldword-&gt;Velia-el rede.</li>
+  </SAN_Speech_LastDrop.logRulesInitiator.rulesStrings>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_MedevacCamp.approachOrderString>Идти к {0}</SAN_MedevacCamp.approachOrderString>
+  <SAN_MedevacCamp.approachingReportString>Идёт к {0}.</SAN_MedevacCamp.approachingReportString>
+  <SAN_MedevacCamp.arrivedLetter>Здесь лежат раненые. Прикрепите подъёмные аэростаты и вызовите самолёт для подхвата, чтобы вернуть их в нашу колонию.</SAN_MedevacCamp.arrivedLetter>
+  <SAN_MedevacCamp.description>Дружественный форпост, где на тяжелораненых уже закреплены подъёмные аэростаты. Пролетающий сверху воздушный транспорт может подхватить тросы и доставить их в нашу колонию. Приземляться не нужно.</SAN_MedevacCamp.description>
+  <SAN_MedevacCamp.label>раненые, ожидающие медэвакуации</SAN_MedevacCamp.label>
+  <SAN_StrandedSquad.approachOrderString>Идти спасать {0}</SAN_StrandedSquad.approachOrderString>
+  <SAN_StrandedSquad.approachingReportString>Идёт спасать {0}.</SAN_StrandedSquad.approachingReportString>
+  <SAN_StrandedSquad.arrivedLetter>Застрявший отряд здесь. Связист с парашютной рацией может прикрепить подъёмные аэростаты и вызвать самолёт для подхвата, чтобы поднять их одного за другим. Враг видел нашу высадку — скоро прибудет патруль.</SAN_StrandedSquad.arrivedLetter>
+  <SAN_StrandedSquad.description>Дружественный отряд, застрявший в глубине вражеской территории; половина бойцов уже лежит. Каждого нужно поднять самолётом с помощью подъёмного аэростата.</SAN_StrandedSquad.description>
+  <SAN_StrandedSquad.label>застрявший отряд</SAN_StrandedSquad.label>
+  <SAN_SupplyOutpost.approachOrderString>Доставить припасы в {0}</SAN_SupplyOutpost.approachOrderString>
+  <SAN_SupplyOutpost.approachingReportString>Идёт доставлять припасы в {0}.</SAN_SupplyOutpost.approachingReportString>
+  <SAN_SupplyOutpost.arrivedLetter>Это осаждённый форпост. Всё, что сброшено внутрь кольца из мешков с песком, забирает гарнизон. Всё, что осталось снаружи, подбирает противник.</SAN_SupplyOutpost.arrivedLetter>
+  <SAN_SupplyOutpost.description>Дружественный форпост, осаждённый противником. Гарнизон может забрать только те припасы, что упадут внутрь кольца из мешков с песком. Всё, что упадёт снаружи, подберут осаждающие.</SAN_SupplyOutpost.description>
+  <SAN_SupplyOutpost.label>осаждённый форпост</SAN_SupplyOutpost.label>
+</LanguageData>

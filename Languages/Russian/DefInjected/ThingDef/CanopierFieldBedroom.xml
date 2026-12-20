@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_FieldCot.description>Складная армейская койка из оливкового брезента, туго натянутого на деревянный каркас.</SAN_FieldCot.description>
+  <SAN_FieldCot.label>полевая койка</SAN_FieldCot.label>
+  <SAN_FieldDoubleCot.description>Двухместная армейская койка из оливкового брезента, туго натянутого на деревянный каркас.</SAN_FieldDoubleCot.description>
+  <SAN_FieldDoubleCot.label>полевая двухместная койка</SAN_FieldDoubleCot.label>
+  <SAN_FieldEndTable.description>Небольшой деревянный столик с одним ящиком. Поставленный у изголовья кровати, он повышает комфорт. На кровать может влиять только одна прикроватная тумбочка.</SAN_FieldEndTable.description>
+  <SAN_FieldEndTable.label>полевая прикроватная тумбочка</SAN_FieldEndTable.label>
+  <SAN_FieldLocker.description>Оливковый стальной шкафчик. Повышает комфорт всех кроватей поблизости. На кровать может влиять только один комод или шкафчик.</SAN_FieldLocker.description>
+  <SAN_FieldLocker.label>полевой шкафчик</SAN_FieldLocker.label>
+  <SAN_FieldSupplyShelf.description>Деревянный стеллаж для ящиков с припасами. Вмещает втрое больше предметов, чем голая земля. Хранящиеся на нём предметы никогда не портятся и не влияют на красоту местности.\n\nУ стеллажей ограниченное место, поэтому на них нельзя хранить каменные глыбы, постройки, растения и крупные трупы.</SAN_FieldSupplyShelf.description>
+  <SAN_FieldSupplyShelf.label>полевой стеллаж для припасов</SAN_FieldSupplyShelf.label>
+</LanguageData>

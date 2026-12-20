@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_BoardFieldGun.reportString>занимает место у TargetA.</SAN_BoardFieldGun.reportString>
+  <SAN_BoardFieldGunDuty.reportString>занимает место у TargetA по воздушной тревоге.</SAN_BoardFieldGunDuty.reportString>
+  <SAN_FetchFieldGunShell.reportString>идёт за фугасным снарядом для лёгкого полевого орудия.</SAN_FetchFieldGunShell.reportString>
+  <SAN_RepairFieldGun.reportString>ремонтирует TargetA.</SAN_RepairFieldGun.reportString>
+</LanguageData>

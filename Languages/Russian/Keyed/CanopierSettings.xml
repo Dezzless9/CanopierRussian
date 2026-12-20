@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Settings_Category>Канопьер</SAN_Settings_Category>
+  <SAN_Settings_RestartNote>Настройки непосредственно ниже вступают в силу после перезапуска. Они определяют, какие файлы читаются, поэтому уже загруженное изменить не могут.</SAN_Settings_RestartNote>
+  <SAN_Settings_NoRestartNote>Настройки ниже применяются сразу.</SAN_Settings_NoRestartNote>
+  <SAN_Settings_Quality>Разрешение текстур</SAN_Settings_Quality>
+  <SAN_Settings_QualityFull>Полное — чётко при увеличении</SAN_Settings_QualityFull>
+  <SAN_Settings_QualityHalf>Половинное — занимает четверть памяти</SAN_Settings_QualityHalf>
+  <SAN_Settings_QualityHalfMissing>(в этом моде нет набора половинного разрешения)</SAN_Settings_QualityHalfMissing>
+  <SAN_Settings_BodyTypesNone>У одежды этого мода только один тип телосложения, так что сокращать нечего.</SAN_Settings_BodyTypesNone>
+  <SAN_Settings_LimitBodyTypes>Использовать только один тип телосложения (найдено: {0})</SAN_Settings_LimitBodyTypes>
+  <SAN_Settings_LimitBodyTypesDesc>Для одежды нужен отдельный набор графики на каждый тип телосложения. Если оставить один, остальные вообще не будут загружаться, и расход памяти сократится во столько же раз.
+
+Люди других типов телосложения по-прежнему носят эту одежду — просто она принимает форму оставленного типа.</SAN_Settings_LimitBodyTypesDesc>
+  <SAN_Settings_TabGeneral>Общие</SAN_Settings_TabGeneral>
+  <SAN_Settings_TabTuning>Числа</SAN_Settings_TabTuning>
+  <SAN_Tuning_Def_SAN_CanopierTuning>Канопьер</SAN_Tuning_Def_SAN_CanopierTuning>
+  <SAN_Tuning_Def_SAN_TransportTuning>Транспорт и десантирование</SAN_Tuning_Def_SAN_TransportTuning>
+  <SAN_Tuning_Def_SAN_OperationsTuning>Задания и операции</SAN_Tuning_Def_SAN_OperationsTuning>
+  <SAN_Tuning_Def_SAN_VehicleTuning>Техника</SAN_Tuning_Def_SAN_VehicleTuning>
+  <SAN_Tuning_Def_SAN_RadioTuning>Радио</SAN_Tuning_Def_SAN_RadioTuning>
+  <SAN_Tuning_Def_SAN_RaidTuning>Рейды</SAN_Tuning_Def_SAN_RaidTuning>
+  <SAN_Tuning_Search>Поиск</SAN_Tuning_Search>
+  <SAN_Tuning_Note>Изменения применяются сразу и хранятся только в этих настройках (XML-файлы остаются как есть). Число, которое вы не трогали, следует за значением по умолчанию из XML, если обновление его изменит. Уже идущие процессы — предложенные задания и их сроки, летящий обстрел, заложенный заряд — сохраняют значение, с которым начались. Неподходящее значение возвращается обратно, а причина указывается под ним.</SAN_Tuning_Note>
+  <SAN_Tuning_Reset>По умолчанию</SAN_Tuning_Reset>
+  <SAN_Tuning_ResetDef>Сбросить эту вкладку</SAN_Tuning_ResetDef>
+  <SAN_Tuning_ResetAll>Сбросить всё</SAN_Tuning_ResetAll>
+  <SAN_Tuning_ResetAllConfirm>Сбросить все изменённые числа ({0}) к значениям по умолчанию из XML?</SAN_Tuning_ResetAllConfirm>
+  <SAN_Tuning_DefaultWas>по умолчанию: {0}</SAN_Tuning_DefaultWas>
+  <SAN_Tuning_Add>+ Добавить</SAN_Tuning_Add>
+  <SAN_Tuning_Empty>(пусто)</SAN_Tuning_Empty>
+  <SAN_Tuning_None>Определения настроек не найдены.</SAN_Tuning_None>
+  <SAN_Tuning_NoMatch>Ничего не найдено.</SAN_Tuning_NoMatch>
+  <SAN_Tuning_Rejected>Не применено: {0}</SAN_Tuning_Rejected>
+  <SAN_Tuning_Pick>Выбрать</SAN_Tuning_Pick>
+  <SAN_Tuning_PickNone>(нет)</SAN_Tuning_PickNone>
+  <SAN_Tuning_Sub_points>Очки угрозы</SAN_Tuning_Sub_points>
+  <SAN_Tuning_Sub_count>Количество</SAN_Tuning_Sub_count>
+  <SAN_Tuning_Sub_trait>Черта</SAN_Tuning_Sub_trait>
+  <SAN_Tuning_Sub_wish>Условие</SAN_Tuning_Sub_wish>
+  <SAN_Tuning_Sub_weight>Вес</SAN_Tuning_Sub_weight>
+  <SAN_Tuning_Sub_thing>Предмет</SAN_Tuning_Sub_thing>
+  <SAN_Tuning_Sub_precept>Догмат</SAN_Tuning_Sub_precept>
+  <SAN_Tuning_Sub_faction>Фракция</SAN_Tuning_Sub_faction>
+  <SAN_Tuning_Enum_RecruitWishKind_Wealth>Богатство колонии</SAN_Tuning_Enum_RecruitWishKind_Wealth>
+  <SAN_Tuning_Enum_RecruitWishKind_Recreation>Развлечения</SAN_Tuning_Enum_RecruitWishKind_Recreation>
+  <SAN_Tuning_Enum_RecruitWishKind_Medical>Медицина</SAN_Tuning_Enum_RecruitWishKind_Medical>
+  <SAN_Tuning_Enum_RecruitWishKind_Food>Еда</SAN_Tuning_Enum_RecruitWishKind_Food>
+  <SAN_Tuning_Enum_RecruitWishKind_Work>Работа</SAN_Tuning_Enum_RecruitWishKind_Work>
+  <SAN_Tuning_Enum_RecruitWishKind_Moral>Мораль</SAN_Tuning_Enum_RecruitWishKind_Moral>
+  <SAN_Tuning_Enum_RecruitWishKind_Relation>Отношения</SAN_Tuning_Enum_RecruitWishKind_Relation>
+  <SAN_Tuning_Enum_RecruitWishKind_Safety>Безопасность</SAN_Tuning_Enum_RecruitWishKind_Safety>
+  <SAN_Tuning_NoNegative>не может быть меньше 0</SAN_Tuning_NoNegative>
+  <SAN_Tuning_ChanceOverOne>вероятность не может быть больше 1</SAN_Tuning_ChanceOverOne>
+  <SAN_Tuning_NotANumber>не число</SAN_Tuning_NotANumber>
+  <SAN_Tuning_RadiusTooBig>радиус должен быть меньше {0} клеток</SAN_Tuning_RadiusTooBig>
+  <SAN_Tuning_WeightTooBig>вес должен быть не больше {0}</SAN_Tuning_WeightTooBig>
+  <SAN_Tuning_NoPositive>не может быть больше 0</SAN_Tuning_NoPositive>
+  <SAN_Tuning_Bounds>диапазон от {0} до {1}</SAN_Tuning_Bounds>
+  <SAN_Tuning_OutOfRange>вне диапазона от {0} до {1}</SAN_Tuning_OutOfRange>
+  <SAN_Tuning_Unit_pct>%</SAN_Tuning_Unit_pct>
+  <SAN_Tuning_Unit_times>×</SAN_Tuning_Unit_times>
+  <SAN_Tuning_Unit_tick_s>с</SAN_Tuning_Unit_tick_s>
+  <SAN_Tuning_Unit_tick_h>ч</SAN_Tuning_Unit_tick_h>
+  <SAN_Tuning_Unit_day>дн.</SAN_Tuning_Unit_day>
+  <SAN_Tuning_Unit_hour>ч</SAN_Tuning_Unit_hour>
+  <SAN_Tuning_Unit_cell>клеток</SAN_Tuning_Unit_cell>
+  <SAN_Tuning_Unit_tile>клеток</SAN_Tuning_Unit_tile>
+  <SAN_Tuning_Unit_silver>серебро</SAN_Tuning_Unit_silver>
+  <SAN_Tuning_Unit_kg>кг</SAN_Tuning_Unit_kg>
+  <SAN_Tuning_Unit_pawn>чел.</SAN_Tuning_Unit_pawn>
+  <SAN_Tuning_Unit_count>шт.</SAN_Tuning_Unit_count>
+  <SAN_Tuning_Unit_points>очк.</SAN_Tuning_Unit_points>
+  <SAN_Tuning_Unit_goodwill>доброжелательности</SAN_Tuning_Unit_goodwill>
+  <SAN_Tuning_Unit_damage>урон</SAN_Tuning_Unit_damage>
+  <SAN_Tuning_Unit_level>ур.</SAN_Tuning_Unit_level>
+  <SAN_Tuning_Unit_deg>°</SAN_Tuning_Unit_deg>
+  <SAN_Tuning_Err_AtLeast>должно быть не меньше {0}</SAN_Tuning_Err_AtLeast>
+  <SAN_Tuning_Err_AtMost>должно быть не больше {0}</SAN_Tuning_Err_AtMost>
+  <SAN_Tuning_Err_Backwards>первое число диапазона не может быть больше второго</SAN_Tuning_Err_Backwards>
+  <SAN_Tuning_Err_Steps>чем ниже ступень, тем больше должно быть очков угрозы</SAN_Tuning_Err_Steps>
+  <SAN_Tuning_Err_With>не сочетается с {0} — сначала измените то значение</SAN_Tuning_Err_With>
+  <SAN_Tuning_Err_Other>недопустимое значение ({0})</SAN_Tuning_Err_Other>
+  <SAN_Settings_TabRaids>Рейды</SAN_Settings_TabRaids>
+  <SAN_Settings_RaidIntro>Выберите, рейды канопьерских небесных фракций (Ретар, Кадерир) используют новое поведение рейдов из этого мода или проходят как в ванильной игре. Применяется сразу. Уже находящийся на карте рейд сохраняет способ прибытия, свои бронеавтомобили, орудия и командира, а уже действующие фронтовой штаб или лагерь с пленниками продолжают работать; переноска сбитых с ног меняется сразу, даже для уже прибывшего рейда.</SAN_Settings_RaidIntro>
+  <SAN_Settings_RaidModeCanopier>Рейды канопьеров — использовать все новые рейды этого мода (по умолчанию)</SAN_Settings_RaidModeCanopier>
+  <SAN_Settings_RaidModeCanopierDesc>Включено всё нижеперечисленное: парашютные десанты, миномётная осада, особый стиль боя каждой фракции, бронеавтомобили и орудия, а также события рейдов.</SAN_Settings_RaidModeCanopierDesc>
+  <SAN_Settings_RaidModeVanilla>Ванильные рейды — канопьерские фракции совершают рейды как ванильные фракции</SAN_Settings_RaidModeVanilla>
+  <SAN_Settings_RaidModeVanillaDesc>Канопьерские фракции приходят пешком или любым другим способом, какой выберет ванильная игра, и атакуют по-ванильному. Бронеавтомобили и орудия с ними не идут, и никакие события рейдов из этого мода (фронтовой штаб, планерный штурм, лагерь с пленниками) не происходят. Фракции, их люди, оружие и одежда остаются.</SAN_Settings_RaidModeVanillaDesc>
+  <SAN_Settings_RaidModeCustom>Пользовательский — включайте и выключайте каждый пункт ниже по отдельности</SAN_Settings_RaidModeCustom>
+  <SAN_Settings_RaidModeCustomDesc>Начинается с переключателей выбранного ранее режима (рейды канопьеров: всё включено; ванильные рейды: всё выключено).</SAN_Settings_RaidModeCustomDesc>
+  <SAN_Settings_RaidPresetNote>Переключатели ниже показывают, что даёт выбранный режим. Чтобы менять их по отдельности, выберите «Пользовательский».</SAN_Settings_RaidPresetNote>
+  <SAN_Settings_RaidSectionArrive>Как они прибывают</SAN_Settings_RaidSectionArrive>
+  <SAN_Settings_RaidSectionFight>Как они сражаются</SAN_Settings_RaidSectionFight>
+  <SAN_Settings_RaidSectionAlong>Что идёт с ними</SAN_Settings_RaidSectionAlong>
+  <SAN_Settings_RaidSectionEvents>События рейдов</SAN_Settings_RaidSectionEvents>
+  <SAN_Settings_RaidParachute>Парашютные десанты</SAN_Settings_RaidParachute>
+  <SAN_Settings_RaidParachuteDesc>Они прыгают с транспортных самолётов (растянувшись вдоль края карты, вокруг поселения или одним блоком у Ретара). Транспорты пролетают над головой, и по ним могут стрелять зенитные орудия. Выкл.: они приходят пешком или любым другим способом, какой выберет ванильная игра.</SAN_Settings_RaidParachuteDesc>
+  <SAN_Settings_RaidSiege>Миномётная осада (Ретар)</SAN_Settings_RaidSiege>
+  <SAN_Settings_RaidSiegeDesc>Миномёты, снаряды и мешки с песком спускаются на парашютах; они окапываются и обстреливают колонию, а припасы им сбрасывают на парашютах. Требует включённых парашютных десантов.</SAN_Settings_RaidSiegeDesc>
+  <SAN_Settings_RaidCombatStyle>Стили боя фракций</SAN_Settings_RaidCombatStyle>
+  <SAN_Settings_RaidCombatStyleDesc>Каждая фракция сражается по-своему: они собираются, затем наступают и идут в атаку; крупные рейды Кадерира делятся на отряды с разными задачами; и каждая фракция первой нацеливается на разные объекты. Выкл.: они атакуют сразу, как в ванильной игре.</SAN_Settings_RaidCombatStyleDesc>
+  <SAN_Settings_RaidCommander>Командир рейда (Кадерир)</SAN_Settings_RaidCommander>
+  <SAN_Settings_RaidCommanderDesc>Командир ведёт рейд. Когда командир падает, рейдеры отступают или разбегаются.</SAN_Settings_RaidCommanderDesc>
+  <SAN_Settings_RaidCarryDowned>Уносить сбитых с ног (Ретар)</SAN_Settings_RaidCarryDowned>
+  <SAN_Settings_RaidCarryDownedDesc>Они взваливают сбитых с ног на плечи и уносят с карты. Выкл.: сбитые с ног остаются лежать там, где упали, как в ванильной игре.</SAN_Settings_RaidCarryDownedDesc>
+  <SAN_Settings_RaidTanks>Бронеавтомобили в рейдах</SAN_Settings_RaidTanks>
+  <SAN_Settings_RaidTanksDesc>Крупные рейды берут с собой бронеавтомобили фракции: в пешем рейде их пригоняют своим ходом, а в десантном — доставляют на планерах.</SAN_Settings_RaidTanksDesc>
+  <SAN_Settings_RaidGuns>Полевые и зенитные орудия в рейдах</SAN_Settings_RaidGuns>
+  <SAN_Settings_RaidGunsDesc>В крупных рейдах Кадерир привозит с собой полевое и зенитное орудие на буксире у тягачей «Варан»; они разворачивают их и открывают огонь. В десантном рейде орудия доставляют на планерах.</SAN_Settings_RaidGunsDesc>
+  <SAN_Settings_RaidFrontlineHQ>Фронтовой штаб</SAN_Settings_RaidFrontlineHQ>
+  <SAN_Settings_RaidFrontlineHQDesc>Крупная угроза: неподалёку на карте мира появляется вражеский штаб, и пока он стоит, рейды снова и снова приходят пешком. Он требует дань и в случае отказа атакует крупными силами.</SAN_Settings_RaidFrontlineHQDesc>
+  <SAN_Settings_RaidGliderAssault>Планерный штурм (Ретар)</SAN_Settings_RaidGliderAssault>
+  <SAN_Settings_RaidGliderAssaultDesc>Пехота высаживается с планеров в центре колонии.</SAN_Settings_RaidGliderAssaultDesc>
+  <SAN_Settings_RaidRescueCamp>Лагерь с пленниками для похищенных колонистов</SAN_Settings_RaidRescueCamp>
+  <SAN_Settings_RaidRescueCampDesc>Похищенного рейдерами колониста некоторое время держат в лагере на карте мира, куда вы можете отправиться и освободить его — в какой бы враждебной фракции его ни увезли. Выкл.: его просто забирают, как в ванильной игре.</SAN_Settings_RaidRescueCampDesc>
+</LanguageData>

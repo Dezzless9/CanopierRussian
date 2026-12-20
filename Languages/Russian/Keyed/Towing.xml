@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Tow_Hitch>Прицепить орудие</SAN_Tow_Hitch>
+  <SAN_Tow_HitchDesc>Выберите сложенное лёгкое полевое или зенитное орудие для буксировки. Тягач «Варан» подъедет к нему и прицепит его на крюк.\n\nРасчёт орудия остаётся при нём и занимает свободные места сзади. С прицепом тягач «Варан» едет медленнее.</SAN_Tow_HitchDesc>
+  <SAN_Tow_Unhitch>Отцепить орудие</SAN_Tow_Unhitch>
+  <SAN_Tow_UnhitchDesc>Оставить буксируемое орудие позади, всё ещё сложенным. Расчёт остаётся при нём, так что орудие можно сразу развернуть.</SAN_Tow_UnhitchDesc>
+  <SAN_Tow_AlreadyTowing>Уже буксирует орудие</SAN_Tow_AlreadyTowing>
+  <SAN_Tow_NotOurGun>Прицеплять можно только наши лёгкие полевые и зенитные орудия</SAN_Tow_NotOurGun>
+  <SAN_Tow_MustFold>Развёрнутое орудие прицепить нельзя — сначала сложите его</SAN_Tow_MustFold>
+  <SAN_Tow_InLord>Нельзя прицепить орудие, которое собирают в караван, грузят на транспорт или отправляют через портал</SAN_Tow_InLord>
+  <SAN_Tow_LoaderOut>Пока {0} ходит за снарядами, орудие прицепить нельзя</SAN_Tow_LoaderOut>
+  <SAN_Tow_NeedDriver>Чтобы прицепить орудие, нужен водитель на борту</SAN_Tow_NeedDriver>
+  <SAN_Tow_NoPath>Не могу добраться до орудия</SAN_Tow_NoPath>
+  <SAN_Tow_Towing>Буксировка: {0} (расчёт: {1} чел.)</SAN_Tow_Towing>
+  <SAN_Vehicle_MassAboard>На борту и на буксире</SAN_Vehicle_MassAboard>
+  <SAN_Vehicle_OutsideArea>Вне разрешённой зоны</SAN_Vehicle_OutsideArea>
+  <SAN_Vehicle_CaravanCannotMove>{0} не может двигаться, поэтому не может войти в караван: {1}</SAN_Vehicle_CaravanCannotMove>
+  <SAN_Vehicle_CaravanCrewFetch>Экипаж {0} сходит, чтобы собрать груз каравана, и вернётся на борт перед отправлением.</SAN_Vehicle_CaravanCrewFetch>
+  <SAN_Vehicle_LoadCannotMove>{0} не может двигаться, поэтому его нельзя погрузить: {1}</SAN_Vehicle_LoadCannotMove>
+  <SAN_Vehicle_HullInWay>Здесь стоит техника</SAN_Vehicle_HullInWay>
+  <SAN_VehiclesSection>Техника</SAN_VehiclesSection>
+</LanguageData>

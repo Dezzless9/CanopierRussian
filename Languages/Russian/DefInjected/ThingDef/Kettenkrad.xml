@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_KettenkradOrder.description>Собрать один гусеничный мотоцикл с водителем и двумя пассажирами сзади.\n\nЕго можно разместить только в центре сборочной площадки. После завершения на площадке встаёт тягач «Варан». Это не постройка, а техника, поэтому колонисты могут ездить на нём.</SAN_KettenkradOrder.description>
+  <SAN_KettenkradOrder.label>тягач «Варан»</SAN_KettenkradOrder.label>
+  <SAN_KettenkradPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_KettenkradPawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_KettenkradPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_KettenkradPawn.comps.CompRefuelable.fuelLabel>
+  <SAN_KettenkradPawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_KettenkradPawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_KettenkradPawn.description>Небольшой гусеничный тягач с одним передним колесом. Управляется одним водителем и может взять ещё двоих на заднее сиденье.\n\nНебольшой и быстрый, он пролезает по узким проходам, но броня у него тонкая, поэтому пули попадают и по пассажирам. Повреждённый тягач ремонтируют навыком строительства.</SAN_KettenkradPawn.description>
+  <SAN_KettenkradPawn.label>тягач «Варан»</SAN_KettenkradPawn.label>
+  <SAN_KettenkradPawn.tools.0.label>корпус</SAN_KettenkradPawn.tools.0.label>
+</LanguageData>

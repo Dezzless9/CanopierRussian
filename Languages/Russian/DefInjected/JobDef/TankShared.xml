@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_BoardTankDeck.reportString>забирается на TargetA.</SAN_BoardTankDeck.reportString>
+  <SAN_LoadTankShells.reportString>загружает снаряды в TargetA.</SAN_LoadTankShells.reportString>
+</LanguageData>

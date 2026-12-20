@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_OpenSky_Indifferent.description>Небо нужно только для того, чтобы прыгнуть. Где ты возвращаешься отдохнуть — под горой или в поле — не имеет значения. Kada lai reda.</SAN_OpenSky_Indifferent.description>
+  <SAN_OpenSky_Indifferent.label>любое место для возвращения</SAN_OpenSky_Indifferent.label>
+  <SAN_OpenSky_Must.description>Место, где не видно неба, — не место для жизни. Жить, вырывшись в гору, — значит заново переживать день, когда потеряли небо.\n\nСильно тяготятся под толстой горной крышей.</SAN_OpenSky_Must.description>
+  <SAN_OpenSky_Must.label>не скрывать небо</SAN_OpenSky_Must.label>
+  <SAN_OpenSky_Prefer.description>Если нужно, мы терпим и под горой. Но пока неба не видно, часть души тоскует.\n\nНемного тоскуют под толстой горной крышей.</SAN_OpenSky_Prefer.description>
+  <SAN_OpenSky_Prefer.label>тоска по небу</SAN_OpenSky_Prefer.label>
+  <SAN_SkyTruce_Mild.description>Стрелять в человека на пути вниз тяжело на совести. Но нельзя просто позволить кому-то прыгнуть нам на голову с оружием.\n\nВерующие на карте немного расстраиваются, когда наши зенитные орудия стреляют по парашютистам.</SAN_SkyTruce_Mild.description>
+  <SAN_SkyTruce_Mild.label>пришедшие сражаться — законная цель</SAN_SkyTruce_Mild.label>
+  <SAN_SkyTruce_None.description>Враг есть враг — на земле или в небе. Пощадишь его на спуске — и после приземления погибнет больше наших.</SAN_SkyTruce_None.description>
+  <SAN_SkyTruce_None.label>в небе перемирия нет</SAN_SkyTruce_None.label>
+  <SAN_SkyTruce_Strict.description>Тот, кто спускается с неба, идёт путём Кадеры. Выстрелить в человека, висящего на парашюте, — значит выстрелить в идущего по пути. В самолёт стрелять можно, но прыгнувшего из него не трогают, пока он не коснётся земли.\n\nВерующие на карте сильно расстраиваются, когда наши зенитные орудия стреляют по парашютистам.</SAN_SkyTruce_Strict.description>
+  <SAN_SkyTruce_Strict.label>не стрелять в спускающихся</SAN_SkyTruce_Strict.label>
+  <SAN_Veyra_Own.description>Mi-sa veyra — мой собственный парашют. Я решаю, откуда прыгать, и решаю, с чем. Носить чужую вейру — значит одалживать чужое небо.\n\nНеловко носить вейру, подаренную кому-то другому.</SAN_Veyra_Own.description>
+  <SAN_Veyra_Own.label>мой собственный парашют</SAN_Veyra_Own.label>
+  <SAN_Veyra_Sacred.description>Вейра, полученная в обряде совершеннолетия, — часть человека. Как и предки, человек чинит и носит свою вейру всю жизнь и никогда не надевает чужую.\n\nНеловко носить вейру, подаренную кому-то другому; сильно расстраиваются, когда их собственная вейра уничтожена.</SAN_Veyra_Sacred.description>
+  <SAN_Veyra_Sacred.label>вейра — это человек</SAN_Veyra_Sacred.label>
+  <SAN_Veyra_Shared.description>Подойдёт чей угодно парашют, лишь бы он раскрылся. Взять парашют, который носил товарищ, не стыдно — это падение вместе.</SAN_Veyra_Shared.description>
+  <SAN_Veyra_Shared.label>парашют для всех</SAN_Veyra_Shared.label>
+</LanguageData>

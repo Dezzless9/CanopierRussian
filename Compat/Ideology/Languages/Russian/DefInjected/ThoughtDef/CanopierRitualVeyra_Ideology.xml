@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_VeyraCeremony_Good.stages.0.description>Ещё один из нас получил собственный парашют. Теперь нас стало больше.</SAN_VeyraCeremony_Good.stages.0.description>
+  <SAN_VeyraCeremony_Good.stages.0.label>хорошее вручение</SAN_VeyraCeremony_Good.stages.0.label>
+  <SAN_VeyraCeremony_Lackluster.stages.0.description>Парашют вручили. И это всё.</SAN_VeyraCeremony_Lackluster.stages.0.description>
+  <SAN_VeyraCeremony_Lackluster.stages.0.label>невзрачное вручение</SAN_VeyraCeremony_Lackluster.stages.0.label>
+  <SAN_VeyraCeremony_Memorable.stages.0.description>Mi-sa veyra. Все хором повторили. Это напомнило мне день, когда у меня появился первый парашют.</SAN_VeyraCeremony_Memorable.stages.0.description>
+  <SAN_VeyraCeremony_Memorable.stages.0.label>незабываемое вручение</SAN_VeyraCeremony_Memorable.stages.0.label>
+  <SAN_VeyraCeremony_Terrible.stages.0.description>Как можно было так испортить вручение одного парашюта?</SAN_VeyraCeremony_Terrible.stages.0.description>
+  <SAN_VeyraCeremony_Terrible.stages.0.label>сумбурное вручение</SAN_VeyraCeremony_Terrible.stages.0.label>
+  <SAN_VeyraReceived.stages.Veyra-0.description>Mi-sa veyra — мой собственный парашют. Теперь я решаю, откуда прыгать.</SAN_VeyraReceived.stages.Veyra-0.description>
+  <SAN_VeyraReceived.stages.Veyra-0.label>получена моя вейра</SAN_VeyraReceived.stages.Veyra-0.label>
+  <SAN_VeyraReceived.stages.Veyra-1.description>Церемония прошла сумбурно, но парашют мой. Этого достаточно.</SAN_VeyraReceived.stages.Veyra-1.description>
+  <SAN_VeyraReceived.stages.Veyra-1.label>получена моя вейра (плохой ритуал)</SAN_VeyraReceived.stages.Veyra-1.label>
+</LanguageData>

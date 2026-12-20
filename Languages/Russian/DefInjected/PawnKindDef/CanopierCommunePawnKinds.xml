@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Canopier_CommuneCivilian.label>гражданин Ретара</SAN_Canopier_CommuneCivilian.label>
+  <SAN_Canopier_CommuneDropper.label>десантник-штурмовик Ретара</SAN_Canopier_CommuneDropper.label>
+  <SAN_Canopier_CommuneEnvoy.label>посланник Ретара</SAN_Canopier_CommuneEnvoy.label>
+  <SAN_Canopier_CommuneLeader.label>начальник десанта Ретара</SAN_Canopier_CommuneLeader.label>
+  <SAN_Canopier_CommuneMedic.label>десантный медик Ретара</SAN_Canopier_CommuneMedic.label>
+  <SAN_Canopier_CommunePilot.label>пилот Ретара</SAN_Canopier_CommunePilot.label>
+  <SAN_Canopier_CommuneQuartermaster.label>интендант Ретара</SAN_Canopier_CommuneQuartermaster.label>
+  <SAN_Canopier_CommuneScholar.label>учёный Ретара</SAN_Canopier_CommuneScholar.label>
+  <SAN_Canopier_CommuneSignal.label>десантный связист Ретара</SAN_Canopier_CommuneSignal.label>
+  <SAN_Canopier_CommuneSniper.label>десантный снайпер Ретара</SAN_Canopier_CommuneSniper.label>
+  <SAN_Canopier_CommuneSupport.label>группа огневой поддержки Ретара</SAN_Canopier_CommuneSupport.label>
+  <SAN_Canopier_CommuneVeteran.label>ветеран Ретара</SAN_Canopier_CommuneVeteran.label>
+</LanguageData>

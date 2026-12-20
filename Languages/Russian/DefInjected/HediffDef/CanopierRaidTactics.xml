@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_RaidCommander.description>Командует этим рейдом. Если командир падёт, рейд отступит.</SAN_RaidCommander.description>
+  <SAN_RaidCommander.label>командир рейда</SAN_RaidCommander.label>
+</LanguageData>

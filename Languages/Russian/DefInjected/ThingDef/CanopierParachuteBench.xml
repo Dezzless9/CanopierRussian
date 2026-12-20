@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_ParachuteBench.description>Стол для укладки парашютов со швейной машиной. Позволяет шить парашюты и одежду. Работает со скоростью 50% от электрического парашютного верстака.</SAN_ParachuteBench.description>
+  <SAN_ParachuteBench.label>парашютный верстак</SAN_ParachuteBench.label>
+  <SAN_ParachuteBenchElectric.description>Стол для укладки парашютов с электрической швейной машиной. Позволяет быстро шить парашюты и одежду. Без электропитания работает со скоростью 50%.</SAN_ParachuteBenchElectric.description>
+  <SAN_ParachuteBenchElectric.label>электрический парашютный верстак</SAN_ParachuteBenchElectric.label>
+</LanguageData>

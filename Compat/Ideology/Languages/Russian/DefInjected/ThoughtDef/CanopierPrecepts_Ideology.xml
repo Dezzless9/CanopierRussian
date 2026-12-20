@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_OpenSky_UnderMountain_Mild.stages.0.description>Под горой надёжно, но неба не видно.</SAN_OpenSky_UnderMountain_Mild.stages.0.description>
+  <SAN_OpenSky_UnderMountain_Mild.stages.0.label>тоска по небу</SAN_OpenSky_UnderMountain_Mild.stages.0.label>
+  <SAN_OpenSky_UnderMountain_Strong.stages.0.description>Над головой только камень. Таким ли был день, когда потеряли небо?</SAN_OpenSky_UnderMountain_Strong.stages.0.description>
+  <SAN_OpenSky_UnderMountain_Strong.stages.0.label>небо скрыто</SAN_OpenSky_UnderMountain_Strong.stages.0.label>
+  <SAN_SkyTruce_ShotDescending_Mild.stages.0.description>Они пришли сражаться. И всё же стрелять в человека, висящего на парашюте, тяжело.</SAN_SkyTruce_ShotDescending_Mild.stages.0.description>
+  <SAN_SkyTruce_ShotDescending_Mild.stages.0.label>выстрел в спускающегося</SAN_SkyTruce_ShotDescending_Mild.stages.0.label>
+  <SAN_SkyTruce_ShotDescending_Strict.stages.0.description>Наши орудия сбили человека, висевшего на парашюте. Он шёл путём Кадеры.</SAN_SkyTruce_ShotDescending_Strict.stages.0.description>
+  <SAN_SkyTruce_ShotDescending_Strict.stages.0.label>выстрел в спускающегося</SAN_SkyTruce_ShotDescending_Strict.stages.0.label>
+  <SAN_Veyra_Lost.stages.Veyra.description>Парашют, полученный при обряде совершеннолетия, исчез. Кажется, утрачена часть меня.</SAN_Veyra_Lost.stages.Veyra.description>
+  <SAN_Veyra_Lost.stages.Veyra.label>утеряна моя вейра</SAN_Veyra_Lost.stages.Veyra.label>
+  <SAN_Veyra_WearingOthers.stages.Veyra.description>Этот парашют не мой. Это небо, подаренное другому.</SAN_Veyra_WearingOthers.stages.Veyra.description>
+  <SAN_Veyra_WearingOthers.stages.Veyra.label>ношение чужой вейры</SAN_Veyra_WearingOthers.stages.Veyra.label>
+</LanguageData>

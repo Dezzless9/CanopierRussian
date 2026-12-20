@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Projectile_50mm.label>50-мм снаряд</SAN_Projectile_50mm.label>
+  <SAN_Sdkfz234Gun.description>50-мм орудие бронеавтомобиля «Кадерсетель».</SAN_Sdkfz234Gun.description>
+  <SAN_Sdkfz234Gun.label>50-мм орудие</SAN_Sdkfz234Gun.label>
+  <SAN_Sdkfz234Gun.verbs.Verb_ShootTank.label>50-мм орудие</SAN_Sdkfz234Gun.verbs.Verb_ShootTank.label>
+  <SAN_Sdkfz234Order.description>Собрать один бронеавтомобиль «Кадерсетель» по проекту Кадерира. Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него (снаряды бронеавтомобиля) нужно изготовить и зарядить отдельно.</SAN_Sdkfz234Order.description>
+  <SAN_Sdkfz234Order.label>бронеавтомобиль «Кадерсетель»</SAN_Sdkfz234Order.label>
+  <SAN_Sdkfz234Pawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_Sdkfz234Pawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_Sdkfz234Pawn.comps.CompRefuelable.fuelLabel>топливо</SAN_Sdkfz234Pawn.comps.CompRefuelable.fuelLabel>
+  <SAN_Sdkfz234Pawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_Sdkfz234Pawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_Sdkfz234Pawn.description>Бронеавтомобиль Кадерира. Его длинное прямое 50-мм орудие точно бьёт издалека, а спаренный пулемёт ведёт быстрый огонь. Все четыре машины используют один и тот же восьмиколёсный корпус, поэтому скорость и броня у них одинаковые; различаются только башни.\n\nВнутри едут три члена экипажа — водитель, наводчик и командир — а сверху могут разместиться ещё четверо. Внутри перевозится до 48 снарядов; их загружают грузчики. Можно доставить планером.</SAN_Sdkfz234Pawn.description>
+  <SAN_Sdkfz234Pawn.label>бронеавтомобиль «Кадерсетель»</SAN_Sdkfz234Pawn.label>
+  <SAN_Sdkfz234Pawn.tools.0.label>корпус</SAN_Sdkfz234Pawn.tools.0.label>
+</LanguageData>

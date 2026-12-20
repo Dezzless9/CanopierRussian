@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_FieldChair.description>Деревянный стул с мягкой оливковой обивкой. На нём можно сидеть за столами, рабочими местами и где угодно ещё.</SAN_FieldChair.description>
+  <SAN_FieldChair.label>полевой стул</SAN_FieldChair.label>
+  <SAN_FieldElectricStove.description>Небольшая полевая электроплита со встроенной разделочной доской для приготовления еды. Работает от электричества.</SAN_FieldElectricStove.description>
+  <SAN_FieldElectricStove.label>полевая электроплита</SAN_FieldElectricStove.label>
+  <SAN_FieldStove.description>Небольшая полевая плита со встроенной разделочной доской для приготовления еды. Работает на дровах.</SAN_FieldStove.description>
+  <SAN_FieldStove.label>полевая плита</SAN_FieldStove.label>
+  <SAN_FieldTable2x1c.description>Деревянный стол с оливковой окантовкой. За ним едят, если рядом поставить стулья.</SAN_FieldTable2x1c.description>
+  <SAN_FieldTable2x1c.label>полевой стол (1×2)</SAN_FieldTable2x1c.label>
+  <SAN_FieldTable2x2c.description>Большой деревянный стол с оливковой окантовкой. За ним едят, если рядом поставить стулья.</SAN_FieldTable2x2c.description>
+  <SAN_FieldTable2x2c.label>полевой стол (2×2)</SAN_FieldTable2x2c.label>
+</LanguageData>

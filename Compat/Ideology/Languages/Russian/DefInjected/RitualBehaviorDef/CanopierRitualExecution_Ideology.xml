@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_CanopyExecution.roles.0.label>палач</SAN_CanopyExecution.roles.0.label>
+  <SAN_CanopyExecution.roles.0.missingDesc>палач</SAN_CanopyExecution.roles.0.missingDesc>
+  <SAN_CanopyExecution.roles.1.label>заключённый</SAN_CanopyExecution.roles.1.label>
+  <SAN_CanopyExecution.roles.1.missingDesc>заключённый</SAN_CanopyExecution.roles.1.missingDesc>
+  <SAN_CanopyExecution.spectatorFilter.description>Зрители должны быть готовы смотреть казнь.</SAN_CanopyExecution.spectatorFilter.description>
+  <SAN_CanopyExecution.spectatorGerund>наблюдение</SAN_CanopyExecution.spectatorGerund>
+  <SAN_CanopyExecution.spectatorsLabel>зрители</SAN_CanopyExecution.spectatorsLabel>
+  <SAN_CanopyExecution.stages.0.failTriggers.0.desc>К заключённому нет доступа.</SAN_CanopyExecution.stages.0.failTriggers.0.desc>
+  <SAN_CanopyExecution.stages.0.failTriggers.1.desc>Сопровождающий спит.</SAN_CanopyExecution.stages.0.failTriggers.1.desc>
+  <SAN_CanopyExecution.stages.3.failTriggers.0.desc>Заключённый жив.</SAN_CanopyExecution.stages.3.failTriggers.0.desc>
+</LanguageData>

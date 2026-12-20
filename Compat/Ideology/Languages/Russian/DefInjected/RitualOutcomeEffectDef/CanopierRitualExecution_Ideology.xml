@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_CanopyExecution.comps.0.label>число участников</SAN_CanopyExecution.comps.0.label>
+  <SAN_CanopyExecution.comps.1.expectedThingLabelTip>алтарь или идеограмма</SAN_CanopyExecution.comps.1.expectedThingLabelTip>
+  <SAN_CanopyExecution.comps.1.label>Проводится у алтаря или идеограммы</SAN_CanopyExecution.comps.1.label>
+  <SAN_CanopyExecution.description>В зависимости от качества ритуала участники получат от {MINMOOD} до {MAXMOOD} к настроению на {MOODDAYS} дн. Подавление у участвующих рабов вырастет до максимума.</SAN_CanopyExecution.description>
+  <SAN_CanopyExecution.outcomeChances.0.description>Ритуал «{0}» прошёл ужасно. Речь затянулась, и зрителям было невыносимо долго смотреть в небо.</SAN_CanopyExecution.outcomeChances.0.description>
+  <SAN_CanopyExecution.outcomeChances.0.label>ужасно</SAN_CanopyExecution.outcomeChances.0.label>
+  <SAN_CanopyExecution.outcomeChances.1.description>Ритуал «{0}» прошёл удовлетворительно. Купол раскрылся вовремя, и все почувствовали, что справедливость восторжествовала.</SAN_CanopyExecution.outcomeChances.1.description>
+  <SAN_CanopyExecution.outcomeChances.1.label>удовлетворительно</SAN_CanopyExecution.outcomeChances.1.label>
+  <SAN_CanopyExecution.outcomeChances.2.description>Ритуал «{0}» прошёл великолепно! Транспорт прошёл прямо над головой, а купол опустился в центр ритуального места.</SAN_CanopyExecution.outcomeChances.2.description>
+  <SAN_CanopyExecution.outcomeChances.2.label>великолепно</SAN_CanopyExecution.outcomeChances.2.label>
+</LanguageData>

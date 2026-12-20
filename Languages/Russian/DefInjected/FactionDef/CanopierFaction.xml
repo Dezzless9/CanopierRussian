@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Canopier_PlayerFaction.description>Поселение канопьерской первопроходческой экспедиции, отправленной на окраину мира.</SAN_Canopier_PlayerFaction.description>
+  <SAN_Canopier_PlayerFaction.label>десантное племя канопьеров</SAN_Canopier_PlayerFaction.label>
+  <SAN_Canopier_PlayerFaction.pawnSingular>канопьер</SAN_Canopier_PlayerFaction.pawnSingular>
+  <SAN_Canopier_PlayerFaction.pawnsPlural>канопьеры</SAN_Canopier_PlayerFaction.pawnsPlural>
+</LanguageData>

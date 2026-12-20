@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Structure_Canopier.description>Богов нет. Есть только небо. Предки канопьеров были народом, оседлавшим ветер; тело потеряло это небо, но сердце не смогло его забыть. Эта вера — путь падения, ведущий назад к утраченному небу: помнить тех, кто прыгнул первым, и падать, не отпуская жизнь.</SAN_Structure_Canopier.description>
+  <SAN_Structure_Canopier.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;небесный</li>
+    <li>memeAdjective-&gt;кадерский</li>
+    <li>memeAdjective-&gt;падающий</li>
+    <li>memeConcept-&gt;падение</li>
+    <li>memeConcept-&gt;утраченное небо</li>
+    <li>memeConcept-&gt;приземление</li>
+    <li>memeConcept-&gt;купол</li>
+    <li>memeGod-&gt;Небо</li>
+    <li>memeGod-&gt;Ветер</li>
+    <li>memeGod-&gt;Тот, Кто Прыгнул Первым</li>
+    <li>memeLeaderNoun-&gt;вари</li>
+    <li>memeLeaderNoun-&gt;начальник десанта</li>
+    <li>memeLeaderAdjective-&gt;небесный</li>
+    <li>memeLeaderAdjective-&gt;первый</li>
+    <li>memeMoralist-&gt;проводник</li>
+    <li>memeMoralist-&gt;плакальщик</li>
+    <li>memeMoralist-&gt;выпускающий</li>
+    <li>memeMoralist-&gt;укладчик парашютов</li>
+  </SAN_Structure_Canopier.generalRules.rulesStrings>
+  <SAN_Structure_Canopier.label>Происхождение канопьеров</SAN_Structure_Canopier.label>
+  <SAN_Structure_Canopier.symbolPacks.0.adjective>кадерский</SAN_Structure_Canopier.symbolPacks.0.adjective>
+  <SAN_Structure_Canopier.symbolPacks.0.ideoName>Кадера</SAN_Structure_Canopier.symbolPacks.0.ideoName>
+  <SAN_Structure_Canopier.symbolPacks.0.member>кади</SAN_Structure_Canopier.symbolPacks.0.member>
+  <SAN_Structure_Canopier.symbolPacks.0.theme>падение</SAN_Structure_Canopier.symbolPacks.0.theme>
+  <SAN_Structure_Canopier.symbolPacks.1.adjective>велианский</SAN_Structure_Canopier.symbolPacks.1.adjective>
+  <SAN_Structure_Canopier.symbolPacks.1.ideoName>Путь Велии</SAN_Structure_Canopier.symbolPacks.1.ideoName>
+  <SAN_Structure_Canopier.symbolPacks.1.member>кадери</SAN_Structure_Canopier.symbolPacks.1.member>
+  <SAN_Structure_Canopier.symbolPacks.1.theme>небо</SAN_Structure_Canopier.symbolPacks.1.theme>
+  <SAN_Structure_Canopier.worshipRoomLabel>зал прыжков</SAN_Structure_Canopier.worshipRoomLabel>
+</LanguageData>

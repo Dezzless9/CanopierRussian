@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Canopier_ParachuteLanding.description>Маршрут транспорта раскрыт. Трое канопьерских десантников высаживаются на враждебный пограничный мир с одним карабином «Кадан», двумя винтовками «Рети» и минимумом припасов первопроходцев на грузовых парашютах.</SAN_Canopier_ParachuteLanding.description>
+  <SAN_Canopier_ParachuteLanding.label>десантная экспедиция канопьеров</SAN_Canopier_ParachuteLanding.label>
+  <SAN_Canopier_ParachuteLanding.scenario.description>Маршрут транспорта раскрыт. Трое канопьерских десантников высаживаются на враждебный пограничный мир с одним карабином «Кадан», двумя винтовками «Рети» и минимумом припасов первопроходцев на грузовых парашютах.</SAN_Canopier_ParachuteLanding.scenario.description>
+  <SAN_Canopier_ParachuteLanding.scenario.name>десантная экспедиция канопьеров</SAN_Canopier_ParachuteLanding.scenario.name>
+  <SAN_Canopier_ParachuteLanding.scenario.parts.ConfigurePawnsXenotypes.customSummary>Начать с тремя канопьерскими десантниками.</SAN_Canopier_ParachuteLanding.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+  <SAN_Canopier_ParachuteLanding.scenario.parts.ConfigurePawnsXenotypes.xenotypeCounts.0.description>канопьер-десантник</SAN_Canopier_ParachuteLanding.scenario.parts.ConfigurePawnsXenotypes.xenotypeCounts.0.description>
+  <SAN_Canopier_ParachuteLanding.scenario.parts.GameStartDialog.text>Аварийная лампа транспорта мигает красным. До точки высадки осталось всего несколько секунд.\n\nТрое канопьерских десантников прыгают один за другим, а следом сбрасываются грузовые парашюты с винтовками и припасами первопроходцев.\n\nКогда давно забытое ощущение свободного падения проходит, приходит время основать на этой земле новый дом.</SAN_Canopier_ParachuteLanding.scenario.parts.GameStartDialog.text>
+  <SAN_Canopier_ParachuteLanding.scenario.summary>Сценарий парашютного десанта: старт с тремя канопьерскими десантниками, одним карабином «Кадан» и двумя винтовками «Рети».</SAN_Canopier_ParachuteLanding.scenario.summary>
+</LanguageData>

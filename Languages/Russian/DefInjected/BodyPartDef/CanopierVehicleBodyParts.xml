@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_GunBarrel.label>ствол</SAN_GunBarrel.label>
+  <SAN_GunBreech.label>затвор</SAN_GunBreech.label>
+  <SAN_GunCarriage.label>лафет</SAN_GunCarriage.label>
+  <SAN_GunMount.label>орудийная установка</SAN_GunMount.label>
+  <SAN_GunShield.label>орудийный щит</SAN_GunShield.label>
+  <SAN_VehicleEngine.label>двигатель</SAN_VehicleEngine.label>
+  <SAN_VehicleGun.label>главное орудие</SAN_VehicleGun.label>
+  <SAN_VehicleHull.label>корпус</SAN_VehicleHull.label>
+  <SAN_VehicleSights.label>прицел</SAN_VehicleSights.label>
+  <SAN_VehicleTrack.label>гусеница</SAN_VehicleTrack.label>
+  <SAN_VehicleTurret.label>башня</SAN_VehicleTurret.label>
+  <SAN_VehicleWheel.label>колесо</SAN_VehicleWheel.label>
+</LanguageData>

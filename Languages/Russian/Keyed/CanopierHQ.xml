@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_HQ_LabelDefault>фронтовой штаб</SAN_HQ_LabelDefault>
+  <SAN_HQ_Label_National>фронтовой командный пункт</SAN_HQ_Label_National>
+  <SAN_HQ_Label_Commune>полевой комитет</SAN_HQ_Label_Commune>
+  <SAN_HQ_LetterLabel>{0} развёрнут</SAN_HQ_LetterLabel>
+  <SAN_HQ_LetterText>В {2} клетках от нашей колонии появился {1} фракции {0}. Их командир руководит оттуда операцией против нас.\n\nПока штаб стоит, они будут совершать на нас рейды, как только соберётся достаточно войск.\n\nЧтобы покончить с этим, туда нужно кому-то добраться. Уничтожьте здание штаба или одолейте командира — и операция закончится. Укрепления обращены в нашу сторону: идя пешком, вы попадёте на фронт, а спустившись с неба — в тыл.\n\nЧерез {3} дн. командир потребует дань.</SAN_HQ_LetterText>
+  <SAN_HQ_Wave>{0} выслал войска фракции {1}.</SAN_HQ_Wave>
+  <SAN_HQ_AllOut>Дань отвергнута. {0} фракции {1} бросает на нас всё, что у него осталось.</SAN_HQ_AllOut>
+  <SAN_HQ_EndLabel>{0}: операция окончена</SAN_HQ_EndLabel>
+  <SAN_HQ_FellBuilding>{0} пал. {1} сворачивает операцию, остальные отступают.</SAN_HQ_FellBuilding>
+  <SAN_HQ_FellCommander>Командир {2} выведен из строя. {0} фракции {1} прекращает операцию, остальные отступают.</SAN_HQ_FellCommander>
+  <SAN_HQ_Paid>Получив плату, {1} сворачивает {0} и уходит домой.</SAN_HQ_Paid>
+  <SAN_HQ_DemandLabel>Требование дани от {0}</SAN_HQ_DemandLabel>
+  <SAN_HQ_DemandText>На связи {1} фракции {0}.\n\n«{3} — достаточно. Отдайте {2} серебра, и мы уйдём. Откажетесь — придёт всё, что у нас осталось».\n\nЕсли за {4} не ответите, это будет считаться отказом.</SAN_HQ_DemandText>
+  <SAN_HQ_DemandPay>Заплатить {0} серебра</SAN_HQ_DemandPay>
+  <SAN_HQ_DemandRefuse>Отказать</SAN_HQ_DemandRefuse>
+  <SAN_HQ_RansomLabel>Предложение выкупа за {0}</SAN_HQ_RansomLabel>
+  <SAN_HQ_RansomText>{0} на связи. Верните им пленённого командира {1}, и они пришлют {2} серебра и восстановят отношения (доброжелательность +{3}).</SAN_HQ_RansomText>
+  <SAN_HQ_RansomAccept>Вернуть</SAN_HQ_RansomAccept>
+  <SAN_HQ_RansomRefuse>Оставить у себя</SAN_HQ_RansomRefuse>
+  <SAN_HQ_EndedPeace>{1} больше не воюют с нами. {0} сворачивает операцию.</SAN_HQ_EndedPeace>
+  <SAN_HQ_RansomGone>Фракции, предложившей выкуп, больше нет. Возвращать пленного некому.</SAN_HQ_RansomGone>
+</LanguageData>

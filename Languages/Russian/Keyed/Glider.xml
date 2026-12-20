@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Glider_Link>Прицепить к самолёту</SAN_Glider_Link>
+  <SAN_Glider_LinkDesc>Выберите самолёт, который отбуксирует этот планер. Его топливо и его пилоты обеспечивают буксировку.</SAN_Glider_LinkDesc>
+  <SAN_Glider_Unlink>Отцепить</SAN_Glider_Unlink>
+  <SAN_Glider_UnlinkDesc>Отцепиться от самолёта.</SAN_Glider_UnlinkDesc>
+  <SAN_Glider_Launch>Начать штурм</SAN_Glider_Launch>
+  <SAN_Glider_LaunchDesc>Отбуксируйте к цели прицепленные планеры ({0} шт.) и отцепите их над ней. Обратного пути нет — всем, кто приземлится, придётся идти обратно в зону действия небесного крюка.\n\nКаждый планер приземляется по отдельному броску; управляет им тот, кто на борту.</SAN_Glider_LaunchDesc>
+  <SAN_Glider_TransportCooldown>Самолёт ещё не может снова лететь ({0})</SAN_Glider_TransportCooldown>
+  <SAN_Glider_TransportHoldNotEmpty>На транспорте есть кто-то или что-то кроме экипажа — сначала разгрузите его</SAN_Glider_TransportHoldNotEmpty>
+  <SAN_Glider_OutOfRange>Вне дальности планера</SAN_Glider_OutOfRange>
+  <SAN_Glider_TargetLabel>{0} / {1} клеток — в одну сторону. Обратно до подхвата пешком: {2} клеток</SAN_Glider_TargetLabel>
+  <SAN_Glider_NeedsMapParent>Там негде приземлиться</SAN_Glider_NeedsMapParent>
+  <SAN_Glider_Launched>Самолёт отбуксировал планеры ({0} шт.)</SAN_Glider_Launched>
+  <SAN_Glider_Arrived>Планер заходит на посадку</SAN_Glider_Arrived>
+  <SAN_Glider_NotLinked>Не прицеплен</SAN_Glider_NotLinked>
+  <SAN_Glider_LinkedTo>Прицеплен к {0}</SAN_Glider_LinkedTo>
+  <SAN_Glider_CrewReady>Пилотирует: {0}</SAN_Glider_CrewReady>
+  <SAN_Glider_CrewShort>Экипаж {0}/{1}</SAN_Glider_CrewShort>
+  <SAN_Glider_LandingOdds>Удачная {0}% / жёсткая {1}% / разбиться {2}% (на открытом грунте — хуже среди деревьев и построек)</SAN_Glider_LandingOdds>
+  <SAN_Glider_LandedClean>Планер сел чисто</SAN_Glider_LandedClean>
+  <SAN_Glider_LandedRough>Планер сел жёстко — люди пострадали</SAN_Glider_LandedRough>
+  <SAN_Glider_LandedWreck>Планер разбился — люди тяжело ранены</SAN_Glider_LandedWreck>
+  <SAN_Glider_ParadropLocked>Самолёт, буксирующий планер, не может лететь на десантирование</SAN_Glider_ParadropLocked>
+  <SAN_Glider_TransportNoPilot>Самолёту не назначен пилот</SAN_Glider_TransportNoPilot>
+  <SAN_Glider_TransportNoFuel>Самолёту не хватает топлива</SAN_Glider_TransportNoFuel>
+  <SAN_Glider_NoneHitched>Позади него ничего не прицеплено</SAN_Glider_NoneHitched>
+  <SAN_Glider_NoForeignVehicle>{0}: эту машину нельзя погрузить в планер. Отмените погрузку, чтобы выгрузить её.</SAN_Glider_NoForeignVehicle>
+  <SAN_Glider_CrewRequiredOn>{0}: для полёта на борту нужно {1} чел.</SAN_Glider_CrewRequiredOn>
+  <SAN_Glider_LoadUnfinishedOn>{0} всё ещё загружается</SAN_Glider_LoadUnfinishedOn>
+  <SAN_Glider_Released>Самолёт отцепил планеры ({0} шт.) и поворачивает домой</SAN_Glider_Released>
+  <SAN_Glider_TransportPilotNotAboard>{0} ещё не на борту самолёта</SAN_Glider_TransportPilotNotAboard>
+  <SAN_Glider_TransportCoPilotNotAboard>{0} ещё не на борту самолёта</SAN_Glider_TransportCoPilotNotAboard>
+  <SAN_Glider_TowLost>Самолёт-буксировщик не смог вернуться домой</SAN_Glider_TowLost>
+  <SAN_Glider_TargetGone>Цель исчезла во время буксировки. Планеры приземлились недалеко от точки расцепки и стали караваном, а самолёт-буксировщик летит домой.</SAN_Glider_TargetGone>
+  <SAN_Glider_LandingTargetGone>Цель исчезла, когда планеры уже заходили на посадку. Они приземлились неподалёку и стали караваном.</SAN_Glider_LandingTargetGone>
+  <SAN_Glider_NoTouchdown>Планеры ({0} шт.) не нашли места для посадки, где не пришлось бы пробивать горную крышу или садиться на то, что нужно сохранить. Они не приземляются на этой карте.</SAN_Glider_NoTouchdown>
+</LanguageData>

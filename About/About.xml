@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Canopier — Русский перевод</name>
+  <author>RimWorld Community</author>
+  <packageId>community.canopier.russian</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>san.canopier</packageId>
+      <displayName>Canopier</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3858177386</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>san.canopier</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>CETeam.CombatExtended</li>
+  </loadAfter>
+  <description>Полный русский перевод мода Canopier для RimWorld 1.7.
+
+Переведены внутриигровые строки, названия и описания предметов, генов, фракций, техники, заданий, интерфейс настроек, а также необязательные разделы Ideology и Combat Extended.
+
+Названия расы, фракций, оружия и техники переданы в единой русской транслитерации. Имена и топонимы Canopier адаптированы для русскоязычных игроков.
+
+Исходный мод не изменяется. Подключите этот перевод после Canopier; также должны быть активны Harmony, Biotech и Odyssey, как того требует оригинал.
+
+Обложка — оригинальная обложка Canopier с добавленным флагом России и подписью «RU». Оригинальный мод и арт созданы DOTAN: https://steamcommunity.com/sharedfiles/filedetails/?id=3858177386
+
+Текст переведён с помощью ИИ; возможны неточности.
+
+Неофициальный перевод сообщества. Он не связан с автором Canopier.</description>
+</ModMetaData>

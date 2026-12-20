@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_IdeoRole_Jumpmaster.description>Тот, кто стоит у двери и выпускает людей по одному. Проверяет снаряжение, командует моментом прыжка и прыгает последним.\n\nШанс происшествия при приземлении у всех, кто прыгает с того же транспорта, что и выпускающий, снижается на {T:SAN_CanopierTuning.jumpmasterMishapFactor|1-;%}. Выпускающий всегда должен быть готов прыгать, поэтому он не занимается растениеводством и горными работами.</SAN_IdeoRole_Jumpmaster.description>
+  <SAN_IdeoRole_Jumpmaster.label>выпускающий</SAN_IdeoRole_Jumpmaster.label>
+  <SAN_IdeoRole_Jumpmaster.roleEffects.0.label>Шанс происшествия при приземлении ×{FACTOR} для всех, кто прыгает вместе с этим выпускающим</SAN_IdeoRole_Jumpmaster.roleEffects.0.label>
+</LanguageData>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Skyhook_Attach>Прикрепить подъёмный аэростат</SAN_Skyhook_Attach>
+  <SAN_Skyhook_AttachDesc>Щёлкайте по объектам, и связист подойдёт и прикрепит аэростат: колонисты, наши животные, сбитые с ног люди, пленники или кучи груза. Продолжайте щёлкать, чтобы добавить ещё — они обрабатываются по порядку; щёлкните правой кнопкой, чтобы остановиться.
+
+Связист сначала использует аэростаты из своего снаряжения, затем идёт за аэростатом на земле или у одного из наших вьючных животных. Аэростаты, которые несут другие люди, не используются. На каждый трос нужен один аэростат; один аэростат поднимает до {0} кг груза.
+
+В руках у связиста: {1} / На земле или у вьючных животных: {2}</SAN_Skyhook_AttachDesc>
+  <SAN_Skyhook_Call>Вызвать самолёт для подхвата</SAN_Skyhook_Call>
+  <SAN_Skyhook_CallDesc>Вызвать воздушный транспорт с базы, чтобы он подхватил закреплённые тросы ({0} шт.). Расходует топливо на путь туда и обратно; всё подхваченное опускается на базу на парашютах.</SAN_Skyhook_CallDesc>
+  <SAN_Skyhook_OperatorDowned>{0} не может работать с рацией</SAN_Skyhook_OperatorDowned>
+  <SAN_Skyhook_CallUnderway>Самолёт для подхвата уже в пути</SAN_Skyhook_CallUnderway>
+  <SAN_Skyhook_NoBalloons>Нет подъёмных аэростатов</SAN_Skyhook_NoBalloons>
+  <SAN_Skyhook_NothingTethered>Ни к чему не прикреплён аэростат</SAN_Skyhook_NothingTethered>
+  <SAN_Skyhook_NoTransport>Ни в одном другом поселении нет воздушного транспорта</SAN_Skyhook_NoTransport>
+  <SAN_Skyhook_NotEnoughFuel>Не хватает топлива на путь туда и обратно (нужно {0}, есть {1})</SAN_Skyhook_NotEnoughFuel>
+  <SAN_Skyhook_AlreadyTethered>К {0} уже прикреплён аэростат</SAN_Skyhook_AlreadyTethered>
+  <SAN_Skyhook_Roofed>{0} находится под крышей; там аэростат не надуть</SAN_Skyhook_Roofed>
+  <SAN_Skyhook_PawnNotSecured>{0} не усмирён; аэростат нельзя прикрепить</SAN_Skyhook_PawnNotSecured>
+  <SAN_Skyhook_TooHeavy>{0} слишком тяжёлый: один аэростат его не поднимет (трос выдерживает не более {1} кг)</SAN_Skyhook_TooHeavy>
+  <SAN_Skyhook_PartialLoad>{0} слишком тяжёлый; поднимется только {1} кг</SAN_Skyhook_PartialLoad>
+  <SAN_Skyhook_Overhead>Самолёт для подхвата уже над головой</SAN_Skyhook_Overhead>
+  <SAN_Skyhook_NothingToCatch>Самолёт для подхвата прибыл, но подхватывать было нечего</SAN_Skyhook_NothingToCatch>
+  <SAN_Skyhook_MissedRoofed>{0} находился под крышей, и его не удалось подхватить</SAN_Skyhook_MissedRoofed>
+  <SAN_Skyhook_PassDone>Подхват завершён: {0} шт. подхвачено, летим домой</SAN_Skyhook_PassDone>
+  <SAN_Skyhook_PassDoneMissed>Подхвачено: {0}. Ещё {1} остаются на своих аэростатах — их можно вызвать снова; потеряно: {2} (трос перерезан или цель исчезла).</SAN_Skyhook_PassDoneMissed>
+  <SAN_Skyhook_Arrived>Подхваченные небесным крюком люди и груз прибыли к колонии</SAN_Skyhook_Arrived>
+  <SAN_Skyhook_NoPilot>На базе нет транспорта с готовым к полёту пилотом (назначенный пилот должен быть в этом поселении и не быть сбитым с ног)</SAN_Skyhook_NoPilot>
+  <SAN_Skyhook_PlacePoint>Разместить точку эвакуации</SAN_Skyhook_PlacePoint>
+  <SAN_Skyhook_PlacePointDesc>Разметьте групповую точку эвакуации. Выберите её и загружайте людей и груз, как в воздушный транспорт; когда погрузка закончится, аэростат поднимется, и всё будет подхвачено разом.\n\nСбитые с ног враги и ещё не усмирённые пленники не появляются в списке на погрузку; используйте для них отдельные аэростаты.</SAN_Skyhook_PlacePointDesc>
+  <SAN_Skyhook_Burning>{0} горит; аэростат нельзя прикрепить</SAN_Skyhook_Burning>
+  <SAN_Skyhook_MentalState>{0} в состоянии психического расстройства; аэростат нельзя прикрепить</SAN_Skyhook_MentalState>
+  <SAN_Skyhook_MissedMental>{0} в состоянии психического расстройства, и его оставили</SAN_Skyhook_MissedMental>
+  <SAN_Skyhook_LineCut>{0} снова встал и перерезал трос</SAN_Skyhook_LineCut>
+  <SAN_SkyhookPoint_Placed>Точка эвакуации размещена. Выберите её, чтобы указать, кого и что загружать.</SAN_SkyhookPoint_Placed>
+  <SAN_SkyhookPoint_Call>Выпустить аэростат</SAN_SkyhookPoint_Call>
+  <SAN_SkyhookPoint_CallDesc>Вызовите воздушный транспорт, когда погрузка будет закончена. Когда он прибудет, аэростат поднимется, и всё на борту будет подхвачено за один проход и доставлено домой.</SAN_SkyhookPoint_CallDesc>
+  <SAN_SkyhookPoint_Dismantle>Убрать точку эвакуации</SAN_SkyhookPoint_Dismantle>
+  <SAN_SkyhookPoint_DismantleDesc>Уберите точку. Все люди и груз, ожидающие на ней, будут опущены на место.</SAN_SkyhookPoint_DismantleDesc>
+  <SAN_SkyhookPoint_NotLoaded>Погрузка ещё не закончена</SAN_SkyhookPoint_NotLoaded>
+  <SAN_SkyhookPoint_Roofed>Под крышей аэростат не выпустить</SAN_SkyhookPoint_Roofed>
+  <SAN_SkyhookPoint_NotEnoughBalloons>Не хватает подъёмных аэростатов (нужно {0}, есть {1})</SAN_SkyhookPoint_NotEnoughBalloons>
+  <SAN_SkyhookPoint_Deploying>Погрузка завершена. Выпускаем аэростат; самолёт для подхвата пролетит примерно через {0} с.</SAN_SkyhookPoint_Deploying>
+  <SAN_SkyhookPoint_Missed>Самолёт для подхвата не смог подхватить точку эвакуации</SAN_SkyhookPoint_Missed>
+  <SAN_SkyhookPoint_ShotDown>Самолёт для подхвата сбили прежде, чем он зацепил точку эвакуации. Все, кто был внутри, остались там</SAN_SkyhookPoint_ShotDown>
+  <SAN_SkyhookPoint_Lifted>С точки эвакуации подхвачено ({0} шт.), летим домой</SAN_SkyhookPoint_Lifted>
+  <SAN_SkyhookPoint_Destroyed>Точка эвакуации была уничтожена во время выпуска аэростата</SAN_SkyhookPoint_Destroyed>
+  <SAN_SkyhookPoint_LeftWithShip>Точка эвакуации осталась на борту грависудна; подхват отменён</SAN_SkyhookPoint_LeftWithShip>
+  <SAN_SkyhookPoint_StatusLoading>Статус: ожидает погрузки</SAN_SkyhookPoint_StatusLoading>
+  <SAN_SkyhookPoint_StatusReady>Статус: загружено</SAN_SkyhookPoint_StatusReady>
+  <SAN_SkyhookPoint_StatusDeploying>Статус: выпуск аэростата (подхват через {0} с)</SAN_SkyhookPoint_StatusDeploying>
+  <SAN_SkyhookPoint_Balloons>Нужно аэростатов: {0} / в наличии: {1}</SAN_SkyhookPoint_Balloons>
+  <SAN_Skyhook_MissedBurning>{0} горит, и в этот проход его не стали поднимать (аэростат сохранён)</SAN_Skyhook_MissedBurning>
+  <SAN_Skyhook_CaptureAngers>{0} станет нашим пленником в тот миг, когда его подхватит трос — {1} отнесётся к этому плохо</SAN_Skyhook_CaptureAngers>
+  <SAN_Skyhook_CannotCapture>{0} нельзя удержать как пленника, поэтому его нельзя поднять</SAN_Skyhook_CannotCapture>
+  <SAN_Skyhook_CalledWaitingPilot>Подхват запрошен. Самолёт вылетит с базы, как только {0} будет на борту.</SAN_Skyhook_CalledWaitingPilot>
+  <SAN_Skyhook_CalledLaunched>Самолёт для подхвата вылетел с базы, за штурвалом — {0}.</SAN_Skyhook_CalledLaunched>
+  <SAN_Skyhook_SortiePending>Этот самолёт уже готовится к другому подхвату</SAN_Skyhook_SortiePending>
+  <SAN_Skyhook_SortieCancelled>Вылет на подхват отменён (цель или пилот исчезли)</SAN_Skyhook_SortieCancelled>
+  <SAN_Skyhook_SortieCancelledDestroyed>Самолёт уничтожен, поэтому вылет на подхват отменён</SAN_Skyhook_SortieCancelledDestroyed>
+  <SAN_Skyhook_SortieCancelledMapClosed>Карта, на которой находился самолёт, была закрыта, поэтому вылет на подхват отменён</SAN_Skyhook_SortieCancelledMapClosed>
+  <SAN_Skyhook_CallExpired>Самолёт для подхвата так и не прибыл. Можно вызвать снова.</SAN_Skyhook_CallExpired>
+  <SAN_Skyhook_CallExpiredGrounded>Самолёт для подхвата так и не взлетел, поэтому запрос истёк, а вылет отменён. Можно вызвать снова.</SAN_Skyhook_CallExpiredGrounded>
+  <SAN_Skyhook_SortieTargetChanged>Вылет к {0} отменён: там теперь есть карта, и никто на ней не вызывал подхват. Вызовите его оттуда.</SAN_Skyhook_SortieTargetChanged>
+  <SAN_SkyhookPoint_StatusWaitingAircraft>Статус: ожидание самолёта для подхвата</SAN_SkyhookPoint_StatusWaitingAircraft>
+  <SAN_Skyhook_SortieFailed>Самолёт не смог взлететь, поэтому подхват отменён (проверьте его топливо и состояние)</SAN_Skyhook_SortieFailed>
+  <SAN_Skyhook_CancelCall>Отменить запрос на подхват</SAN_Skyhook_CancelCall>
+  <SAN_Skyhook_CancelCallDesc>Отменяет подхват. Если самолёт ещё не вылетел, он останется на базе, и аэростаты не потратятся.</SAN_Skyhook_CancelCallDesc>
+  <SAN_Skyhook_SortieAborted>Вылет на подхват отменён</SAN_Skyhook_SortieAborted>
+  <SAN_Skyhook_ArrivedCancelled>Подхват отменён, поэтому самолёт возвращается, ничего не подхватив</SAN_Skyhook_ArrivedCancelled>
+  <SAN_Skyhook_TargetUnreachable>Самолёт не может туда долететь (нет маршрута или вне его радиуса действия)</SAN_Skyhook_TargetUnreachable>
+  <SAN_Skyhook_SortieCrewUnavailable>Вылет на подхват отменён. {0}</SAN_Skyhook_SortieCrewUnavailable>
+  <SAN_Skyhook_SortieWaitingWeather>Вылет задержан: {0} — он взлетит, когда небо прояснится</SAN_Skyhook_SortieWaitingWeather>
+  <SAN_Skyhook_SortieWaitingCrew>Вылет на подхват: ожидание, пока экипаж поднимется на борт</SAN_Skyhook_SortieWaitingCrew>
+  <SAN_Skyhook_CaravanCall>Вызвать подъём небесным крюком</SAN_Skyhook_CaravanCall>
+  <SAN_Skyhook_CaravanCallDesc>Связист вызывает воздушный транспорт, чтобы поднять весь караван. Тот пролетает сверху, подхватывает людей и груз, летит на базу и опускает их там на парашютах.\n\nЛюдей: {0}, груза: {1} кг -> нужно аэростатов: {2} (у каравана: {3})\nОдин на человека, один на каждые {4} кг груза. Используются только аэростаты, которые несёт караван.\n\nКараван должен оставаться на месте, пока самолёт не прибудет; движение отменяет подхват. Наши животные тоже поднимаются, по одному аэростату на каждое; гости не могут лететь на аэростате и остаются здесь. Машины нельзя поднять на трос, поэтому караван с машиной вызвать подхват не может (отделите её вместе с людьми, которые поведут её).</SAN_Skyhook_CaravanCallDesc>
+  <SAN_Skyhook_CaravanCancel>Отменить подхват</SAN_Skyhook_CaravanCancel>
+  <SAN_Skyhook_CaravanCancelDesc>Отменяет подъём небесным крюком. Если самолёт уже в воздухе, он поворачивает назад, ничего не забрав.</SAN_Skyhook_CaravanCancelDesc>
+  <SAN_Skyhook_CaravanCancelled>Подъём каравана небесным крюком отменён</SAN_Skyhook_CaravanCancelled>
+  <SAN_Skyhook_CaravanNoOperator>Нужен связист с парашютной рацией (не сбитый с ног)</SAN_Skyhook_CaravanNoOperator>
+  <SAN_Skyhook_CaravanNobody>Здесь некому подняться на аэростате</SAN_Skyhook_CaravanNobody>
+  <SAN_Skyhook_CaravanLeaveBehindConfirm>Эти не могут лететь на аэростате и останутся здесь:\n\n{0}\n\nТак как вести их будет некому, их отправят в путь. Вызвать подхват?</SAN_Skyhook_CaravanLeaveBehindConfirm>
+  <SAN_Skyhook_CaravanMoved>Караван сдвинулся с места, поэтому подъём небесным крюком отменён</SAN_Skyhook_CaravanMoved>
+  <SAN_Skyhook_CaravanAwaiting>Ожидание подъёма небесным крюком (движение отменяет его)</SAN_Skyhook_CaravanAwaiting>
+  <SAN_Skyhook_CaravanMissed>Самолёт прибыл, но каравана там уже не было; летит домой</SAN_Skyhook_CaravanMissed>
+  <SAN_Skyhook_CaravanLifted>Самолёт пролетел над караваном и поднял людей ({0}) и груз ({1} партий). Летит домой.</SAN_Skyhook_CaravanLifted>
+  <SAN_Skyhook_CaravanUnruly>{0} в состоянии буйного психического расстройства, и его нельзя поднять. Дождитесь, пока он успокоится.</SAN_Skyhook_CaravanUnruly>
+  <SAN_Skyhook_CaravanVehicle>{0}: машину нельзя поднять аэростатом, а когда все поднимутся, её некому будет охранять. Сначала выделите её в отдельный караван с кем-нибудь, кто будет ею управлять.</SAN_Skyhook_CaravanVehicle>
+  <SAN_Skyhook_CaravanShuttle>{0}: самолёт, который везёт с собой караван, нельзя поднять аэростатом, а когда все поднимутся, он останется один в поле. Перегоните его домой или сначала выделите в отдельный караван с кем-нибудь, кто за ним присмотрит.</SAN_Skyhook_CaravanShuttle>
+  <SAN_Skyhook_Detach>Снять подъёмный аэростат</SAN_Skyhook_Detach>
+  <SAN_Skyhook_DetachDesc>Снимите с этого трос подъёмного аэростата.
+
+Аэростат опускается рядом и может использоваться снова. Запрет на взаимодействие с грузом снимается, чтобы его можно было снова переносить.</SAN_Skyhook_DetachDesc>
+  <SAN_Skyhook_DetachDuringPass>Самолёт делает проход; сейчас тросы снять нельзя</SAN_Skyhook_DetachDuringPass>
+  <SAN_Skyhook_Detached>Подъёмный аэростат отвязан от {0} и опущен на землю</SAN_Skyhook_Detached>
+  <SAN_Skyhook_AttachAlreadyOrdered>{0}: аэростат для этого уже заказан</SAN_Skyhook_AttachAlreadyOrdered>
+  <SAN_Skyhook_NotOurAnimal>{0}: аэростатом можно поднять только наших животных (не диких и не животных других фракций)</SAN_Skyhook_NotOurAnimal>
+  <SAN_Skyhook_Lodger>{0}: гостей, прибывших по заданию, нельзя поднять</SAN_Skyhook_Lodger>
+  <SAN_Skyhook_Vehicle>{0}: машины и орудия слишком тяжелы, чтобы поднять их аэростатом (используйте планер или самолёт)</SAN_Skyhook_Vehicle>
+  <SAN_Skyhook_AttachUnreachable>{0} не может добраться до {1}</SAN_Skyhook_AttachUnreachable>
+  <SAN_Skyhook_CalledWaitingCooldown>Подхват вызван. Самолёт возвращается после последнего вылета; пилот {0} поднимется на борт и взлетит через {1}.</SAN_Skyhook_CalledWaitingCooldown>
+  <SAN_Skyhook_SortieWaitingCooldown>Вылет на подхват: самолёт возвращается ({0} осталось)</SAN_Skyhook_SortieWaitingCooldown>
+  <SAN_Skyhook_OurPassHit>Самолёт для подхвата получил попадание от вражеской ПВО и тянет за собой дым. Он не сворачивает с курса и продолжает подхватывать тросы.</SAN_Skyhook_OurPassHit>
+  <SAN_Skyhook_OurPassDownLabel>Самолёт для подхвата сбит</SAN_Skyhook_OurPassDownLabel>
+  <SAN_Skyhook_OurPassDownText>{0} получил попадание от вражеской ПВО во время подхода на подхват и разбился на этой карте. Самолёт потерян.\n\n{1} находившихся на борту выбросило из обломков, и {2} из них живы.\n\nВсё, что висело на тросах, упало, когда тросы оборвались, — тяжело ранено, и нужно быстро доставить их домой. Всё, что ещё не было подхвачено, осталось на земле — тросы, всё ещё прикреплённые к аэростатам, может подхватить другой самолёт.</SAN_Skyhook_OurPassDownText>
+  <SAN_Skyhook_LineFell>Упали, когда оборвался трос: {0}</SAN_Skyhook_LineFell>
+  <SAN_Skyhook_FlakWarning>Вражеских зенитных орудий на этой карте: {0}. Низкий и медленный заход на подхват могут подстрелить, а три попадания собьют самолёт — всё, что висит на его тросах, упадёт и получит тяжёлые ранения.</SAN_Skyhook_FlakWarning>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_TankCookOff.description>Снаряды внутри подбитого бронеавтомобиля горят. Сейчас он взорвётся.</SAN_TankCookOff.description>
+  <SAN_TankCookOff.label>бронеавтомобиль перед детонацией боеукладки</SAN_TankCookOff.label>
+  <SAN_TankHullWreck.description>Обгоревший корпус бронеавтомобиля, башню которого сорвало детонацией боеукладки. Даёт частичное укрытие.\n\nПри разборе можно вернуть сталь и компоненты.</SAN_TankHullWreck.description>
+  <SAN_TankHullWreck.label>обломки бронеавтомобиля</SAN_TankHullWreck.label>
+  <SAN_TankTurretFlight.description>Башня, сорванная детонацией боеукладки.</SAN_TankTurretFlight.description>
+  <SAN_TankTurretFlight.label>летящая башня</SAN_TankTurretFlight.label>
+  <SAN_TankTurretWreck.description>Башня бронеавтомобиля, сорванная детонацией боеукладки и упавшая здесь. Даёт частичное укрытие.\n\nПри разборе можно вернуть сталь и компоненты.</SAN_TankTurretWreck.description>
+  <SAN_TankTurretWreck.label>обломки башни</SAN_TankTurretWreck.label>
+  <SAN_TankWreckCell.description>Земля, занятая обломками бронеавтомобиля.</SAN_TankWreckCell.description>
+  <SAN_TankWreckCell.label>обломки бронеавтомобиля</SAN_TankWreckCell.label>
+</LanguageData>

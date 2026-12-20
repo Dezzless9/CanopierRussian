@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_AirborneTransportEncounter.description>Временная полевая карта, созданная для десантирования с воздушного транспорта.</SAN_AirborneTransportEncounter.description>
+  <SAN_AirborneTransportEncounter.label>точка высадки</SAN_AirborneTransportEncounter.label>
+  <SAN_AirborneTransportHoldingPattern.description>Воздушный транспорт, который кружит, сохраняя пассажиров и груз в безопасности, пока не найдёт карту, где можно приземлиться.</SAN_AirborneTransportHoldingPattern.description>
+  <SAN_AirborneTransportHoldingPattern.label>воздушный транспорт (ожидание)</SAN_AirborneTransportHoldingPattern.label>
+  <SAN_AirborneTransportTraveling.description>Воздушный транспорт, летящий к точке высадки или обратно в поселение, откуда он вылетел.</SAN_AirborneTransportTraveling.description>
+  <SAN_AirborneTransportTraveling.label>воздушный транспорт</SAN_AirborneTransportTraveling.label>
+  <SAN_SkyhookHolding.description>Воздушный транспорт, кружащий над целью для подъёма небесным крюком. Когда подъём окончен, он возвращается на базу.</SAN_SkyhookHolding.description>
+  <SAN_SkyhookHolding.label>воздушный транспорт (подъём небесным крюком)</SAN_SkyhookHolding.label>
+</LanguageData>

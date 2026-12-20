@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Canopier_DropCraving.description>Чем дольше они остаются на земле, тем сильнее растёт желание прыгнуть с неба. Парашютный или планерный прыжок снимает его. Прыжковая вышка лишь до некоторой степени подавляет его, а средство от жажды падения тоже снимает приступ, но не позволяет почувствовать небо.</SAN_Canopier_DropCraving.description>
+  <SAN_Canopier_DropCraving.label>жажда падения</SAN_Canopier_DropCraving.label>
+  <SAN_Canopier_DropCraving.stages.0.label>удовлетворение</SAN_Canopier_DropCraving.stages.0.label>
+  <SAN_Canopier_DropCraving.stages.1.label>тоска</SAN_Canopier_DropCraving.stages.1.label>
+  <SAN_Canopier_DropCraving.stages.2.label>беспокойство</SAN_Canopier_DropCraving.stages.2.label>
+  <SAN_Canopier_DropCraving.stages.3.label>нестерпимое желание прыгнуть</SAN_Canopier_DropCraving.stages.3.label>
+  <SAN_Canopier_DropCraving.stages.4.label>невыносимая жажда</SAN_Canopier_DropCraving.stages.4.label>
+  <SAN_Canopier_DropCraving.stages.5.label>невыносимая жажда</SAN_Canopier_DropCraving.stages.5.label>
+  <SAN_Canopier_PostDropHigh.description>Прыжок только что закончился — наконец-то можно вздохнуть. Полсуток после приземления адреналин усиливает передвижение, прицеливание и сопротивление боли; пока длится это состояние, еда без стола и сон под открытым небом не тревожат.</SAN_Canopier_PostDropHigh.description>
+  <SAN_Canopier_PostDropHigh.label>ощущение неба</SAN_Canopier_PostDropHigh.label>
+  <SAN_Canopier_PostDropHigh.stages.1.label>адреналин после десанта</SAN_Canopier_PostDropHigh.stages.1.label>
+</LanguageData>

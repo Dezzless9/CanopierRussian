@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_AirborneTransport.comps.CompLaunchable.cooldownEndedMessage>{0} снова готов к вылету.</SAN_AirborneTransport.comps.CompLaunchable.cooldownEndedMessage>
+  <SAN_AirborneTransport.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_AirborneTransport.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_AirborneTransport.comps.CompRefuelable.fuelLabel>химтопливо</SAN_AirborneTransport.comps.CompRefuelable.fuelLabel>
+  <SAN_AirborneTransport.description>Небольшой винтовой транспортный самолёт. Он перевозит людей и грузы к далёкой цели, сбрасывает их над ней на парашютах, а затем самостоятельно возвращается в поселение, откуда вылетел.</SAN_AirborneTransport.description>
+  <SAN_AirborneTransport.label>воздушный транспорт</SAN_AirborneTransport.label>
+  <SAN_AirborneTransportDeparting.label>воздушный транспорт (улетает)</SAN_AirborneTransportDeparting.label>
+  <SAN_AirborneTransportFlyover.label>воздушный транспорт (в полёте)</SAN_AirborneTransportFlyover.label>
+  <SAN_AirborneTransportIncoming.label>воздушный транспорт (возвращается)</SAN_AirborneTransportIncoming.label>
+  <SAN_AirborneTransportLeaving.label>воздушный транспорт (взлетает)</SAN_AirborneTransportLeaving.label>
+</LanguageData>

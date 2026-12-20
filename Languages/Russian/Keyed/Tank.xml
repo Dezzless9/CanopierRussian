@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Tank_Board>Сесть на борт</SAN_Tank_Board>
+  <SAN_Tank_BoardDesc>Выберите колониста, чтобы посадить его в бронеавтомобиль. По порядку посадки это водитель, наводчик и командир. Для движения достаточно {0} чел. на борту; чтобы стрелять, нужен ещё и наводчик.</SAN_Tank_BoardDesc>
+  <SAN_Tank_CrewFull>Свободных мест нет</SAN_Tank_CrewFull>
+  <SAN_Tank_NotOurCrew>Экипаж бронеавтомобиля могут составлять только колонисты</SAN_Tank_NotOurCrew>
+  <SAN_Tank_CrewNoPath>{0} не может добраться до бронеавтомобиля</SAN_Tank_CrewNoPath>
+  <SAN_Tank_NoCrew>Чтобы двигаться, нужен водитель</SAN_Tank_NoCrew>
+  <SAN_Tank_CrewShort>Экипаж {0}/{1} ({2})</SAN_Tank_CrewShort>
+  <SAN_Tank_CrewReady>Экипаж: {0}</SAN_Tank_CrewReady>
+  <SAN_Tank_EjectCrew>Высадить всех</SAN_Tank_EjectCrew>
+  <SAN_Tank_EjectCrewDesc>Высадить всех, кто находится в бронеавтомобиле.</SAN_Tank_EjectCrewDesc>
+  <SAN_Tank_CrewLost>Бронеавтомобиль остановился: экипаж потерян</SAN_Tank_CrewLost>
+  <SAN_Tank_CrewDowned>{0} выведен из строя, и все вышли из бронеавтомобиля</SAN_Tank_CrewDowned>
+  <SAN_Tank_CrewMental>У {0} случился психический срыв, и все вышли из бронеавтомобиля</SAN_Tank_CrewMental>
+  <SAN_Tank_CrewHit>Снаряд пробил броню и вывел {0} из строя — все вышли из бронеавтомобиля</SAN_Tank_CrewHit>
+  <SAN_Tank_Destroyed>Бронеавтомобиль уничтожен, а экипаж успел выбраться</SAN_Tank_Destroyed>
+  <SAN_Tank_CrewUnfit>{0} в таком состоянии не может служить в экипаже бронеавтомобиля</SAN_Tank_CrewUnfit>
+  <SAN_Tank_CrewTooYoung>Возраст {0} не позволяет служить в экипаже бронеавтомобиля</SAN_Tank_CrewTooYoung>
+  <SAN_Tank_CrewCannotHandle>{0} не может пользоваться руками и потому не может служить в экипаже бронеавтомобиля</SAN_Tank_CrewCannotHandle>
+  <SAN_Tank_RepairWhileDrafted>Бронеавтомобиль с экипажем ремонтировать нельзя</SAN_Tank_RepairWhileDrafted>
+  <SAN_Tank_Repaired>Бронеавтомобиль отремонтирован</SAN_Tank_Repaired>
+  <SAN_Tank_Deploy>Вывести бронеавтомобиль</SAN_Tank_Deploy>
+  <SAN_Tank_DeployDesc>Поставить готовый бронеавтомобиль на землю рядом с этим местом.</SAN_Tank_DeployDesc>
+  <SAN_Tank_DeployNoRoom>Здесь негде поставить бронеавтомобиль</SAN_Tank_DeployNoRoom>
+  <SAN_Tank_DeployNoMap>Здесь бронеавтомобиль поставить нельзя</SAN_Tank_DeployNoMap>
+  <SAN_Tank_NoGunner>Нет наводчика, стрелять нельзя — посадите ещё одного</SAN_Tank_NoGunner>
+  <SAN_Tank_GunnerCannotShoot>Наводчик {0} не может стрелять — посадите вторым кого-то другого</SAN_Tank_GunnerCannotShoot>
+  <SAN_Tank_NoShells>Снаряды кончились — зарядите: {0}</SAN_Tank_NoShells>
+  <SAN_Tank_Commanded>Командир на борту — стрельба быстрее и точнее</SAN_Tank_Commanded>
+  <SAN_Tank_NoCommander>Нет командира — посадите третьего, чтобы стрелять лучше</SAN_Tank_NoCommander>
+  <SAN_Tank_NoFuel>Топливо кончилось, движение невозможно — загрузите химтопливо</SAN_Tank_NoFuel>
+  <SAN_Tank_Designate>Огонь</SAN_Tank_Designate>
+  <SAN_Tank_TeaTime>Угол чаепития</SAN_Tank_TeaTime>
+  <SAN_Tank_TeaTimeDesc>Пока машина стоит, её корпус развёрнут на {0}° относительно противника, и только башня смотрит на него. Лобовой лист принимает попадания под углом и держит лучше.\n\nКорпус разворачивается относительно цели, по которой ведётся огонь, а если её нет — относительно ближайшего врага в поле зрения. При движении угол сбрасывается; при остановке снова включается.</SAN_Tank_TeaTimeDesc>
+  <SAN_Tank_DesignateDesc>Выберите цель для стрельбы. Башня разворачивается и ведёт огонь, пока цель не будет уничтожена; если она вне дальности, машина приближается.\n\nАтака по правому клику делает то же самое.</SAN_Tank_DesignateDesc>
+  <SAN_Tank_Shells>{0}: {1}/{2}</SAN_Tank_Shells>
+  <SAN_Tank_ShellsGauge>{0}</SAN_Tank_ShellsGauge>
+  <SAN_Tank_AutoLoadDesc>Автозагрузка: пока включена, грузчики пополняют боеукладку до заданного запаса ({0}), едва он опускается ниже половины. Перетащите полосу, чтобы задать запас.</SAN_Tank_AutoLoadDesc>
+  <SAN_Settings_TankFireOnTheMove>Стрельба бронеавтомобиля на ходу (по умолчанию: выкл.)</SAN_Settings_TankFireOnTheMove>
+  <SAN_Settings_TankFireOnTheMoveDesc>Когда включено, бронеавтомобиль в режиме призыва с «Стрелять по усмотрению» продолжает стрелять из главного орудия на ходу. Интервал между выстрелами в {0} раз больше, чем при стрельбе с места, башня сначала должна быть наведена на цель, а точность ниже (множитель стрелка ×{1}). Когда выключено, бронеавтомобиль, как и любой колонист, останавливается для стрельбы. Применяется сразу.</SAN_Settings_TankFireOnTheMoveDesc>
+  <SAN_Tank_Immobile>Бронеавтомобиль не может двигаться: {0} — уничтожено</SAN_Tank_Immobile>
+  <SAN_Tank_GunLost>Бронеавтомобиль не может стрелять: {0} — уничтожено</SAN_Tank_GunLost>
+  <SAN_ArmorArcs_Label>Направленная броня</SAN_ArmorArcs_Label>
+  <SAN_ArmorArcs_Value>лоб ×{0} · борт ×{1} · корма ×{2}</SAN_ArmorArcs_Value>
+  <SAN_ArmorArcs_Desc>Множители, на которые умножается броня этой машины (колющая и дробящая) в зависимости от того, с какой стороны пришёлся удар. Лоб — это {0}°, куда обращён корпус, корма — {1}° позади него, остальное — борта. Сторона определяется по направлению полёта снаряда, а для взрыва — по направлению от места его срабатывания.\n\nПри попадании под углом встречается больше брони (наклон): величина, обратная косинусу угла отклонения от нормали к этой грани, на этой машине — не более ×{2}.</SAN_ArmorArcs_Desc>
+  <SAN_TankCookOff_Label>Вот-вот сдетонирует боеукладка: {0}</SAN_TankCookOff_Label>
+  <SAN_TankWreck_HullLabel>Обломки: {0}</SAN_TankWreck_HullLabel>
+  <SAN_TankWreck_TurretLabel>Обломки башни: {0}</SAN_TankWreck_TurretLabel>
+</LanguageData>

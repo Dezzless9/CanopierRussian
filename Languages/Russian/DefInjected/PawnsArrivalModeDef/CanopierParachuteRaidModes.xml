@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_CanopierParachuteAid.textEnemy>{0} из фракции {1} высадились на парашютах.</SAN_CanopierParachuteAid.textEnemy>
+  <SAN_CanopierParachuteAid.textFriendly>{0}, спасательный отряд из фракции {1}, высадились на парашютах вокруг колонии.</SAN_CanopierParachuteAid.textFriendly>
+  <SAN_CanopierParachuteAid.textWillArrive>{0_pawnsPluralDef} высадятся на парашютах на открытую местность вокруг колонии.</SAN_CanopierParachuteAid.textWillArrive>
+  <SAN_CanopierParachuteRaidCenter.textEnemy>{0} из фракции {1} высадились на парашютах и рассредоточились по открытым местам среди построек колонии!</SAN_CanopierParachuteRaidCenter.textEnemy>
+  <SAN_CanopierParachuteRaidCenter.textFriendly>Дружественные {0} из фракции {1} высадились на парашютах вокруг колонии.</SAN_CanopierParachuteRaidCenter.textFriendly>
+  <SAN_CanopierParachuteRaidCenter.textWillArrive>{0_pawnsPluralDef} высадятся на парашютах и рассредоточатся среди построек колонии.</SAN_CanopierParachuteRaidCenter.textWillArrive>
+  <SAN_CanopierParachuteRaidEdge.textEnemy>{0} из фракции {1} высадились на парашютах в нескольких точках у края карты.</SAN_CanopierParachuteRaidEdge.textEnemy>
+  <SAN_CanopierParachuteRaidEdge.textFriendly>Дружественные {0} из фракции {1} высадились на парашютах у края карты.</SAN_CanopierParachuteRaidEdge.textFriendly>
+  <SAN_CanopierParachuteRaidEdge.textWillArrive>{0_pawnsPluralDef} высадятся на парашютах и рассредоточатся вдоль края карты.</SAN_CanopierParachuteRaidEdge.textWillArrive>
+  <SAN_CanopierParachuteRaidMassed.textEnemy>{0} из фракции {1} высадились плотным единым строем у края карты.</SAN_CanopierParachuteRaidMassed.textEnemy>
+  <SAN_CanopierParachuteRaidMassed.textFriendly>Дружественные {0} из фракции {1} высадились единым строем у края карты.</SAN_CanopierParachuteRaidMassed.textFriendly>
+  <SAN_CanopierParachuteRaidMassed.textWillArrive>{0_pawnsPluralDef} высадятся плотным единым строем у края карты.</SAN_CanopierParachuteRaidMassed.textWillArrive>
+  <SAN_CanopierParachuteRaidSiege.textEnemy>{0} из фракции {1} сбросили на парашютах миномёты и осадное снаряжение у края карты!</SAN_CanopierParachuteRaidSiege.textEnemy>
+  <SAN_CanopierParachuteRaidSiege.textFriendly>Дружественные {0} из фракции {1} сбросили на парашютах осадное снаряжение у края карты.</SAN_CanopierParachuteRaidSiege.textFriendly>
+  <SAN_CanopierParachuteRaidSiege.textWillArrive>{0_pawnsPluralDef} развернут доставленную по воздуху миномётную позицию у края карты.</SAN_CanopierParachuteRaidSiege.textWillArrive>
+</LanguageData>

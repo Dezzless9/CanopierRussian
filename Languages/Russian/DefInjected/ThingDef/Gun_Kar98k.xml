@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_Kar98kRifle.description>Надёжная и точная винтовка с продольно-скользящим затвором. Заряжается обоймами по пять патронов.</SAN_Gun_Kar98kRifle.description>
+  <SAN_Gun_Kar98kRifle.label>винтовка «Кадери»</SAN_Gun_Kar98kRifle.label>
+  <SAN_Gun_Kar98kRifle.verbs.Verb_ShootCanopier.label>винтовка «Кадери»</SAN_Gun_Kar98kRifle.verbs.Verb_ShootCanopier.label>
+</LanguageData>

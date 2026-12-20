@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Piloting.description>Когда воздушный транспорт, к которому этот колонист приписан как пилот или второй пилот, начинает погрузку к вылету, он идёт и занимает своё место в кабине. Колонистам, не назначенным в экипаж, работа не выдаётся.</SAN_Piloting.description>
+  <SAN_Piloting.gerundLabel>пилотирование</SAN_Piloting.gerundLabel>
+  <SAN_Piloting.labelShort>пилотирование</SAN_Piloting.labelShort>
+  <SAN_Piloting.pawnLabel>пилот</SAN_Piloting.pawnLabel>
+  <SAN_Piloting.verb>пилотировать</SAN_Piloting.verb>
+</LanguageData>

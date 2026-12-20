@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Raid_CommanderArrived>{0} командует рейдом {1}. Если командир падёт, рейд отступит.</SAN_Raid_CommanderArrived>
+  <SAN_Raid_CommanderFell>После потери {0} рейд {1} отступает.</SAN_Raid_CommanderFell>
+  <SAN_Raid_Squad>(отряд {0})</SAN_Raid_Squad>
+  <SAN_Raid_Rallying>Рейд {1} {2} собирается с силами.</SAN_Raid_Rallying>
+  <SAN_Raid_HoldingLine>Рейд {1} {2} удерживает линию огня.</SAN_Raid_HoldingLine>
+  <SAN_Raid_Advancing>Рейд {1} {2} наступает единым строем.</SAN_Raid_Advancing>
+  <SAN_Raid_Assaulting>Рейд {1} {2} идёт на штурм!</SAN_Raid_Assaulting>
+  <SAN_Raid_Leaving>Рейд {1} решает не множить потери и отступает в порядке.</SAN_Raid_Leaving>
+  <SAN_Raid_CarryComrades>{0} бойцов уносят своих сбитых с ног товарищей.</SAN_Raid_CarryComrades>
+  <SAN_EnemyGlider_Landed>Планер фракции {0} приземлился.</SAN_EnemyGlider_Landed>
+  <SAN_EnemyTank_Came>В рейде участвует {1} фракции {0}.</SAN_EnemyTank_Came>
+  <SAN_EnemyTank_Bailed>{0} остался без экипажа — его можно починить и забрать.</SAN_EnemyTank_Bailed>
+  <SAN_EnemyTank_Claim>Починить и забрать (сталь: {0}, компоненты: {1})</SAN_EnemyTank_Claim>
+  <SAN_EnemyTank_ClaimNoParts>Нужно: сталь — {0}, компоненты — {1}</SAN_EnemyTank_ClaimNoParts>
+  <SAN_EnemyTank_Claimed>{0} теперь наш. Остальные повреждения исправит ремонт.</SAN_EnemyTank_Claimed>
+  <SAN_GliderAssault_Label>{0}: планерный штурм</SAN_GliderAssault_Label>
+  <SAN_GliderAssault_Text>{0}: в центр колонии спускаются планеры ({1} шт.) с штурмовым отрядом на борту ({2} чел.).</SAN_GliderAssault_Text>
+  <SAN_EnemyBattery_Came>Тягач «Варан» фракции {0} подвозит полевое орудие.</SAN_EnemyBattery_Came>
+  <SAN_EnemyBattery_Emplaced>Полевое орудие фракции {0} заняло позицию. Когда сложенные за ним снаряды закончатся или их заберут, расчёт свернёт орудие и отступит.</SAN_EnemyBattery_Emplaced>
+  <SAN_EnemyBattery_OutOfShells>У полевого орудия фракции {0} кончились снаряды. Расчёт сворачивает его и отступает.</SAN_EnemyBattery_OutOfShells>
+  <SAN_EnemyAA_Came>Тягач «Варан» фракции {0} подвозит зенитное орудие. Заняв позицию, оно будет стрелять по нашим десантам и десантам поддержки.</SAN_EnemyAA_Came>
+  <SAN_EnemyAA_Emplaced>Зенитное орудие фракции {0} заняло позицию. Оно стреляет по всем нашим, кто спускается с неба на этой карте. Когда сложенные рядом с ним снаряды закончатся или их заберут, расчёт свернёт орудие и отступит.</SAN_EnemyAA_Emplaced>
+  <SAN_EnemyAA_OutOfShells>У зенитного орудия фракции {0} кончились снаряды. Расчёт сворачивает его и отступает.</SAN_EnemyAA_OutOfShells>
+  <SAN_EnemyTank_Withdraws>{0} больше не может вести огонь из главного орудия и отступает.</SAN_EnemyTank_Withdraws>
+</LanguageData>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_AttendedEmptyVeyra.comps.0.label>духовный наставник присутствует</SAN_AttendedEmptyVeyra.comps.0.label>
+  <SAN_AttendedEmptyVeyra.comps.1.label>число участников</SAN_AttendedEmptyVeyra.comps.1.label>
+  <SAN_AttendedEmptyVeyra.description>В зависимости от качества ритуала участники получат от {MINMOOD} до {MAXMOOD} к настроению на {MOODDAYS} дн.</SAN_AttendedEmptyVeyra.description>
+  <SAN_AttendedEmptyVeyra.extraPredictedOutcomeDescriptions.0>Для товарища, оставшегося на земле, где он приземлился: если всё пройдёт хорошо, все отпустят боль от того, что оставили его; даже если нет, это сделают присутствовавшие.</SAN_AttendedEmptyVeyra.extraPredictedOutcomeDescriptions.0>
+  <SAN_AttendedEmptyVeyra.outcomeChances.0.description>Ритуал «{0}» прошёл убого. Постыдные проводы для покойного.</SAN_AttendedEmptyVeyra.outcomeChances.0.description>
+  <SAN_AttendedEmptyVeyra.outcomeChances.0.label>убого</SAN_AttendedEmptyVeyra.outcomeChances.0.label>
+  <SAN_AttendedEmptyVeyra.outcomeChances.1.description>Ритуал «{0}» прошёл невзрачно. Надгробная речь была лишь длинной, и никто не смог отпустить.</SAN_AttendedEmptyVeyra.outcomeChances.1.description>
+  <SAN_AttendedEmptyVeyra.outcomeChances.1.label>невзрачно</SAN_AttendedEmptyVeyra.outcomeChances.1.label>
+  <SAN_AttendedEmptyVeyra.outcomeChances.2.description>Ритуал «{0}» прошёл хорошо. Все как надо проводили покойного в последний прыжок.</SAN_AttendedEmptyVeyra.outcomeChances.2.description>
+  <SAN_AttendedEmptyVeyra.outcomeChances.2.label>хорошо</SAN_AttendedEmptyVeyra.outcomeChances.2.label>
+  <SAN_AttendedEmptyVeyra.outcomeChances.3.description>Ритуал «{0}» прошёл трогательно. Когда древние слова смолкли, все поверили, что покойный вернулся в небо.</SAN_AttendedEmptyVeyra.outcomeChances.3.description>
+  <SAN_AttendedEmptyVeyra.outcomeChances.3.label>возвращение в небо</SAN_AttendedEmptyVeyra.outcomeChances.3.label>
+  <SAN_AttendedLastDrop.comps.0.label>духовный наставник присутствует</SAN_AttendedLastDrop.comps.0.label>
+  <SAN_AttendedLastDrop.comps.1.label>число участников</SAN_AttendedLastDrop.comps.1.label>
+  <SAN_AttendedLastDrop.description>В зависимости от качества ритуала участники получат от {MINMOOD} до {MAXMOOD} к настроению на {MOODDAYS} дн.</SAN_AttendedLastDrop.description>
+  <SAN_AttendedLastDrop.outcomeChances.0.description>Ритуал «{0}» прошёл убого. Постыдные проводы для покойного.</SAN_AttendedLastDrop.outcomeChances.0.description>
+  <SAN_AttendedLastDrop.outcomeChances.0.label>убого</SAN_AttendedLastDrop.outcomeChances.0.label>
+  <SAN_AttendedLastDrop.outcomeChances.1.description>Ритуал «{0}» прошёл невзрачно. Надгробная речь была лишь длинной, и никто не смог отпустить.</SAN_AttendedLastDrop.outcomeChances.1.description>
+  <SAN_AttendedLastDrop.outcomeChances.1.label>невзрачно</SAN_AttendedLastDrop.outcomeChances.1.label>
+  <SAN_AttendedLastDrop.outcomeChances.2.description>Ритуал «{0}» прошёл хорошо. Все как надо проводили покойного в последний прыжок.</SAN_AttendedLastDrop.outcomeChances.2.description>
+  <SAN_AttendedLastDrop.outcomeChances.2.label>хорошо</SAN_AttendedLastDrop.outcomeChances.2.label>
+  <SAN_AttendedLastDrop.outcomeChances.3.description>Ритуал «{0}» прошёл трогательно. Когда древние слова смолкли, все поверили, что покойный вернулся в небо.</SAN_AttendedLastDrop.outcomeChances.3.description>
+  <SAN_AttendedLastDrop.outcomeChances.3.label>возвращение в небо</SAN_AttendedLastDrop.outcomeChances.3.label>
+</LanguageData>

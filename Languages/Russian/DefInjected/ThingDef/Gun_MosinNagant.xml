@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_MosinNagantRifle.description>Длинная и грубоватая винтовка с продольно-скользящим затвором, стреляющая в любых условиях. Длинный ствол обеспечивает дальность.</SAN_Gun_MosinNagantRifle.description>
+  <SAN_Gun_MosinNagantRifle.label>винтовка «Рети»</SAN_Gun_MosinNagantRifle.label>
+  <SAN_Gun_MosinNagantRifle.verbs.Verb_ShootCanopier.label>винтовка «Рети»</SAN_Gun_MosinNagantRifle.verbs.Verb_ShootCanopier.label>
+</LanguageData>

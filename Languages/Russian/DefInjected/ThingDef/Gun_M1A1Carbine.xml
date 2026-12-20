@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_M1A1Carbine.description>Самозарядный карабин со складным прикладом, созданный для десантников-парашютистов. Лёгкий и короткий, но каждый патрон слабее винтовочного.</SAN_Gun_M1A1Carbine.description>
+  <SAN_Gun_M1A1Carbine.label>карабин «Кадан»</SAN_Gun_M1A1Carbine.label>
+  <SAN_Gun_M1A1Carbine.verbs.Verb_ShootCanopier.label>карабин «Кадан»</SAN_Gun_M1A1Carbine.verbs.Verb_ShootCanopier.label>
+</LanguageData>

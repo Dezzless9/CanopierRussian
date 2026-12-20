@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Canopier_NationalCivilian.label>гражданин Кадерира</SAN_Canopier_NationalCivilian.label>
+  <SAN_Canopier_NationalDropper.label>десантник-штурмовик Кадерира</SAN_Canopier_NationalDropper.label>
+  <SAN_Canopier_NationalElite.label>элитный десантник Кадерира</SAN_Canopier_NationalElite.label>
+  <SAN_Canopier_NationalEnvoy.label>посланник Кадерира</SAN_Canopier_NationalEnvoy.label>
+  <SAN_Canopier_NationalLeader.label>хранитель наследия Кадерира</SAN_Canopier_NationalLeader.label>
+  <SAN_Canopier_NationalMedic.label>десантный медик Кадерира</SAN_Canopier_NationalMedic.label>
+  <SAN_Canopier_NationalPilot.label>пилот Кадерира</SAN_Canopier_NationalPilot.label>
+  <SAN_Canopier_NationalQuartermaster.label>интендант Кадерира</SAN_Canopier_NationalQuartermaster.label>
+  <SAN_Canopier_NationalScholar.label>учёный Кадерира</SAN_Canopier_NationalScholar.label>
+  <SAN_Canopier_NationalSignal.label>десантный связист Кадерира</SAN_Canopier_NationalSignal.label>
+  <SAN_Canopier_NationalSniper.label>десантный снайпер Кадерира</SAN_Canopier_NationalSniper.label>
+  <SAN_Canopier_NationalSupport.label>группа огневой поддержки Кадерира</SAN_Canopier_NationalSupport.label>
+</LanguageData>

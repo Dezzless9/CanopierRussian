@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Canopier_National.description>«Кадерир» — это слово классического языка, означающее «те, кто принял падение как свою жизнь». То, что остальные канопьеры запросто называют «кади» — падающими, — они называют старым словом. Их девиз — «Velia-el rede»: возвращайтесь к небу. Утраченное небо — снова, нашими руками.\n\nОни чтят память предков, паривших в небе, и погибшей древней цивилизации, а в нынешнем канопьерском обществе видят работу по восстановлению разорванной истории.\n\nОни тратят много сил на раскопки и восстановление руин и древних технологий. Старые летательные аппараты, точные механизмы и родовое оружие для них не сокровища, а утраченное техническое наследие; восстановленная техника эксплуатируется под строгим контролем.\n\nЧужие по умолчанию остаются чужими.</SAN_Canopier_National.description>
+  <SAN_Canopier_National.fixedName>Кадерир</SAN_Canopier_National.fixedName>
+  <SAN_Canopier_National.label>Кадерир</SAN_Canopier_National.label>
+  <SAN_Canopier_National.leaderTitle>хранитель наследия</SAN_Canopier_National.leaderTitle>
+  <SAN_Canopier_National.pawnSingular>кадерирский канопьер</SAN_Canopier_National.pawnSingular>
+  <SAN_Canopier_National.pawnsPlural>кадерирские канопьеры</SAN_Canopier_National.pawnsPlural>
+</LanguageData>

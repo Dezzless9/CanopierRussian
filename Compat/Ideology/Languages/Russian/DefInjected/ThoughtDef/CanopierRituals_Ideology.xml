@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_LastDropFuneral_Good.stages.0.description>Мы как следует проводили покойного. Последний прыжок завершён, и мы были свидетелями.</SAN_LastDropFuneral_Good.stages.0.description>
+  <SAN_LastDropFuneral_Good.stages.0.label>проводы в последний прыжок</SAN_LastDropFuneral_Good.stages.0.label>
+  <SAN_LastDropFuneral_Heartwarming.stages.0.description>Si ner-kadeta. Когда древние слова смолкли, показалось, что покойный вернулся в небо. Остались только добрые воспоминания.</SAN_LastDropFuneral_Heartwarming.stages.0.description>
+  <SAN_LastDropFuneral_Heartwarming.stages.0.label>возвращение в небо</SAN_LastDropFuneral_Heartwarming.stages.0.label>
+  <SAN_LastDropFuneral_Lackluster.stages.0.description>Похороны закончились, но отпустить ничего не удалось.</SAN_LastDropFuneral_Lackluster.stages.0.description>
+  <SAN_LastDropFuneral_Lackluster.stages.0.label>невзрачные проводы</SAN_LastDropFuneral_Lackluster.stages.0.label>
+  <SAN_LastDropFuneral_Terrible.stages.0.description>Покойный заслуживал лучшего. Последний прыжок не должен был быть таким убогим.</SAN_LastDropFuneral_Terrible.stages.0.description>
+  <SAN_LastDropFuneral_Terrible.stages.0.label>убогие проводы</SAN_LastDropFuneral_Terrible.stages.0.label>
+</LanguageData>

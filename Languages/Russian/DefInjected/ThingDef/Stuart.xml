@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Projectile_37mm.label>37-мм снаряд</SAN_Projectile_37mm.label>
+  <SAN_StuartGun.description>37-мм орудие бронеавтомобиля «Велсетель».</SAN_StuartGun.description>
+  <SAN_StuartGun.label>37-мм орудие</SAN_StuartGun.label>
+  <SAN_StuartGun.verbs.Verb_ShootTank.label>37-мм орудие</SAN_StuartGun.verbs.Verb_ShootTank.label>
+  <SAN_StuartOrder.description>Собрать один бронеавтомобиль «Велсетель». Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него (снаряды бронеавтомобиля) нужно изготовить и зарядить отдельно.</SAN_StuartOrder.description>
+  <SAN_StuartOrder.label>бронеавтомобиль «Велсетель»</SAN_StuartOrder.label>
+  <SAN_StuartPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_StuartPawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_StuartPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_StuartPawn.comps.CompRefuelable.fuelLabel>
+  <SAN_StuartPawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_StuartPawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_StuartPawn.description>Бронеавтомобиль, доставляемый планером, с 37-мм основным орудием. Разведчики высаживаются на нём первыми, чтобы расчистить путь. Все четыре машины используют один и тот же восьмиколёсный корпус, поэтому скорость и броня у них одинаковые; различаются только башни.\n\nВнутри едут три члена экипажа — водитель, наводчик и командир — а сверху могут разместиться ещё четверо. Внутри перевозится до 60 снарядов; их загружают грузчики. Можно доставить планером.</SAN_StuartPawn.description>
+  <SAN_StuartPawn.label>бронеавтомобиль «Велсетель»</SAN_StuartPawn.label>
+  <SAN_StuartPawn.tools.0.label>корпус</SAN_StuartPawn.tools.0.label>
+</LanguageData>

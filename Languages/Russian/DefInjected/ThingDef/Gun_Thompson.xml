@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_ThompsonSMG.description>Пистолет-пулемёт с тяжёлым корпусом, который гасит отдачу и позволяет в упор поливать врага свинцом. Тяжёлый, зато устойчивый.</SAN_Gun_ThompsonSMG.description>
+  <SAN_Gun_ThompsonSMG.label>пистолет-пулемёт «Дера»</SAN_Gun_ThompsonSMG.label>
+  <SAN_Gun_ThompsonSMG.verbs.Verb_ShootCanopier.label>пистолет-пулемёт «Дера»</SAN_Gun_ThompsonSMG.verbs.Verb_ShootCanopier.label>
+</LanguageData>

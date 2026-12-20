@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_AirborneTransportCargoParachuteIncoming.label>грузовой парашют (снижается)</SAN_AirborneTransportCargoParachuteIncoming.label>
+  <SAN_AirborneTransportParachuteIncoming.label>парашют (снижается)</SAN_AirborneTransportParachuteIncoming.label>
+  <SAN_AirborneTransportSmokeGrenade.label>дымовая граната для обозначения места высадки</SAN_AirborneTransportSmokeGrenade.label>
+  <SAN_AirborneTransportSmokeStream.label>дым</SAN_AirborneTransportSmokeStream.label>
+  <SAN_CanopierCargoParachuteIncoming.label>парашют снабжения канопьеров</SAN_CanopierCargoParachuteIncoming.label>
+  <SAN_CanopierMortarParachuteIncoming.label>миномёт на парашюте (снижается)</SAN_CanopierMortarParachuteIncoming.label>
+  <SAN_Mote_CargoCrateFade.label>грузовой ящик</SAN_Mote_CargoCrateFade.label>
+  <SAN_Mote_ParachuteCollapse.label>опадающий парашют</SAN_Mote_ParachuteCollapse.label>
+</LanguageData>

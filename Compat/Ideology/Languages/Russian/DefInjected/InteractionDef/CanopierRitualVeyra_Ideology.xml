@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Speech_Veyra.label>речь при вручении вейры</SAN_Speech_Veyra.label>
+  <SAN_Speech_Veyra.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] говорит о [speechtopic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] произносит на древнем языке: «[oldword]».</li>
+    <li>speechtopic-&gt;впервые раскрытом куполе</li>
+    <li>speechtopic-&gt;решимости прыгнуть по собственной воле</li>
+    <li>speechtopic-&gt;руке, которая подхватывает, и руке, которая никогда не отпускает</li>
+    <li>speechtopic-&gt;Кадере — осознанном падении</li>
+    <li>speechtopic-&gt;потерянном небе</li>
+    <li>speechtopic-&gt;том, как укладывать парашют и как его раскрыть</li>
+    <li>speechtopic-&gt;тех, кто прыгнул первым</li>
+    <li>oldword-&gt;Mi-sa veyra, mi-sa velia.</li>
+    <li>oldword-&gt;Mir kade, mir rede.</li>
+    <li>oldword-&gt;Na-sere.</li>
+  </SAN_Speech_Veyra.logRulesInitiator.rulesStrings>
+</LanguageData>

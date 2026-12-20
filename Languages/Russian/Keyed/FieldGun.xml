@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_FieldGun_Board>Назначить расчёт</SAN_FieldGun_Board>
+  <SAN_FieldGun_BoardDesc>Направьте колониста занять место у орудия. Чтобы оно могло двигаться и стрелять, нужен расчёт из {0} чел.</SAN_FieldGun_BoardDesc>
+  <SAN_FieldGun_CrewFull>Расчёт уже укомплектован</SAN_FieldGun_CrewFull>
+  <SAN_FieldGun_NotOurCrew>Обслуживать орудие могут только колонисты</SAN_FieldGun_NotOurCrew>
+  <SAN_FieldGun_CrewPacifist>{0} не может применять насилие и потому не может обслуживать орудие</SAN_FieldGun_CrewPacifist>
+  <SAN_FieldGun_CrewNoPath>{0} не может добраться до орудия</SAN_FieldGun_CrewNoPath>
+  <SAN_FieldGun_NoCrew>Для движения и стрельбы нужен расчёт: {0} чел.</SAN_FieldGun_NoCrew>
+  <SAN_FieldGun_CrewShort>Расчёт {0}/{1} — людей не хватает ({2})</SAN_FieldGun_CrewShort>
+  <SAN_FieldGun_CrewReady>Расчёт укомплектован: {0}</SAN_FieldGun_CrewReady>
+  <SAN_FieldGun_EjectCrew>Снять расчёт</SAN_FieldGun_EjectCrew>
+  <SAN_FieldGun_EjectCrewDesc>Снять с орудия весь расчёт.</SAN_FieldGun_EjectCrewDesc>
+  <SAN_FieldGun_CrewLost>Один из расчёта выбыл, и полевое орудие остановилось</SAN_FieldGun_CrewLost>
+  <SAN_FieldGun_CrewDowned>{0} выведен из строя, и расчёт полевого орудия оставил его</SAN_FieldGun_CrewDowned>
+  <SAN_FieldGun_CrewMental>У {0} случился психический срыв, и расчёт полевого орудия оставил его</SAN_FieldGun_CrewMental>
+  <SAN_FieldGun_CrewHit>Ранение у орудия вывело {0} из строя, и расчёт полевого орудия оставил его</SAN_FieldGun_CrewHit>
+  <SAN_FieldGun_Destroyed>Полевое орудие уничтожено, а его расчёт успел выбраться</SAN_FieldGun_Destroyed>
+  <SAN_FieldGun_Deploy>Развернуть</SAN_FieldGun_Deploy>
+  <SAN_FieldGun_DeployNoRoom>Здесь негде развернуть орудие</SAN_FieldGun_DeployNoRoom>
+  <SAN_FieldGun_DeployNoMap>Здесь орудие развернуть нельзя</SAN_FieldGun_DeployNoMap>
+  <SAN_FieldGun_RepairWhileDrafted>Орудие с расчётом ремонтировать нельзя</SAN_FieldGun_RepairWhileDrafted>
+  <SAN_FieldGun_Repaired>Полевое орудие отремонтировано</SAN_FieldGun_Repaired>
+  <SAN_FieldGun_Fold>Свернуть</SAN_FieldGun_Fold>
+  <SAN_FieldGun_FoldDesc>Свернуть орудие, чтобы его можно было перемещать. Расчёт остаётся на месте, а в сложенном виде орудие не может стрелять.</SAN_FieldGun_FoldDesc>
+  <SAN_FieldGun_DeployDesc>Развернуть орудие и поставить на позицию. После этого оно может стрелять, но не может двигаться, пока его снова не свернут.</SAN_FieldGun_DeployDesc>
+  <SAN_FieldGun_Folding>Сворачиваем орудие</SAN_FieldGun_Folding>
+  <SAN_FieldGun_Deploying>Разворачиваем орудие</SAN_FieldGun_Deploying>
+  <SAN_FieldGun_FoldedReady>Сложено — можно двигать, нельзя стрелять ({0})</SAN_FieldGun_FoldedReady>
+  <SAN_FieldGun_MustFoldToMove>Чтобы орудие двигалось, его нужно свернуть</SAN_FieldGun_MustFoldToMove>
+  <SAN_FieldGun_BusyHeaving>Расчёт сворачивает или разворачивает орудие</SAN_FieldGun_BusyHeaving>
+  <SAN_FieldGun_CrewUnfit>{0} в таком состоянии не может обслуживать орудие</SAN_FieldGun_CrewUnfit>
+  <SAN_FieldGun_CrewTooYoung>Возраст {0} не позволяет работать с орудием</SAN_FieldGun_CrewTooYoung>
+  <SAN_FieldGun_CrewCannotShoot>{0} не умеет стрелять и не может обслуживать орудие</SAN_FieldGun_CrewCannotShoot>
+  <SAN_FieldGun_CrewCannotHandle>У {0} не хватает ловкости рук, чтобы работать с орудием</SAN_FieldGun_CrewCannotHandle>
+  <SAN_FieldGun_CrewCannotSee>{0} слишком плохо видит, чтобы навести орудие</SAN_FieldGun_CrewCannotSee>
+  <SAN_FieldGun_NoShellLoaded>Орудие пусто — боец расчёта идёт за снарядом</SAN_FieldGun_NoShellLoaded>
+  <SAN_FieldGun_LoaderOut>Пока {0} ходит за снарядом, стрелять и двигаться нельзя</SAN_FieldGun_LoaderOut>
+  <SAN_FieldGun_NoShellsAnywhere>Нет снарядов для полевого орудия, которые можно было бы принести</SAN_FieldGun_NoShellsAnywhere>
+  <SAN_FieldGun_StopFiring>Прекратить огонь</SAN_FieldGun_StopFiring>
+  <SAN_FieldGun_StopFiringDesc>Отменить приказ о стрельбе по выбранной точке.\n\nЕсли «Стрелять по усмотрению» всё ещё включено, орудие продолжит самостоятельно стрелять по врагам в своём секторе.</SAN_FieldGun_StopFiringDesc>
+  <SAN_FieldGun_FiringOnOrders>Ведёт огонь по указанной точке</SAN_FieldGun_FiringOnOrders>
+  <SAN_FieldGun_TargetOutOfRange>Цель вне дальности орудия</SAN_FieldGun_TargetOutOfRange>
+  <SAN_FieldGun_MustDeployToFire>Чтобы стрелять, орудие нужно развернуть</SAN_FieldGun_MustDeployToFire>
+  <SAN_FieldGun_Traverse>Навести орудие</SAN_FieldGun_Traverse>
+  <SAN_FieldGun_TraverseDesc>Расчёт разворачивает орудие на новый азимут. Оно может стрелять только в пределах сектора в {0} градусов от текущего направления; чтобы стрелять по цели вне его, сначала нужно развернуть орудие.\n\nВо время разворота стрельба невозможна, а текущий приказ на стрельбу отменяется.</SAN_FieldGun_TraverseDesc>
+  <SAN_FieldGun_TraverseWhileFolded>Сложенное орудие навести нельзя</SAN_FieldGun_TraverseWhileFolded>
+  <SAN_FieldGun_Traversing>Расчёт разворачивает орудие</SAN_FieldGun_Traversing>
+  <SAN_FieldGun_TargetOutOfArc>Цель вне сектора обстрела орудия — сначала разверните его</SAN_FieldGun_TargetOutOfArc>
+  <SAN_FieldGun_Designate>Огонь</SAN_FieldGun_Designate>
+  <SAN_FieldGun_DesignateDesc>Постоянно стрелять по выбранной цели или точке. Они должны быть в пределах сектора обстрела и дальности; орудие держит их, пока приказ не отменят.\n\nЕсли цель не указана, орудие всё равно стреляет само по врагам, попавшим в сектор. Чтобы это прекратить, выключите «Стрелять по усмотрению».</SAN_FieldGun_DesignateDesc>
+  <SAN_FieldGun_Immobile>Орудие не может двигаться: {0} — уничтожено</SAN_FieldGun_Immobile>
+  <SAN_FieldGun_GunLost>Орудие не может стрелять: {0} — уничтожено</SAN_FieldGun_GunLost>
+  <SAN_AntiVehicleAim_Label>Наводка по технике</SAN_AntiVehicleAim_Label>
+  <SAN_AntiVehicleAim_Desc>При прицеливании по бронеавтомобилю или другой технике множитель «размер цели» в шансе попадания дополнительно умножается на ×{0}. Крупные цели, как и в ванильной игре, легче поразить; это орудие создано для стрельбы по технике и справляется с этим ещё лучше.</SAN_AntiVehicleAim_Desc>
+</LanguageData>

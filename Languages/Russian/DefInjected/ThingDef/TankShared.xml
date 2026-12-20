@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Shell_Tank.description>Снаряды, общие для всех четырёх бронеавтомобилей. Их перевозят внутри бронемашины, а грузчики пополняют запас, когда он заканчивается.\n\nНе подходят к другим орудиям.</SAN_Shell_Tank.description>
+  <SAN_Shell_Tank.label>снаряд бронеавтомобиля</SAN_Shell_Tank.label>
+</LanguageData>

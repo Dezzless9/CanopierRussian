@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_FieldRadio.description>Узкая полка с рацией. При наличии электропитания позволяет связаться с фракциями канопьеров. После исследования микроэлектроники позволяет связаться и с другими фракциями.</SAN_FieldRadio.description>
+  <SAN_FieldRadio.label>полевая рация</SAN_FieldRadio.label>
+  <SAN_ResearchDeskSmall.description>Одноклеточный исследовательский стол на складных ножках. Почти не занимает места, но сам по себе работает медленнее простого исследовательского стола.\n\nЕсли рядом поставить полевую полку со справочниками, он работает так же быстро, как простой исследовательский стол.</SAN_ResearchDeskSmall.description>
+  <SAN_ResearchDeskSmall.label>полевой исследовательский стол</SAN_ResearchDeskSmall.label>
+  <SAN_ResearchShelf.description>Узкая полка для чертежей и измерительных приборов. Благодаря ней находящиеся рядом полевые исследовательские столы работают так же быстро, как простой исследовательский стол. Одна полка может обслуживать несколько столов поблизости, но каждому столу помогает только одна полка.</SAN_ResearchShelf.description>
+  <SAN_ResearchShelf.label>полевая полка со справочниками</SAN_ResearchShelf.label>
+</LanguageData>

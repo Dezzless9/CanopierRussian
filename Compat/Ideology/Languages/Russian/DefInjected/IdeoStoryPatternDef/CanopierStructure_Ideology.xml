@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_KaderaMyth.rules.rulesStrings>
+    <li>r_pattern-&gt;[kaderaMythLoss]\n\n[kaderaMythFall]\n\n[kaderaMythLesson]</li>
+    <li>kaderaMythLoss-&gt;Говорят, что давным-давно предки канопьеров расправляли перепонки и парили между лесами и скалами. За долгие века тело забыло небо, но сердце не смогло.</li>
+    <li>kaderaMythLoss-&gt;До начала письменной истории мы были народом, оседлавшим ветер. От тех дней осталось лишь то, что сохранилось в наших хвостах.</li>
+    <li>kaderaMythLoss-&gt;Никто не помнит день, когда было потеряно небо. Но встань повыше — и тело вспомнит его первым.</li>
+    <li>kaderaMythFall-&gt;Однажды [founder_nameFull] сшивает ткань в купол и прыгает со скалы. Купол раскрывается, и [founder_nameFull] остаётся в живых. В тот день канопьеры снова учатся падать.</li>
+    <li>kaderaMythFall-&gt;Когда открывается дверь первого транспорта, [founder_nameFull] прыгает раньше всех. Идущие следом называют [founder_nameFull] кадери — так говорят о тех, кто принял падение как жизнь.</li>
+    <li>kaderaMythFall-&gt;[founder_nameFull] верит, что даже тело, утратившее способность парить, может вернуться в небо. Люди смеются, но парашют раскрывается.</li>
+    <li>kaderaMythLesson-&gt;С тех пор Кадера — осознанное падение — стала нашим путём. Мы падаем, но не отпускаем.</li>
+    <li>kaderaMythLesson-&gt;И потому каждому, кто достигает совершеннолетия, мы даём собственный парашют. Mi-sa veyra — мой собственный парашют.</li>
+    <li>kaderaMythLesson-&gt;Смерть — не противоположность жизни. Жизнь, начавшаяся в небе, просто заканчивается на земле. Но пока этот день не наступил, канопьер борется изо всех сил, чтобы выжить.</li>
+    <li>kaderaMythLesson-&gt;Мы не можем летать. Поэтому должны продолжать падать.</li>
+  </SAN_KaderaMyth.rules.rulesStrings>
+  <SAN_KaderaVerse.rules.rulesStrings>
+    <li>r_pattern-&gt;«[kaderaVerseA] [kaderaVerseB]»\n\n  — [kaderaVerseSource]</li>
+    <li>kaderaVerseA-&gt;С момента рождения мы падаем.</li>
+    <li>kaderaVerseA-&gt;Тело потеряло небо, но сердце его не забыло.</li>
+    <li>kaderaVerseA-&gt;Нет крыльев — раскрой ткань.</li>
+    <li>kaderaVerseA-&gt;Небо не покинуло нас. Мы лишь упали с него.</li>
+    <li>kaderaVerseA-&gt;Когда открывается дверь, ветер первым зовёт тебя по имени.</li>
+    <li>kaderaVerseA-&gt;Падение — не конец.</li>
+    <li>kaderaVerseA-&gt;Рука, укладывающая парашют, — та же рука, что держится за жизнь.</li>
+    <li>kaderaVerseA-&gt;Оставь страх за дверью. Взять с собой нужно только парашют.</li>
+    <li>kaderaVerseA-&gt;Что началось в небе, завершается по обычаю неба.</li>
+    <li>kaderaVerseA-&gt;Предки оседлали ветер на перепонках. Мы оседлали его на куполах.</li>
+    <li>kaderaVerseB-&gt;Бояться нужно не крушения, а того, что отпустишь жизнь до приземления.</li>
+    <li>kaderaVerseB-&gt;Раскроется — вернёмся живыми; не раскроется — просто завершим последний прыжок.</li>
+    <li>kaderaVerseB-&gt;Пока жив, держись до конца. Na-sere.</li>
+    <li>kaderaVerseB-&gt;Mi-sa veyra, mi-sa velia — мой парашют, моё небо.</li>
+    <li>kaderaVerseB-&gt;Mir kade, mir rede — мы падаем и возвращаемся.</li>
+    <li>kaderaVerseB-&gt;Не позволяй никому падать в одиночку.</li>
+    <li>kaderaVerseB-&gt;Приземлившиеся снова поднимутся, а поднявшиеся снова упадут.</li>
+    <li>kaderaVerseB-&gt;Si avera na-ena, va si kadavie ena — дыхания нет, но жизнь остаётся.</li>
+    <li>kaderaVerseB-&gt;Утраченное небо не возвращают разом — в него прыгают снова и снова.</li>
+    <li>kaderaVerseB-&gt;Земля — для отдыха, небо — для жизни.</li>
+    <li>kaderaVerseSource-&gt;[founder_nameFull], «Записи о первом прыжке»</li>
+    <li>kaderaVerseSource-&gt;слова [founder_nameFull] перед последним прыжком</li>
+    <li>kaderaVerseSource-&gt;классическая клятва Кадеры в переводе [founder_nameFull]</li>
+    <li>kaderaVerseSource-&gt;[founder_nameFull] у двери транспорта</li>
+    <li>kaderaVerseSource-&gt;письмо от [founder_nameFull] к [believer_nameFull]</li>
+    <li>kaderaVerseSource-&gt;из «Утраченного неба»</li>
+    <li>kaderaVerseSource-&gt;высечено на прыжковой вышке, автор неизвестен</li>
+    <li>kaderaVerseSource-&gt;[founder_nameFull] на вручении вейры</li>
+  </SAN_KaderaVerse.rules.rulesStrings>
+</LanguageData>

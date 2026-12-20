@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Rescue_SiteLabel>{0}: лагерь с пленниками</SAN_Rescue_SiteLabel>
+  <SAN_Rescue_LetterLabel>{0} в лагере с пленниками</SAN_Rescue_LetterLabel>
+  <SAN_Rescue_LetterText>Пришла весть, что {0} находится в плену у фракции {1}, во временном лагере (расстояние от нашей колонии: {2} клеток).\n\nДоберитесь туда за {3} дн. и предложите пленнику помощь в камере — и {0} вернётся домой вместе с вами. Идите пешком или спускайтесь с неба.\n\nЕсли ждать слишком долго, пленника перевезут в другое место.</SAN_Rescue_LetterText>
+  <SAN_Rescue_MovedLabel>Лагерь перенесён</SAN_Rescue_MovedLabel>
+  <SAN_Rescue_MovedText>{0} сворачивает лагерь и перевозит пленников в другое место: {1}</SAN_Rescue_MovedText>
+  <SAN_Rescue_Done>Мы вернули наших людей из лагеря фракции {0}.</SAN_Rescue_Done>
+  <SAN_Rescue_ReleasedLabel>Пленники освобождены</SAN_Rescue_ReleasedLabel>
+  <SAN_Rescue_ReleasedText>Фракция {0} больше не воюет с нами. Пленников отпустили из лагеря, и теперь {1} возвращается домой.</SAN_Rescue_ReleasedText>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Kadera_Sacred.description>Упасть с неба — значит прыгнуть в жизнь. Каждый раз, когда раскрывается купол, мы живём снова.</SAN_Kadera_Sacred.description>
+  <SAN_Kadera_Sacred.label>священно</SAN_Kadera_Sacred.label>
+  <SAN_Kadera_Together.description>Никто не падает в одиночку. Только когда подразделение прыгает вместе и вместе приземляется, это Кадера.\n\nРадость, когда число спускающихся вместе достигает {T:SAN_CanopierTuning.togetherMinimum}; после одиночного приземления — пустота.</SAN_Kadera_Together.description>
+  <SAN_Kadera_Together.label>совместное падение</SAN_Kadera_Together.label>
+  <SAN_Neria_Glory.description>Как и предки, павший в небе прошёл древнейший путь до конца. Их имена хранят на древнем языке.\n\nПочитаются товарищи, погибшие при прыжках с неба.</SAN_Neria_Glory.description>
+  <SAN_Neria_Glory.label>слава последнего прыжка</SAN_Neria_Glory.label>
+  <SAN_Neria_NoOneLeft.description>Товарищ, погибший в небе, завершил свой последний прыжок. Но оставить его там — другое дело. Никто не остаётся один.\n\nВсе сильно расстраиваются, если мы покидаем место десантной операции, а тело погибшего товарища остаётся лежать там.</SAN_Neria_NoOneLeft.description>
+  <SAN_Neria_NoOneLeft.label>никто не остаётся один</SAN_Neria_NoOneLeft.label>
+  <SAN_Neria_Process.description>Смерть — не противоположность жизни. Тот, у кого остановилось дыхание, завершил последний прыжок. «Si avera na-ena, va si kadavie ena» — дыхания нет, но жизнь остаётся.\n\nНе сокрушаются от новости или вида смерти колониста. Горе от потери близкого остаётся, но даже оно легче для товарища, умершего после прыжка.</SAN_Neria_Process.description>
+  <SAN_Neria_Process.label>процесс</SAN_Neria_Process.label>
+  <SAN_Sera_Abhorrent.description>Отпускать жизнь и отпускать товарища — величайшее табу. «Na-sere» — не отпускай.\n\nВсе тяжело переживают, когда колониста изгоняют.</SAN_Sera_Abhorrent.description>
+  <SAN_Sera_Abhorrent.label>отвратительно</SAN_Sera_Abhorrent.label>
+  <SAN_Sera_FreeToLeave.description>Свобода быть вместе включает и свободу уйти. Если кто-то покидает нас, это не значит, что мы его отпустили.\n\nНе расстраиваются, когда колониста изгоняют. Но выгнать человека на смерть — другое дело.</SAN_Sera_FreeToLeave.description>
+  <SAN_Sera_FreeToLeave.label>свобода уходить</SAN_Sera_FreeToLeave.label>
+</LanguageData>

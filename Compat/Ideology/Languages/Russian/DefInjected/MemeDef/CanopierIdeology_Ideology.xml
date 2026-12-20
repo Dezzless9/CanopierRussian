@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Meme_Kadera.description>Путь падения. С момента рождения мы уже падаем. Бояться нужно не крушения, а того, что отпустишь жизнь до приземления.\n\nВсе фракции канопьеров разделяют эту веру. Ради чего они прыгают, зависит от ветви, но все ветви стремятся вернуться в небо.</SAN_Meme_Kadera.description>
+  <SAN_Meme_Kadera.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;небесный</li>
+    <li>memeAdjective-&gt;кадерский</li>
+    <li>memeAdjective-&gt;падающий</li>
+    <li>memeAdjective-&gt;куполный</li>
+    <li>memeConcept-&gt;падение</li>
+    <li>memeConcept-&gt;небесный путь</li>
+    <li>memeConcept-&gt;первый прыжок</li>
+    <li>memeConcept-&gt;купол</li>
+    <li>memeConcept-&gt;ветер</li>
+    <li>memeCreed-&gt;Прыжок</li>
+    <li>memeCreed-&gt;Небесный путь</li>
+    <li>memeGod-&gt;Небо</li>
+    <li>memeGod-&gt;Ветер</li>
+    <li>memeGod-&gt;Тот, Кто Прыгнул Первым</li>
+    <li>memeGod-&gt;Кадера</li>
+    <li>memeLeaderNoun-&gt;вари</li>
+    <li>memeLeaderNoun-&gt;начальник десанта</li>
+    <li>memeLeaderAdjective-&gt;небесный</li>
+    <li>memeLeaderAdjective-&gt;первый</li>
+    <li>memeMoralist-&gt;проводник</li>
+    <li>memeMoralist-&gt;плакальщик</li>
+    <li>memeMoralist-&gt;выпускающий</li>
+  </SAN_Meme_Kadera.generalRules.rulesStrings>
+  <SAN_Meme_Kadera.label>Кадера</SAN_Meme_Kadera.label>
+</LanguageData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Magazine_Reload>Перезарядка ({0}/{1})</SAN_Magazine_Reload>
+  <SAN_Magazine_Reloading>Идёт перезарядка ({0}/{1})</SAN_Magazine_Reloading>
+  <SAN_Magazine_ReloadDesc>Сменить магазин в {0} прямо сейчас. Текущий боезапас: {1}/{2}</SAN_Magazine_ReloadDesc>
+  <SAN_Magazine_ReloadingDesc>Смена магазина в {0}. Осталось около {1} с.</SAN_Magazine_ReloadingDesc>
+  <SAN_Magazine_ReloadingReason>Перезарядка уже идёт.</SAN_Magazine_ReloadingReason>
+  <SAN_Magazine_Full>Магазин полон.</SAN_Magazine_Full>
+  <SAN_Magazine_Ammo>Боезапас: {0}/{1}</SAN_Magazine_Ammo>
+  <SAN_Magazine_AmmoReloading>Боезапас: {0}/{1} (перезарядка)</SAN_Magazine_AmmoReloading>
+  <SAN_Settings_Magazine>Боеприпасы оружия канопьеров (применяется сразу)</SAN_Settings_Magazine>
+  <SAN_Settings_MagazineAuto>Автоматически — при боеприпасах другого мода используется он</SAN_Settings_MagazineAuto>
+  <SAN_Settings_MagazineAutoDesc>Если другой мод, например Yayo's Combat, повесил на оружие свои боеприпасы, перезарядкой занимается он; иначе используется магазин этого мода. Так две системы перезарядки не дерутся за одно оружие.</SAN_Settings_MagazineAutoDesc>
+  <SAN_Settings_MagazineAlwaysOwn>Всегда магазин этого мода</SAN_Settings_MagazineAlwaysOwn>
+  <SAN_Settings_MagazineAlwaysOwnDesc>Использовать магазин и перезарядку этого мода, даже если присутствует другой мод. Только для случаев, когда автоматический выбор ошибается — если боеприпасы другого мода тоже включены, оружие перезаряжается дважды.</SAN_Settings_MagazineAlwaysOwnDesc>
+  <SAN_Settings_MagazineOff>Выкл. — боеприпасы не ограничены</SAN_Settings_MagazineOff>
+  <SAN_Settings_MagazineOffDesc>Не использовать магазин этого мода. Если нет боеприпасов другого мода, оружие стреляет без перезарядки.</SAN_Settings_MagazineOffDesc>
+</LanguageData>

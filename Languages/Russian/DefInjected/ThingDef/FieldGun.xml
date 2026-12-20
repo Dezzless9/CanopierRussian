@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_FieldGunBarrel.description>Ствол, установленный на лёгком полевом орудии.</SAN_FieldGunBarrel.description>
+  <SAN_FieldGunBarrel.label>ствол лёгкого полевого орудия</SAN_FieldGunBarrel.label>
+  <SAN_FieldGunBarrel.verbs.Verb_ShootFieldGun.label>ствол лёгкого полевого орудия</SAN_FieldGunBarrel.verbs.Verb_ShootFieldGun.label>
+  <SAN_FieldGunPacked.description>Собрать одно лёгкое полевое орудие, обслуживаемое расчётом из двух человек.\n\nЕго можно разместить только в центре сборочной площадки. После завершения орудие встаёт на площадке. Это не постройка, а боевая единица: расчёт может толкать его, и его перевозят на транспорте и в караванах в готовом виде.</SAN_FieldGunPacked.description>
+  <SAN_FieldGunPacked.label>лёгкое полевое орудие</SAN_FieldGunPacked.label>
+  <SAN_Mote_GunCasing.label>стреляная гильза</SAN_Mote_GunCasing.label>
+  <SAN_Projectile_FieldGunHE.label>фугасный снаряд</SAN_Projectile_FieldGunHE.label>
+  <SAN_Shell_FieldGunHE.description>Фугасный снаряд для лёгкого полевого орудия. Заряд и боевая часть составляют единое целое, поэтому расчёт из двух человек может быстро перезаряжать орудие.\n\nНе подходит к другим орудиям. Складывайте их рядом с орудием — расчёт будет заряжать его сам.</SAN_Shell_FieldGunHE.description>
+  <SAN_Shell_FieldGunHE.label>фугасный снаряд полевого орудия</SAN_Shell_FieldGunHE.label>
+</LanguageData>

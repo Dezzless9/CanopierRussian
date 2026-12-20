@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_MG42MachineGun.description>Пулемёт, прославившийся чудовищно высокой скорострельностью. Тяжёлый и быстро расходует боеприпасы, но его подавляющая мощь не имеет равных.</SAN_Gun_MG42MachineGun.description>
+  <SAN_Gun_MG42MachineGun.label>пулемёт «Кайла»</SAN_Gun_MG42MachineGun.label>
+  <SAN_Gun_MG42MachineGun.verbs.Verb_ShootCanopier.label>пулемёт «Кайла»</SAN_Gun_MG42MachineGun.verbs.Verb_ShootCanopier.label>
+</LanguageData>

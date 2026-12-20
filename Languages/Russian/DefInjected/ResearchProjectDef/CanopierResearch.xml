@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Research_AirborneTransport.description>Позволяет построить воздушный транспорт, способный десантировать войска и грузы на большие расстояния и возвращаться на базу.</SAN_Research_AirborneTransport.description>
+  <SAN_Research_AirborneTransport.label>воздушный транспорт</SAN_Research_AirborneTransport.label>
+  <SAN_Research_AuxiliaryFuelTanks.description>Установить в фюзеляж воздушного транспорта вспомогательные топливные системы, чтобы ещё на ступень повысить эффективность расхода топлива.</SAN_Research_AuxiliaryFuelTanks.description>
+  <SAN_Research_AuxiliaryFuelTanks.label>дополнительные топливные баки</SAN_Research_AuxiliaryFuelTanks.label>
+  <SAN_Research_CommuneGuns.description>Позволяет получить чертежи основного стрелкового оружия Ретара: винтовки «Рети» и пистолета-пулемёта «Реда».</SAN_Research_CommuneGuns.description>
+  <SAN_Research_CommuneGuns.label>чертежи оружия Ретара</SAN_Research_CommuneGuns.label>
+  <SAN_Research_FactionTanks.description>Позволяет получить чертежи трёх башен Ретара и Кадерира, устанавливаемых на корпус воздушного бронеавтомобиля: 45-мм «Ретсетель», 114-мм «Редморта» и 50-мм «Кадерсетель».</SAN_Research_FactionTanks.description>
+  <SAN_Research_FactionTanks.label>чертежи башен фракций</SAN_Research_FactionTanks.label>
+  <SAN_Research_FederationGuns.description>Позволяет получить чертежи лёгкого оружия для десантников: карабина «Кадан» и пистолета-пулемёта «Дера».</SAN_Research_FederationGuns.description>
+  <SAN_Research_FederationGuns.label>чертежи десантного оружия</SAN_Research_FederationGuns.label>
+  <SAN_Research_FieldGun.description>Позволяет построить переносное лёгкое полевое орудие и фугасные снаряды для прямой наводки по вражеским позициям и сооружениям.</SAN_Research_FieldGun.description>
+  <SAN_Research_FieldGun.label>лёгкое полевое орудие</SAN_Research_FieldGun.label>
+  <SAN_Research_Glider.description>Позволяет построить безмоторный штурмовой планер, который поднимается в воздух на буксире за транспортом и отделяется в воздухе, чтобы в одну сторону доставить войска и технику дальше обычной дальности.</SAN_Research_Glider.description>
+  <SAN_Research_Glider.label>штурмовой планер</SAN_Research_Glider.label>
+  <SAN_Research_Kettenkrad.description>Позволяет построить «Варан» — компактный воздушный полугусеничный тягач для быстрой переброски лёгкой артиллерии, боеприпасов и небольших отрядов по полю боя.</SAN_Research_Kettenkrad.description>
+  <SAN_Research_Kettenkrad.label>тягач «Варан»</SAN_Research_Kettenkrad.label>
+  <SAN_Research_Locust.description>Позволяет построить «Велсетель» — бронеавтомобиль с 37-мм орудием, доставляемый на поле боя планером, — и снаряды для него.</SAN_Research_Locust.description>
+  <SAN_Research_Locust.label>воздушный бронеавтомобиль</SAN_Research_Locust.label>
+  <SAN_Research_LongRangeNavigation.description>Позволяет освоить расчёт маршрутов с учётом ветра и высоты, снижая расход топлива воздушного транспорта и увеличивая радиус действия.</SAN_Research_LongRangeNavigation.description>
+  <SAN_Research_LongRangeNavigation.label>дальняя навигация</SAN_Research_LongRangeNavigation.label>
+  <SAN_Research_NationalGuns.description>Позволяет получить чертежи основного стрелкового оружия Кадерира: винтовки «Кадери», штурмовой винтовки «Дерен» и пулемёта «Кайла».</SAN_Research_NationalGuns.description>
+  <SAN_Research_NationalGuns.label>чертежи оружия Кадерира</SAN_Research_NationalGuns.label>
+  <SAN_Research_Radio.description>Восстанавливает основы разрозненной десантной доктрины канопьеров и полевой связи. Служит фундаментом для всех последующих исследований воздушной техники и операций.</SAN_Research_Radio.description>
+  <SAN_Research_Radio.label>основы десанта</SAN_Research_Radio.label>
+  <SAN_Research_Skyhook.description>Позволяет создать оборудование небесного крюка, с помощью которого проходящие транспорты на лету подхватывают людей и грузы с земли. После исследования также открываются задания на эвакуацию застрявших отрядов и медэвакуацию.</SAN_Research_Skyhook.description>
+  <SAN_Research_Skyhook.label>второе восхождение</SAN_Research_Skyhook.label>
+  <SAN_Research_Velvara.description>Позволяет построить 20-мм лёгкое зенитное орудие «Велвара» и зенитные снаряды для борьбы с вражескими десантниками и транспортами.</SAN_Research_Velvara.description>
+  <SAN_Research_Velvara.label>зенитное орудие</SAN_Research_Velvara.label>
+</LanguageData>

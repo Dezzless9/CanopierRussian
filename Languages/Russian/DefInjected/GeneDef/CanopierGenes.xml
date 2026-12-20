@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Canopier_Gene_DropCraving.description>Неодолимая, инстинктивная тяга к самому прыжку с неба. Каждый прыжок с парашютом или с планера её утоляет, но со временем она снова медленно растёт.</SAN_Canopier_Gene_DropCraving.description>
+  <SAN_Canopier_Gene_DropCraving.label>жажда падения</SAN_Canopier_Gene_DropCraving.label>
+  <SAN_Canopier_Gene_DropCraving.labelShortAdj>жаждущий</SAN_Canopier_Gene_DropCraving.labelShortAdj>
+  <SAN_Canopier_Gene_HighMetabolism.description>Быстрый обмен веществ, как у мелких млекопитающих. Он без остатка сжигает съеденное, улучшая метаболизм. И всё же из-за маленького тела канопьеры часто остаются голодными.</SAN_Canopier_Gene_HighMetabolism.description>
+  <SAN_Canopier_Gene_HighMetabolism.label>высокий метаболизм</SAN_Canopier_Gene_HighMetabolism.label>
+  <SAN_Canopier_Gene_HighMetabolism.labelShortAdj>быстрообменный</SAN_Canopier_Gene_HighMetabolism.labelShortAdj>
+  <SAN_Canopier_Gene_LargeEyes.description>Наследие ночных предков: большие глаза, хорошо приспособленные к темноте. В темноте острота зрения и скорость работы не снижаются.</SAN_Canopier_Gene_LargeEyes.description>
+  <SAN_Canopier_Gene_LargeEyes.label>большие глаза (ночное наследие)</SAN_Canopier_Gene_LargeEyes.label>
+  <SAN_Canopier_Gene_LargeEyes.labelShortAdj>большеглазый</SAN_Canopier_Gene_LargeEyes.labelShortAdj>
+  <SAN_Canopier_Gene_LightFrame.description>Полый, лёгкий скелет. Движения быстрые, но сил для удара ровно настолько же меньше.</SAN_Canopier_Gene_LightFrame.description>
+  <SAN_Canopier_Gene_LightFrame.label>лёгкий костяк</SAN_Canopier_Gene_LightFrame.label>
+  <SAN_Canopier_Gene_LightFrame.labelShortAdj>легкокостный</SAN_Canopier_Gene_LightFrame.labelShortAdj>
+  <SAN_Canopier_Gene_MembraneScar.description>След предков, паривших на перепонках. Способность к планированию исчезла полностью, но остался инстинкт, позволяющий гасить удар при падении. Это также генетический маркер канопьерского рода.</SAN_Canopier_Gene_MembraneScar.description>
+  <SAN_Canopier_Gene_MembraneScar.label>рудиментарный шрам перепонки</SAN_Canopier_Gene_MembraneScar.label>
+  <SAN_Canopier_Gene_MembraneScar.labelShortAdj>канопьерский</SAN_Canopier_Gene_MembraneScar.labelShortAdj>
+  <SAN_Canopier_Gene_RudderTail.description>Остаток хвоста, когда-то управлявшего планированием. Он быстро выравнивает тело, поэтому прицеливание становится чуть быстрее и точнее.</SAN_Canopier_Gene_RudderTail.description>
+  <SAN_Canopier_Gene_RudderTail.label>рулевой хвост</SAN_Canopier_Gene_RudderTail.label>
+  <SAN_Canopier_Gene_RudderTail.labelShortAdj>хвостатый</SAN_Canopier_Gene_RudderTail.labelShortAdj>
+  <SAN_Canopier_Gene_SmallStature.description>Маленькое телосложение, как у раткинов. Небольшой рост и проворство помогают уклоняться от ближних атак.</SAN_Canopier_Gene_SmallStature.description>
+  <SAN_Canopier_Gene_SmallStature.label>маленький рост</SAN_Canopier_Gene_SmallStature.label>
+  <SAN_Canopier_Gene_SmallStature.labelShortAdj>малорослый</SAN_Canopier_Gene_SmallStature.labelShortAdj>
+</LanguageData>

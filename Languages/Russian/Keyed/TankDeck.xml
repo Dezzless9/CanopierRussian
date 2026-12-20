@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_TankDeck_Board>Забраться на бронеавтомобиль</SAN_TankDeck_Board>
+  <SAN_TankDeck_BoardDesc>Выберите колониста, чтобы он ехал сверху на бронеавтомобиле. Это не экипаж: они не водят машину и не стреляют. До четырёх человек.\n\nОни находятся на открытом месте и могут пострадать, когда бронеавтомобиль получает попадание. Если кто-то из них выбывает из строя, он падает сам по себе; остальные остаются сверху, пока вы не используете «Слезть с брони».</SAN_TankDeck_BoardDesc>
+  <SAN_TankDeck_CrewFull>Сверху больше нет мест</SAN_TankDeck_CrewFull>
+  <SAN_TankDeck_NotOurCrew>Сверху на бронеавтомобиле могут ехать только колонисты</SAN_TankDeck_NotOurCrew>
+  <SAN_TankDeck_CrewNoPath>{0} не может добраться до бронеавтомобиля</SAN_TankDeck_CrewNoPath>
+  <SAN_TankDeck_NoCrew>Сверху никто не едет</SAN_TankDeck_NoCrew>
+  <SAN_TankDeck_CrewShort>Сверху {0}/{1} ({2})</SAN_TankDeck_CrewShort>
+  <SAN_TankDeck_CrewReady>Сверху: {0}</SAN_TankDeck_CrewReady>
+  <SAN_TankDeck_EjectCrew>Слезть с брони</SAN_TankDeck_EjectCrew>
+  <SAN_TankDeck_EjectCrewDesc>Слезть всем, кто едет сверху. Экипаж остаётся на местах.</SAN_TankDeck_EjectCrewDesc>
+  <SAN_TankDeck_CrewLost>Пассажиры сверху потеряны</SAN_TankDeck_CrewLost>
+  <SAN_TankDeck_CrewDowned>{0} выведен из строя и упал с брони</SAN_TankDeck_CrewDowned>
+  <SAN_TankDeck_CrewMental>Психический срыв заставил {0} слезть с брони</SAN_TankDeck_CrewMental>
+  <SAN_TankDeck_CrewHit>Попадание сбило {0} с брони бронеавтомобиля</SAN_TankDeck_CrewHit>
+  <SAN_TankDeck_Destroyed>Бронеавтомобиль уничтожен, и пассажиры сверху успели спрыгнуть</SAN_TankDeck_Destroyed>
+  <SAN_TankDeck_CrewUnfit>{0} в таком состоянии не может ехать сверху на бронеавтомобиле</SAN_TankDeck_CrewUnfit>
+  <SAN_TankDeck_CrewTooYoung>Возраст {0} не позволяет ехать сверху на бронеавтомобиле</SAN_TankDeck_CrewTooYoung>
+  <SAN_TankDeck_CrewCannotHandle>{0} не может удержаться руками</SAN_TankDeck_CrewCannotHandle>
+  <SAN_TankDeck_RepairWhileDrafted>Бронеавтомобиль с экипажем ремонтировать нельзя</SAN_TankDeck_RepairWhileDrafted>
+  <SAN_TankDeck_Repaired>Бронеавтомобиль отремонтирован</SAN_TankDeck_Repaired>
+  <SAN_TankDeck_Deploy>Вывести бронеавтомобиль</SAN_TankDeck_Deploy>
+  <SAN_TankDeck_DeployDesc>Поставить готовый бронеавтомобиль на землю рядом с этим местом.</SAN_TankDeck_DeployDesc>
+  <SAN_TankDeck_DeployNoRoom>Здесь негде поставить бронеавтомобиль</SAN_TankDeck_DeployNoRoom>
+  <SAN_TankDeck_DeployNoMap>Здесь бронеавтомобиль поставить нельзя</SAN_TankDeck_DeployNoMap>
+  <SAN_TankDeck_UnderFire>Бронеавтомобиль попал под обстрел, и пассажиры сверху спрыгнули</SAN_TankDeck_UnderFire>
+  <SAN_TankDeck_Immobile>Бронеавтомобиль не может двигаться: {0} — уничтожено</SAN_TankDeck_Immobile>
+  <SAN_TankDeck_GunLost>Бронеавтомобиль не может стрелять: {0} — уничтожено</SAN_TankDeck_GunLost>
+</LanguageData>

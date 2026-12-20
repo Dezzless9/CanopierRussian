@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_RadioTrade_Option>Радиоторговля</SAN_RadioTrade_Option>
+  <SAN_RadioTrade_NoStock>Они не торгуют по радио</SAN_RadioTrade_NoStock>
+  <SAN_RadioTrade_Hostile>Враждебны — торговли нет</SAN_RadioTrade_Hostile>
+  <SAN_RadioTrade_NoBeacon>Нужен торговый радиомаяк под питанием (или орбитальный торговый маяк)</SAN_RadioTrade_NoBeacon>
+  <SAN_RadioTrade_NoHook>Нужен грузовой крюк под открытым небом</SAN_RadioTrade_NoHook>
+  <SAN_RadioTrade_Booked>{FACTION_name}: сделка подтверждена. Проданное загружено на грузовой крюк; их транспорт прибудет за ним примерно через {HOURS} ч. и сбросит на парашютах купленное.</SAN_RadioTrade_Booked>
+  <SAN_RadioTrade_Arrived>Транспорт фракции {FACTION_name} над грузовым крюком — сбрасывает на парашютах купленное.</SAN_RadioTrade_Arrived>
+  <SAN_RadioTrade_ArrivedPickup>Транспорт фракции {FACTION_name} идёт за грузом на грузовом крюке.</SAN_RadioTrade_ArrivedPickup>
+  <SAN_RadioTrade_Snatched>Транспорт фракции {FACTION_name} подхватил груз с грузового крюка.</SAN_RadioTrade_Snatched>
+  <SAN_CargoHook_Roofed>Под крышей — транспорт не сможет его подхватить</SAN_CargoHook_Roofed>
+  <SAN_CargoHook_Loaded>Загружено стопок: {0}</SAN_CargoHook_Loaded>
+  <SAN_CargoHook_Next>Следующий транспорт: через {0}</SAN_CargoHook_Next>
+  <SAN_CargoHook_Empty>Пусто. Торгуйте по полевой рации, и проданное будет загружено сюда.</SAN_CargoHook_Empty>
+</LanguageData>

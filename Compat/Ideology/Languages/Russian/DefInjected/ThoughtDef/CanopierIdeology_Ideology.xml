@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_KaderaAlone.stages.0.description>Рядом никого не было. Падать в одиночку — это не прыжок.</SAN_KaderaAlone.stages.0.description>
+  <SAN_KaderaAlone.stages.0.label>одинокое падение</SAN_KaderaAlone.stages.0.label>
+  <SAN_KaderaLanded_Sacred.stages.0.description>Я падаю с неба и касаюсь земли. Падение — не конец; просто оставалось место, где приземлиться.</SAN_KaderaLanded_Sacred.stages.0.description>
+  <SAN_KaderaLanded_Sacred.stages.0.label>завершение Кадеры</SAN_KaderaLanded_Sacred.stages.0.label>
+  <SAN_KaderaTogether.stages.0.description>Mir kade, mir rede. Мы падали вместе — и вместе коснулись земли.</SAN_KaderaTogether.stages.0.description>
+  <SAN_KaderaTogether.stages.0.label>падение вместе</SAN_KaderaTogether.stages.0.label>
+  <SAN_LastDrop_Glory.stages.0.description>Si ner-kadeta. Путь начался в небе и завершился по обычаю неба. Предки встретят его.</SAN_LastDrop_Glory.stages.0.description>
+  <SAN_LastDrop_Glory.stages.0.label>славный последний прыжок</SAN_LastDrop_Glory.stages.0.label>
+  <SAN_LeftBehind.stages.0.description>Товарищ всё ещё лежит там. Мы оставили его. А ведь говорили, что никого не оставляют в одиночестве.</SAN_LeftBehind.stages.0.description>
+  <SAN_LeftBehind.stages.0.label>оставленный товарищ</SAN_LeftBehind.stages.0.label>
+  <SAN_Sera_LetGo.stages.0.description>Мы отпустили товарища. Na-sere — нас учили никогда не отпускать.</SAN_Sera_LetGo.stages.0.description>
+  <SAN_Sera_LetGo.stages.0.label>отпускание товарища</SAN_Sera_LetGo.stages.0.label>
+</LanguageData>

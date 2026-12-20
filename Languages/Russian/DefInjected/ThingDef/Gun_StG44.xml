@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_StG44Rifle.description>Ранний образец штурмовой винтовки под патрон промежуточной мощности между винтовочным и пистолетным. На средней дистанции сочетает автоматический огонь с точностью.</SAN_Gun_StG44Rifle.description>
+  <SAN_Gun_StG44Rifle.label>штурмовая винтовка «Дерен»</SAN_Gun_StG44Rifle.label>
+  <SAN_Gun_StG44Rifle.verbs.Verb_ShootCanopier.label>штурмовая винтовка «Дерен»</SAN_Gun_StG44Rifle.verbs.Verb_ShootCanopier.label>
+</LanguageData>

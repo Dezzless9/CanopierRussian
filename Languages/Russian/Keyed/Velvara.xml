@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Velvara_Board>Назначить расчёт</SAN_Velvara_Board>
+  <SAN_Velvara_BoardDesc>Направьте колониста занять место у зенитного орудия. Оно стреляет, когда на борту {0} чел.; второй номер заряжает за наводчика, и очереди идут чаще.</SAN_Velvara_BoardDesc>
+  <SAN_Velvara_CrewFull>Все места заняты</SAN_Velvara_CrewFull>
+  <SAN_Velvara_NotOurCrew>Обслуживать зенитное орудие могут только колонисты</SAN_Velvara_NotOurCrew>
+  <SAN_Velvara_CrewPacifist>{0} не может применять насилие и потому не может обслуживать зенитное орудие</SAN_Velvara_CrewPacifist>
+  <SAN_Velvara_CrewNoPath>{0} не может добраться до зенитного орудия</SAN_Velvara_CrewNoPath>
+  <SAN_Velvara_NoCrew>Для движения и стрельбы нужно {0} чел. на борту</SAN_Velvara_NoCrew>
+  <SAN_Velvara_CrewShort>Расчёт {0}/{1} — людей не хватает ({2})</SAN_Velvara_CrewShort>
+  <SAN_Velvara_CrewReady>Расчёт укомплектован: {0}</SAN_Velvara_CrewReady>
+  <SAN_Velvara_EjectCrew>Снять расчёт</SAN_Velvara_EjectCrew>
+  <SAN_Velvara_EjectCrewDesc>Снять с зенитного орудия весь расчёт.</SAN_Velvara_EjectCrewDesc>
+  <SAN_Velvara_CrewLost>Один из расчёта выбыл, и зенитное орудие остановилось</SAN_Velvara_CrewLost>
+  <SAN_Velvara_CrewDowned>{0} выведен из строя, и расчёт зенитного орудия оставил его</SAN_Velvara_CrewDowned>
+  <SAN_Velvara_CrewMental>У {0} случился психический срыв, и расчёт зенитного орудия оставил его</SAN_Velvara_CrewMental>
+  <SAN_Velvara_CrewHit>Ранение у орудия вывело {0} из строя, и расчёт зенитного орудия оставил его</SAN_Velvara_CrewHit>
+  <SAN_Velvara_Destroyed>Зенитное орудие уничтожено, а его расчёт успел выбраться</SAN_Velvara_Destroyed>
+  <SAN_Velvara_Deploy>Развернуть</SAN_Velvara_Deploy>
+  <SAN_Velvara_DeployDesc>Опустите опоры лафета и разверните орудие. После развёртывания оно может стрелять, но не может двигаться, пока его снова не свернут. Орудие вращается на лафете на полный круг, поэтому отдельно наводить его не требуется.</SAN_Velvara_DeployDesc>
+  <SAN_Velvara_DeployNoRoom>Здесь негде развернуть зенитное орудие</SAN_Velvara_DeployNoRoom>
+  <SAN_Velvara_DeployNoMap>Здесь зенитное орудие развернуть нельзя</SAN_Velvara_DeployNoMap>
+  <SAN_Velvara_RepairWhileDrafted>Зенитное орудие с расчётом ремонтировать нельзя</SAN_Velvara_RepairWhileDrafted>
+  <SAN_Velvara_Repaired>Зенитное орудие отремонтировано</SAN_Velvara_Repaired>
+  <SAN_Velvara_Fold>Свернуть</SAN_Velvara_Fold>
+  <SAN_Velvara_FoldDesc>Поднимите опоры и поставьте орудие обратно на колёса. Расчёт может толкать его, а тягач «Варан» — буксировать; в сложенном виде оно не стреляет.</SAN_Velvara_FoldDesc>
+  <SAN_Velvara_Folding>Сворачиваем зенитное орудие</SAN_Velvara_Folding>
+  <SAN_Velvara_Deploying>Разворачиваем зенитное орудие</SAN_Velvara_Deploying>
+  <SAN_Velvara_FoldedReady>Сложено — можно двигать, нельзя стрелять ({0})</SAN_Velvara_FoldedReady>
+  <SAN_Velvara_MustFoldToMove>Чтобы зенитное орудие двигалось, его нужно свернуть</SAN_Velvara_MustFoldToMove>
+  <SAN_Velvara_BusyHeaving>Расчёт сворачивает или разворачивает зенитное орудие</SAN_Velvara_BusyHeaving>
+  <SAN_Velvara_CrewUnfit>{0} в таком состоянии не может обслуживать зенитное орудие</SAN_Velvara_CrewUnfit>
+  <SAN_Velvara_CrewTooYoung>Возраст {0} не позволяет работать с зенитным орудием</SAN_Velvara_CrewTooYoung>
+  <SAN_Velvara_CrewCannotShoot>{0} не умеет стрелять и не может обслуживать зенитное орудие</SAN_Velvara_CrewCannotShoot>
+  <SAN_Velvara_CrewCannotHandle>У {0} не хватает ловкости рук, чтобы работать с зенитным орудием</SAN_Velvara_CrewCannotHandle>
+  <SAN_Velvara_CrewCannotSee>{0} слишком плохо видит, чтобы наводить зенитное орудие</SAN_Velvara_CrewCannotSee>
+  <SAN_Velvara_NoShellLoaded>Магазин пуст — боец расчёта идёт за зенитными снарядами</SAN_Velvara_NoShellLoaded>
+  <SAN_Velvara_LoaderOut>{0} отправился за зенитными снарядами</SAN_Velvara_LoaderOut>
+  <SAN_Velvara_NoShellsAnywhere>Нет зенитных снарядов, которые можно было бы принести</SAN_Velvara_NoShellsAnywhere>
+  <SAN_Velvara_Designate>Огонь</SAN_Velvara_Designate>
+  <SAN_Velvara_DesignateDesc>Постоянно стрелять по выбранной цели или точке. Подойдёт всё, что в пределах дальности, — орудие поворачивается к цели и держит её, пока приказ не отменят.\n\nЕсли цель не указана, орудие всё равно стреляет само по врагам в пределах дальности. Чтобы это прекратить, выключите «Стрелять по усмотрению».</SAN_Velvara_DesignateDesc>
+  <SAN_Velvara_StopFiring>Прекратить огонь</SAN_Velvara_StopFiring>
+  <SAN_Velvara_StopFiringDesc>Отменить приказ о стрельбе.\n\nЕсли «Стрелять по усмотрению» включено, орудие всё равно стреляет само по врагам в пределах дальности.</SAN_Velvara_StopFiringDesc>
+  <SAN_Velvara_FiringOnOrders>Ведёт огонь по указанной цели</SAN_Velvara_FiringOnOrders>
+  <SAN_Velvara_TargetOutOfRange>Цель вне дальности зенитного орудия</SAN_Velvara_TargetOutOfRange>
+  <SAN_Velvara_MustDeployToFire>Чтобы стрелять, зенитное орудие нужно развернуть</SAN_Velvara_MustDeployToFire>
+  <SAN_Velvara_Traverse>Навести орудие</SAN_Velvara_Traverse>
+  <SAN_Velvara_TraverseDesc>Зенитное орудие поворачивается на лафете на полный круг, поэтому наводить его не требуется.</SAN_Velvara_TraverseDesc>
+  <SAN_Velvara_TraverseWhileFolded>Сложенное зенитное орудие повернуть нельзя</SAN_Velvara_TraverseWhileFolded>
+  <SAN_Velvara_Traversing>Поворачиваем орудие</SAN_Velvara_Traversing>
+  <SAN_Velvara_TargetOutOfArc>Зенитное орудие не может туда достать</SAN_Velvara_TargetOutOfArc>
+  <SAN_Velvara_EngagingSky>Стрельба по небу: {0}</SAN_Velvara_EngagingSky>
+  <SAN_Velvara_SkyParatrooper>десантник {0}</SAN_Velvara_SkyParatrooper>
+  <SAN_Velvara_SkyGlider>вражеский планер</SAN_Velvara_SkyGlider>
+  <SAN_Velvara_SkyTransport>вражеский транспорт</SAN_Velvara_SkyTransport>
+  <SAN_Velvara_SkyPod>вражеская транспортная капсула</SAN_Velvara_SkyPod>
+  <SAN_Velvara_GliderBrokeUp>Один из планеров фракции {0} развалился в воздухе от зенитного огня. Никто из тех, кто был на борту, не выжил.</SAN_Velvara_GliderBrokeUp>
+  <SAN_Velvara_TransportHit>Вражеский транспорт, получивший попадание зенитного огня, разворачивается, оставляя за собой дым. {0} чел. так и не успели его покинуть.</SAN_Velvara_TransportHit>
+  <SAN_Velvara_TransportHitAll>Вражеский транспорт, получивший попадание зенитного огня, пролетает мимо, оставляя за собой дым.</SAN_Velvara_TransportHitAll>
+  <SAN_Velvara_TransportDownLabel>Вражеский транспорт сбит</SAN_Velvara_TransportDownLabel>
+  <SAN_Velvara_TransportDownText>Наши зенитные орудия сбили вражеский транспорт. Он упал на карте и горит. Те, кто был на борту, всё-таки успели прыгнуть с падающей машины; вместе с ней упал только пилот.\n\nИз обломков можно добыть сталь и компоненты.</SAN_Velvara_TransportDownText>
+  <SAN_Velvara_OurTransportHitAll>Наш транспорт получил попадание от вражеской ПВО и тянет за собой дым. Отряд всё равно прыгает.</SAN_Velvara_OurTransportHitAll>
+  <SAN_Velvara_OurTransportDownLabel>Наш транспорт сбит</SAN_Velvara_OurTransportDownLabel>
+  <SAN_Velvara_OurTransportDownText>{0} получил попадание от вражеской ПВО и упал на этой карте. Самолёт потерян.\n\nОтряд всё равно прыгнул с падающей машины. Людей из кабины ({1} чел.) выбросило вокруг обломков, и {2} из них живы — они ранены, и их нужно быстро доставить к нам.\n\nИз обломков можно добыть немного стали и компонентов.</SAN_Velvara_OurTransportDownText>
+  <SAN_Velvara_AirRaidAlarm>Воздушная тревога: враги идут с неба. Наводчики направляются к зенитным орудиям.</SAN_Velvara_AirRaidAlarm>
+  <SAN_Velvara_AlarmLine>Воздушная тревога</SAN_Velvara_AlarmLine>
+  <SAN_Velvara_GunnerIs>Наводчик: {0}</SAN_Velvara_GunnerIs>
+  <SAN_Velvara_GunnerNoWork>(работа «ПВО» отключена — не придёт)</SAN_Velvara_GunnerNoWork>
+  <SAN_Velvara_NoGunnerCandidates>Нет колониста, которого можно назначить наводчиком этого орудия</SAN_Velvara_NoGunnerCandidates>
+  <SAN_Settings_AirRaidCallsGunners>Воздушная тревога вызывает расчёты зенитных орудий (по умолчанию: вкл.)</SAN_Settings_AirRaidCallsGunners>
+  <SAN_Settings_AirRaidCallsGunnersDesc>Когда включено, при появлении врагов с неба (дымовая метка, транспорт, десантники, планеры, транспортные капсулы) назначенные наводчик и заряжающий каждого зенитного орудия идут к нему по работе «ПВО» — при необходимости их будят или отрывают от отдыха. Когда тревога кончается, они уходят с орудия. Когда выключено, никто не вызывается (их по-прежнему можно посадить вручную). Применяется сразу.</SAN_Settings_AirRaidCallsGunnersDesc>
+  <SAN_Velvara_LocatorHeard>Звукоулавливатель: шум моторов с направления «{0}» — {1} примерно через {2} с.</SAN_Velvara_LocatorHeard>
+  <SAN_Velvara_HeardTransport>вражеский транспорт</SAN_Velvara_HeardTransport>
+  <SAN_Velvara_HeardGliders>волна вражеских планеров</SAN_Velvara_HeardGliders>
+  <SAN_Velvara_DirN>север</SAN_Velvara_DirN>
+  <SAN_Velvara_DirNE>северо-восток</SAN_Velvara_DirNE>
+  <SAN_Velvara_DirE>восток</SAN_Velvara_DirE>
+  <SAN_Velvara_DirSE>юго-восток</SAN_Velvara_DirSE>
+  <SAN_Velvara_DirS>юг</SAN_Velvara_DirS>
+  <SAN_Velvara_DirSW>юго-запад</SAN_Velvara_DirSW>
+  <SAN_Velvara_DirW>запад</SAN_Velvara_DirW>
+  <SAN_Velvara_DirNW>северо-запад</SAN_Velvara_DirNW>
+  <SAN_Velvara_LocatorListening>Слушаем небо — тихо</SAN_Velvara_LocatorListening>
+  <SAN_Velvara_LocatorLast>Последний раз слышали: {0} ({1} назад)</SAN_Velvara_LocatorLast>
+  <SAN_Velvara_LocatorNotHome>Это не домашняя карта — не слушаем</SAN_Velvara_LocatorNotHome>
+  <SAN_Velvara_SearchlightOn>Вкл. — ночью цели в небе в пределах {0} клеток поражаются как днём</SAN_Velvara_SearchlightOn>
+  <SAN_Velvara_SearchlightOff>Выкл. — ночью зенитный огонь без подсветки</SAN_Velvara_SearchlightOff>
+  <SAN_Velvara_OurGliderBrokeUp>От зенитного огня один из наших планеров развалился в воздухе. Никто из находившихся на борту не выжил.</SAN_Velvara_OurGliderBrokeUp>
+  <SAN_Velvara_CrewCommand>Расчёт зенитного орудия</SAN_Velvara_CrewCommand>
+  <SAN_Velvara_CrewCommandDesc>Назначьте наводчика и заряжающего этого зенитного орудия (как пилота и второго пилота транспорта). Когда звучит воздушная тревога, они приходят к этому орудию по работе «ПВО» и садятся на него, а когда тревога кончается — сходят. Если они спят или отдыхают, тревога будит и отправляет их (небольшой удар по настроению, раз в день).\n\nСтреляет один наводчик; с заряжающим очереди идут чаще. Колонист занимает только одно место на одном орудии.</SAN_Velvara_CrewCommandDesc>
+  <SAN_Velvara_GunnerSlot>Наводчик</SAN_Velvara_GunnerSlot>
+  <SAN_Velvara_LoaderSlot>Заряжающий</SAN_Velvara_LoaderSlot>
+  <SAN_Velvara_SlotEmpty>(пусто)</SAN_Velvara_SlotEmpty>
+  <SAN_Velvara_ClearSlot>Снять</SAN_Velvara_ClearSlot>
+  <SAN_Velvara_CrewCandidate>{0} (Стрельба {1})</SAN_Velvara_CrewCandidate>
+  <SAN_Velvara_CrewElsewhere>— в расчёте: {0}</SAN_Velvara_CrewElsewhere>
+  <SAN_Velvara_CrewLine>Наводчик: {0} · Заряжающий: {1}</SAN_Velvara_CrewLine>
+  <SAN_Velvara_CrewWindowNote>Когда звучит воздушная тревога, они приходят по работе «ПВО» — по её приоритету во вкладке работы, прерывая то, чем заняты. Если они спят или отдыхают, их будят и отправляют. Стреляет один наводчик; с заряжающим перерыв между очередями сокращается на {0} с.</SAN_Velvara_CrewWindowNote>
+  <SAN_Velvara_Immobile>Зенитное орудие не может двигаться: {0} — уничтожено</SAN_Velvara_Immobile>
+  <SAN_Velvara_GunLost>Зенитное орудие не может стрелять: {0} — уничтожено</SAN_Velvara_GunLost>
+</LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_AssemblyYard_Build>Собрать технику</SAN_AssemblyYard_Build>
+  <SAN_AssemblyYard_BuildDesc>Выберите, какую технику собрать на этом дворе. Когда материалы доставлены, колонисты собирают её в центре двора.</SAN_AssemblyYard_BuildDesc>
+  <SAN_AssemblyYard_Busy>На дворе уже собирается техника</SAN_AssemblyYard_Busy>
+  <SAN_AssemblyYard_VehicleInTheWay>Сначала уберите машину со двора</SAN_AssemblyYard_VehicleInTheWay>
+  <SAN_AssemblyYard_MustPlaceOnYard>Можно разместить только в центре сборочной площадки</SAN_AssemblyYard_MustPlaceOnYard>
+  <SAN_AssemblyYard_Overlap>Пересекается с другим сборочной площадкой</SAN_AssemblyYard_Overlap>
+  <SAN_AssemblyYard_Blocked>Пересекается с постройкой, через которую нельзя пройти</SAN_AssemblyYard_Blocked>
+  <SAN_AssemblyYard_NeedResearch>Требуется исследование: {0}</SAN_AssemblyYard_NeedResearch>
+  <SAN_AssemblyYard_Assembling>Сборка: {0} ({1})</SAN_AssemblyYard_Assembling>
+  <SAN_AssemblyYard_NoVehicle>На дворе нет машины</SAN_AssemblyYard_NoVehicle>
+  <SAN_AssemblyYard_NotOurs>Не наша машина</SAN_AssemblyYard_NotOurs>
+  <SAN_AssemblyYard_CrewStuck>Не удалось вывести всех из {0}</SAN_AssemblyYard_CrewStuck>
+  <SAN_AssemblyYard_CannotDisassemble>{0} нельзя разобрать</SAN_AssemblyYard_CannotDisassemble>
+  <SAN_AssemblyYard_CannotRetrofit>Эту башню нельзя установить на {0}</SAN_AssemblyYard_CannotRetrofit>
+  <SAN_AssemblyYard_KitNeedsVehicle>На дворе должен стоять бронеавтомобиль для замены башни</SAN_AssemblyYard_KitNeedsVehicle>
+  <SAN_AssemblyYard_KitNoVehicle>{0}: бронеавтомобиля для установки башни нет, материалы возвращены</SAN_AssemblyYard_KitNoVehicle>
+  <SAN_AssemblyYard_Disassemble>Разобрать технику</SAN_AssemblyYard_Disassemble>
+  <SAN_AssemblyYard_DisassembleDesc>Разобрать {0}. Все, кто на борту, высаживаются, колонист разбирает машину как строительную работу, и возвращается половина материалов. Груз и снаряды с борта выгружаются рядом со двором.</SAN_AssemblyYard_DisassembleDesc>
+  <SAN_AssemblyYard_Retrofit>Заменить башню</SAN_AssemblyYard_Retrofit>
+  <SAN_AssemblyYard_RetrofitDesc>Заменить башню {0} на башню другого бронеавтомобиля. Когда материалы новой башни доставлены, колонист устанавливает её, и возвращается половина материалов старой башни. Прочность, топливо и снаряды сохраняются.</SAN_AssemblyYard_RetrofitDesc>
+  <SAN_AssemblyYard_CancelDisassemble>Отменить разбор техники</SAN_AssemblyYard_CancelDisassemble>
+  <SAN_AssemblyYard_CancelRetrofit>Отменить замену башни</SAN_AssemblyYard_CancelRetrofit>
+  <SAN_AssemblyYard_CancelDesc>Остановить работу и вернуть машину на двор в прежнем виде. Привезённые для замены башни материалы возвращаются.</SAN_AssemblyYard_CancelDesc>
+  <SAN_AssemblyYard_Disassembling>Разбор техники: {0} ({1})</SAN_AssemblyYard_Disassembling>
+  <SAN_AssemblyYard_Retrofitting>Замена башни: {0} → {1} ({2})</SAN_AssemblyYard_Retrofitting>
+  <SAN_AssemblyYard_Disassembled>Разбор {0} завершён</SAN_AssemblyYard_Disassembled>
+  <SAN_AssemblyYard_Retrofitted>Теперь {0} — это {1}</SAN_AssemblyYard_Retrofitted>
+  <SAN_AssemblyYard_NoPower>На сборочной площадке нет электроэнергии</SAN_AssemblyYard_NoPower>
+</LanguageData>

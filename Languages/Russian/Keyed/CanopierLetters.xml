@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Letter_Close_Job>Закрыть</SAN_Letter_Close_Job>
+  <SAN_Letter_Postpone_Job>Отложить</SAN_Letter_Postpone_Job>
+  <SAN_Letter_Close_HQDemand>Закрыть</SAN_Letter_Close_HQDemand>
+  <SAN_Letter_Postpone_HQDemand>Отложить</SAN_Letter_Postpone_HQDemand>
+  <SAN_Letter_Close_HQRansom>Закрыть</SAN_Letter_Close_HQRansom>
+  <SAN_Letter_Postpone_HQRansom>Отложить</SAN_Letter_Postpone_HQRansom>
+</LanguageData>

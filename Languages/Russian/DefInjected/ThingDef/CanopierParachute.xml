@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Apparel_Parachute.description>Стандартный парашют, изготовленный по спецификации Ретара. Все носят одинаковые парашюты, и каждый может починить парашют соседа.\n\nПрыгать можно и без парашюта, но с ним вероятность происшествия при приземлении снижается вдвое. Если сшить его из парашютной ткани, он снижает её максимум на {T:SAN_CanopierTuning.clothMishapFactor|*0.5;1-;%}. Его можно носить вместе с другими сумками.</SAN_Apparel_Parachute.description>
+  <SAN_Apparel_Parachute.label>штатный парашют</SAN_Apparel_Parachute.label>
+  <SAN_Apparel_Parachute_National.description>Парашют, который кадериры изготавливают в точности по образцу предков. Основной купол за спиной и запасной на груди — если один не раскроется, будет другой.\n\nСнижает вероятность происшествий при приземлении на 70%. Самый тяжёлый и самый дорогой. Его носят кадериры, а также продают их торговые караваны.</SAN_Apparel_Parachute_National.description>
+  <SAN_Apparel_Parachute_National.label>основной и запасной парашют</SAN_Apparel_Parachute_National.label>
+</LanguageData>

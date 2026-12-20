@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_AirDefense.description>Если колонист назначен наводчиком или заряжающим зенитного орудия, то при сигнале воздушной тревоги он идёт и встаёт к этому орудию. Дело срочное, поэтому он бросает начатое; если спит или отдыхает, тревога разбудит и позовёт его. По окончании тревоги он уходит. Колонистам, не назначенным на орудие, работа не выдаётся.</SAN_AirDefense.description>
+  <SAN_AirDefense.gerundLabel>обслуживание зенитных орудий</SAN_AirDefense.gerundLabel>
+  <SAN_AirDefense.labelShort>ПВО</SAN_AirDefense.labelShort>
+  <SAN_AirDefense.pawnLabel>зенитчик</SAN_AirDefense.pawnLabel>
+  <SAN_AirDefense.verb>обслуживать зенитные орудия</SAN_AirDefense.verb>
+</LanguageData>

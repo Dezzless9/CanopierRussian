@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_VeyraCeremony.roles.0.label>вручающий</SAN_VeyraCeremony.roles.0.label>
+  <SAN_VeyraCeremony.roles.1.label>получатель</SAN_VeyraCeremony.roles.1.label>
+  <SAN_VeyraCeremony.roles.1.missingDesc>тот, кто получит парашют</SAN_VeyraCeremony.roles.1.missingDesc>
+  <SAN_VeyraCeremony.spectatorGerund>наблюдение</SAN_VeyraCeremony.spectatorGerund>
+  <SAN_VeyraCeremony.spectatorsLabel>зрители</SAN_VeyraCeremony.spectatorsLabel>
+</LanguageData>
