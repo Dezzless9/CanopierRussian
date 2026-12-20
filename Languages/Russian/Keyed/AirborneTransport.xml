@@ -58,6 +58,22 @@
   <SAN_AirborneTransport_BookedFor>Есть бронь на рейс ({0}). Сначала отмените бронь.</SAN_AirborneTransport_BookedFor>
   <SAN_AirborneTransport_CancelBooking>Отменить забронированный рейс</SAN_AirborneTransport_CancelBooking>
   <SAN_AirborneTransport_CancelBookingDesc>Отменяет рейс, забронированный за этим транспортом (подхват, разведка, медэвакуация или доставка). Всё, что было погружено для доставки, будет выгружено.</SAN_AirborneTransport_CancelBookingDesc>
+  <SAN_AirborneTransport_Relocate>Переместить</SAN_AirborneTransport_Relocate>
+  <SAN_AirborneTransport_RelocateDesc>Перемещает транспорт в другое место на этой карте. Когда назначенный экипаж будет на борту, транспорт взлетит и сядет в выбранном месте, развернувшись в выбранную сторону. Груз остаётся на борту; люди выходят после посадки.\n\nТратит {0} химтоплива. Место должно быть свободным и без крыши.</SAN_AirborneTransport_RelocateDesc>
+  <SAN_AirborneTransport_RelocateCancel>Отменить перемещение</SAN_AirborneTransport_RelocateCancel>
+  <SAN_AirborneTransport_RelocateCancelDesc>Отменяет перемещение. Всё, что уже погружено, остаётся на борту.</SAN_AirborneTransport_RelocateCancelDesc>
+  <SAN_AirborneTransport_RelocateTurnKeys>{0}/{1}: поворот</SAN_AirborneTransport_RelocateTurnKeys>
+  <SAN_AirborneTransport_RelocateBooked>Транспорт переместится в выбранное место, как только {0} будет на борту.</SAN_AirborneTransport_RelocateBooked>
+  <SAN_AirborneTransport_RelocateCancelled>Перемещение транспорта отменено.</SAN_AirborneTransport_RelocateCancelled>
+  <SAN_AirborneTransport_RelocateCancelledWhy>Перемещение транспорта отменено: {0}</SAN_AirborneTransport_RelocateCancelledWhy>
+  <SAN_AirborneTransport_RelocateInspect>Перемещение: {0}</SAN_AirborneTransport_RelocateInspect>
+  <SAN_AirborneTransport_RelocateWaitingCrew>ожидание, пока экипаж поднимется на борт</SAN_AirborneTransport_RelocateWaitingCrew>
+  <SAN_AirborneTransport_RelocateWaitingCooldown>подготовка к вылету (осталось {0})</SAN_AirborneTransport_RelocateWaitingCooldown>
+  <SAN_AirborneTransport_RelocateFuelShort>Для перемещения нужно {0} химтоплива (в наличии {1}).</SAN_AirborneTransport_RelocateFuelShort>
+  <SAN_AirborneTransport_RelocateSameSpot>Транспорт уже на этом месте.</SAN_AirborneTransport_RelocateSameSpot>
+  <SAN_AirborneTransport_RelocateSpotBlocked>Транспорт не может там сесть: место под крышей или загорожено деревом либо постройкой.</SAN_AirborneTransport_RelocateSpotBlocked>
+  <SAN_AirborneTransport_RelocateGliderHitched>Нельзя переместить транспорт, пока к нему прицеплен планер.</SAN_AirborneTransport_RelocateGliderHitched>
+  <SAN_AirborneTransport_RelocateTurnedBack>Выбранное место оказалось загорожено, поэтому транспорт вернулся на прежнее место.</SAN_AirborneTransport_RelocateTurnedBack>
   <SAN_AirborneTransport_CoPilotNotAboard>Второй пилот {0} ещё не на борту. Самолёт взлетает только после того, как весь назначенный экипаж будет на борту.</SAN_AirborneTransport_CoPilotNotAboard>
   <SAN_AirborneTransport_VisitNeedsPassengers>Для визита нужен хотя бы один колонист на борту, кроме экипажа, способный возглавить караван (не сбитый с ног, не пленник и не раб). Если караван формировать не из кого, то и груз нести некому.</SAN_AirborneTransport_VisitNeedsPassengers>
   <SAN_AirborneTransport_VisitNoPassengers>На борту не нашлось никого, кто мог бы посетить {0}; самолёт летит домой с грузом.</SAN_AirborneTransport_VisitNoPassengers>

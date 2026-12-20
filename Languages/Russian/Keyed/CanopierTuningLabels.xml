@@ -626,6 +626,8 @@
   <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Desc>Сколько времени вылет небесного крюка (подхвата на аэростаты) остаётся забронированным, пока экипаж не может подняться на борт. После этого бронь снимается.</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Desc>
   <SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks>Окно разгрузки после посадки</SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks>
   <SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks_Desc>Сколько времени севший транспорт продолжает пытаться разгрузиться. После этого он прекращает, даже если груз остался.</SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_relocateFuel>Топливо на перемещение</SAN_Tuning_SAN_TransportTuning_relocateFuel>
+  <SAN_Tuning_SAN_TransportTuning_relocateFuel_Desc>Сколько химтоплива расходуется при каждом перемещении транспорта в другое место на той же карте.</SAN_Tuning_SAN_TransportTuning_relocateFuel_Desc>
   <SAN_Tuning_SAN_TransportTuning_copilotShare>Доля навыка второго пилота</SAN_Tuning_SAN_TransportTuning_copilotShare>
   <SAN_Tuning_SAN_TransportTuning_copilotShare_Desc>Доля навыка пилотирования второго пилота, добавляемая к навыку пилотирования (50% — половина). Чем выше, тем сильнее второй пилот снижает число происшествий.</SAN_Tuning_SAN_TransportTuning_copilotShare_Desc>
   <SAN_Tuning_SAN_TransportTuning_shotDownJumpGapTicks>Интервал выпрыгивания при сбитии</SAN_Tuning_SAN_TransportTuning_shotDownJumpGapTicks>
