@@ -17,7 +17,7 @@ Ideology and Combat Extended are supported when enabled.
 
 The mod's language files are translated, including the Ideology and Combat Extended sections, as well as names and place names. The original mod is not modified.
 
-This is an unofficial translation. The original mod, its text, and cover art belong to [DOTAN](https://steamcommunity.com/profiles/76561198039780283). A Russian flag and an RU label were added to the translation cover.
+This is an unofficial translation. The original mod, its text, and cover art belong to [DOTAN](https://steamcommunity.com/profiles/76561198039780283). In the translation cover, the beret has been recolored light blue, and a Russian flag and RU label were added.
 
 The Russian text was translated with AI assistance; inaccuracies are possible. Mistakes and typos can be reported in [Issues](https://github.com/Dezzless9/CanopierRussian/issues).
 
