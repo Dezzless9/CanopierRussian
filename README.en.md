@@ -23,5 +23,6 @@ The Russian text was translated with AI assistance; inaccuracies are possible. M
 
 ## Related pages
 
+- [Glossary of the world and invented terms (Russian)](GLOSSARY.md)
 - [Canopier on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858177386)
 - [Issues](https://github.com/Dezzless9/CanopierRussian/issues)

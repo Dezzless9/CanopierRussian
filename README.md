@@ -23,5 +23,6 @@ Ideology и Combat Extended поддерживаются, если эти мод
 
 ## Связанные страницы
 
+- [Словарь-справочник по миру и вымышленным словам](GLOSSARY.md)
 - [Canopier в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858177386)
 - [Issues](https://github.com/Dezzless9/CanopierRussian/issues)
