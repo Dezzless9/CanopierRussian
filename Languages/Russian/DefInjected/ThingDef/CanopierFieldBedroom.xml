@@ -4,7 +4,7 @@
   <SAN_FieldCot.label>полевая койка</SAN_FieldCot.label>
   <SAN_FieldDoubleCot.description>Двухместная армейская койка из оливкового брезента, туго натянутого на деревянный каркас.</SAN_FieldDoubleCot.description>
   <SAN_FieldDoubleCot.label>полевая двухместная койка</SAN_FieldDoubleCot.label>
-  <SAN_FieldEndTable.description>Небольшой деревянный столик с одним ящиком. Поставленный у изголовья кровати, он повышает комфорт. На кровать может влиять только одна прикроватная тумбочка.</SAN_FieldEndTable.description>
+  <SAN_FieldEndTable.description>Небольшая деревянная тумбочка с одним ящиком. Поставленная у изголовья кровати, она повышает комфорт. На кровать может влиять только одна прикроватная тумбочка.</SAN_FieldEndTable.description>
   <SAN_FieldEndTable.label>полевая прикроватная тумбочка</SAN_FieldEndTable.label>
   <SAN_FieldLocker.description>Оливковый стальной шкафчик. Повышает комфорт всех кроватей поблизости. На кровать может влиять только один комод или шкафчик.</SAN_FieldLocker.description>
   <SAN_FieldLocker.label>полевой шкафчик</SAN_FieldLocker.label>
