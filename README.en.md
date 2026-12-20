@@ -8,7 +8,7 @@ Unofficial Russian localization of [Canopier](https://steamcommunity.com/sharedf
 
 1. Install the original Canopier and its dependencies: Harmony, Biotech, and Odyssey.
 2. Download this repository, extract the archive, and put the resulting folder into the game's Mods directory.
-3. In the mod list, enable Canopier, then "Canopier — Русский перевод". The original must load above the translation.
+3. In the mod list, enable Canopier, then "Canopier [RU]". The original must load above the translation.
 4. Select Russian in the game settings.
 
 Ideology and Combat Extended are supported when enabled.
