@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_Canopier_DropCraving.description>Чем дольше они остаются на земле, тем сильнее растёт желание прыгнуть с неба. Парашютный или планерный прыжок снимает его. Прыжковая вышка лишь до некоторой степени подавляет его, а средство от жажды падения тоже снимает приступ, но не позволяет почувствовать небо.</SAN_Canopier_DropCraving.description>
+  <SAN_Canopier_DropCraving.description>Чем дольше они остаются на земле, тем сильнее растёт желание прыгнуть с неба. Парашютный или планерный прыжок снимает его. Прыжковая вышка лишь до некоторой степени подавляет его, а средство от жажды падения тоже снимает приступ, но не позволяет почувствовать небо. Средство можно изготовить после исследования наркопроизводства.</SAN_Canopier_DropCraving.description>
   <SAN_Canopier_DropCraving.label>жажда падения</SAN_Canopier_DropCraving.label>
   <SAN_Canopier_DropCraving.stages.0.label>удовлетворение</SAN_Canopier_DropCraving.stages.0.label>
   <SAN_Canopier_DropCraving.stages.1.label>тоска</SAN_Canopier_DropCraving.stages.1.label>

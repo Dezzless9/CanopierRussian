@@ -259,6 +259,9 @@
   <SAN_Tuning_SAN_VehicleTuning_tankLoadTicks_Desc>Сколько времени колонист загружает снаряды в боеукладку бронеавтомобиля. Это не перезарядка между выстрелами.</SAN_Tuning_SAN_VehicleTuning_tankLoadTicks_Desc>
   <SAN_Tuning_SAN_VehicleTuning_tankShotHoldTicks>Пауза после выстрела главного орудия бронеавтомобиля</SAN_Tuning_SAN_VehicleTuning_tankShotHoldTicks>
   <SAN_Tuning_SAN_VehicleTuning_tankShotHoldTicks_Desc>Сколько времени спаренный пулемёт молчит после выстрела главного орудия (из-за дульной волны и отдачи). Затем начинается перезарядка главного орудия.</SAN_Tuning_SAN_VehicleTuning_tankShotHoldTicks_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_vehicleResupplyInCombatAt_Section>Снабжение техники</SAN_Tuning_SAN_VehicleTuning_vehicleResupplyInCombatAt_Section>
+  <SAN_Tuning_SAN_VehicleTuning_vehicleResupplyInCombatAt>Снабжение техники в бою</SAN_Tuning_SAN_VehicleTuning_vehicleResupplyInCombatAt>
+  <SAN_Tuning_SAN_VehicleTuning_vehicleResupplyInCombatAt_Desc>Пока на карте есть активные враги, грузчики подвозят топливо или снаряды только к той технике, у которой запас опустился до этой доли от заданного. В остальное время они пополняют его до заданного уровня.</SAN_Tuning_SAN_VehicleTuning_vehicleResupplyInCombatAt_Desc>
   <SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Section>Ремонт техники</SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Section>
   <SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity>Время ремонта техники</SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity>
   <SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Desc>Сколько времени колонист со скоростью строительства 100% тратит на исправление 1 единицы повреждения техники. Чем выше, тем медленнее идёт ремонт.</SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Desc>
@@ -360,7 +363,11 @@
   <SAN_Tuning_SAN_RaidTuning_hqDeadlineDays>Срок дани фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqDeadlineDays>
   <SAN_Tuning_SAN_RaidTuning_hqDeadlineDays_Desc>Если фронтовой штаб всё ещё стоит спустя столько дней, его командир требует дань. Увеличьте значение, чтобы было больше времени на удар.</SAN_Tuning_SAN_RaidTuning_hqDeadlineDays_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqGarrisonShare>Размер гарнизона штаба</SAN_Tuning_SAN_RaidTuning_hqGarrisonShare>
-  <SAN_Tuning_SAN_RaidTuning_hqGarrisonShare_Desc>Размер сил, охраняющих фронтовой штаб, как доля очков угрозы операции. Увеличьте значение, чтобы штаб было труднее взять.</SAN_Tuning_SAN_RaidTuning_hqGarrisonShare_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqGarrisonShare_Desc>Размер сил, охраняющих фронтовой штаб, как доля очков угрозы операции, но не выше предела гарнизона штаба. Увеличьте значение, чтобы штаб было труднее взять.</SAN_Tuning_SAN_RaidTuning_hqGarrisonShare_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqGarrisonMaxPoints>Предел гарнизона штаба</SAN_Tuning_SAN_RaidTuning_hqGarrisonMaxPoints>
+  <SAN_Tuning_SAN_RaidTuning_hqGarrisonMaxPoints_Desc>Гарнизон фронтового штаба не может иметь больше очков угрозы, чем это значение. Увеличьте значение, чтобы поздние штабы было труднее взять.</SAN_Tuning_SAN_RaidTuning_hqGarrisonMaxPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqAllOutShare>Размер решающей атаки штаба</SAN_Tuning_SAN_RaidTuning_hqAllOutShare>
+  <SAN_Tuning_SAN_RaidTuning_hqAllOutShare_Desc>Размер последней атаки на колонию при отказе от дани как доля очков угрозы операции плюс подкрепления, накопленные к тому времени. Увеличьте значение, чтобы отказ обходился дороже.</SAN_Tuning_SAN_RaidTuning_hqAllOutShare_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqWaveShare>Размер волны штаба</SAN_Tuning_SAN_RaidTuning_hqWaveShare>
   <SAN_Tuning_SAN_RaidTuning_hqWaveShare_Desc>Волна отправляется к колонии, когда подкрепления достигают этой доли от исходной численности. Увеличьте значение для более крупных волн; промежуток между ними задаёт «Интервал волн штаба».</SAN_Tuning_SAN_RaidTuning_hqWaveShare_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqDaysPerWave>Интервал волн штаба</SAN_Tuning_SAN_RaidTuning_hqDaysPerWave>
@@ -702,6 +709,8 @@
   <SAN_Tuning_SAN_CanopierTuning_practiceFloor_Desc>Насколько низко тренировками можно опустить жажду падения; ниже помогает только настоящий прыжок. Чем ниже, тем сильнее тренировки облегчают её.</SAN_Tuning_SAN_CanopierTuning_practiceFloor_Desc>
   <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild>Предел жажды падения у ребёнка после тренировок</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild>
   <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>Насколько низко тренировками на вышке можно опустить жажду падения у ребёнка. Ребёнок не может ни прыгать, ни принимать средство, поэтому по умолчанию — 0 (полностью облегчена). Чем выше, тем сильнее у детей остаётся жажда.</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom>Порог приоритета вышки</SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom_Desc>Канопьер, у которого жажда падения выросла до этого уровня, сначала выбирает прыжковую вышку, а не другие развлечения. Чем ниже значение, тем чаще он выбирает вышку, чем выше — тем реже. При 100% вышка выбирается случайным образом наравне с другими развлечениями и становится приоритетной, только когда жажда падения заполнена полностью.</SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom_Desc>
   <SAN_Tuning_SAN_CanopierTuning_practiceMinShare>Доля тренировки для зачёта</SAN_Tuning_SAN_CanopierTuning_practiceMinShare>
   <SAN_Tuning_SAN_CanopierTuning_practiceMinShare_Desc>Тренировка должна пройти не меньше этой доли своей длительности, чтобы засчитаться. Если позвали в середине — не засчитывается. Чем выше, тем ближе она должна быть к завершению.</SAN_Tuning_SAN_CanopierTuning_practiceMinShare_Desc>
   <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Section>Вера Кадеры</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Section>

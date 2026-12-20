@@ -2,13 +2,13 @@
 <LanguageData>
   <SAN_Kadera_LeaderTitle>вари</SAN_Kadera_LeaderTitle>
   <SAN_Veyra_NotBeliever>{PAWN_nameDef} не исповедует эту веру</SAN_Veyra_NotBeliever>
-  <SAN_Veyra_AlreadyHas>{PAWN_nameDef} уже имеет парашют, полученный от этой общины</SAN_Veyra_AlreadyHas>
+  <SAN_Veyra_AlreadyHas>{PAWN_nameDef} всё ещё имеет парашют, полученный от этой общины</SAN_Veyra_AlreadyHas>
   <SAN_Veyra_Given>{PAWN_nameDef} получает {PAWN_possessive} собственный парашют. Mi-sa veyra.</SAN_Veyra_Given>
   <SAN_EmptyVeyra_LiftedAll>Пустой парашют был похоронен. Больше никто не горюет о том, что {PAWN_nameDef} оставили позади.</SAN_EmptyVeyra_LiftedAll>
   <SAN_EmptyVeyra_LiftedPresent>Пустой парашют был похоронен. Пришедшие смирились с тем, что оставили {PAWN_nameDef} позади.</SAN_EmptyVeyra_LiftedPresent>
   <SAN_Veyra_GivenNotWorn>Его не удалось надеть, поэтому положили к ногам получателя по имени {PAWN_nameDef}.</SAN_Veyra_GivenNotWorn>
   <SAN_Veyra_ItemLabel>вейра ({OWNER})</SAN_Veyra_ItemLabel>
-  <SAN_Veyra_ItemOwner>Парашют, полученный от общины ({OWNER})</SAN_Veyra_ItemOwner>
+  <SAN_Veyra_ItemOwner>Парашют, полученный от общины ({OWNER}); нельзя продать</SAN_Veyra_ItemOwner>
   <SAN_Parachute_MishapStat>Множитель происшествия при приземлении</SAN_Parachute_MishapStat>
   <SAN_Parachute_MishapStatDesc>Прыжок с этим парашютом умножает шанс происшествия при приземлении (головокружение) на это значение. Чем ниже, тем безопаснее.</SAN_Parachute_MishapStatDesc>
   <SAN_Parachute_CarryMassStat>Грузоподъёмность</SAN_Parachute_CarryMassStat>
