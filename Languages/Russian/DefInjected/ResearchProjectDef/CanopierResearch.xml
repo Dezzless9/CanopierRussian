@@ -6,7 +6,7 @@
   <SAN_Research_AuxiliaryFuelTanks.label>дополнительные топливные баки</SAN_Research_AuxiliaryFuelTanks.label>
   <SAN_Research_CommuneGuns.description>Позволяет получить чертежи основного стрелкового оружия Ретара: винтовки «Рети» и пистолета-пулемёта «Реда».</SAN_Research_CommuneGuns.description>
   <SAN_Research_CommuneGuns.label>чертежи оружия Ретара</SAN_Research_CommuneGuns.label>
-  <SAN_Research_FactionTanks.description>Позволяет получить чертежи трёх башен Ретара и Кадерира, устанавливаемых на корпус воздушного бронеавтомобиля: 45-мм «Ретсетель», 114-мм «Редморта» и 50-мм «Кадерсетель».</SAN_Research_FactionTanks.description>
+  <SAN_Research_FactionTanks.description>Позволяет получить чертежи трёх башен Ретара и Кадерира, устанавливаемых на корпус десантного бронеавтомобиля: 45-мм «Ретсетель», 114-мм «Редморта» и 50-мм «Кадерсетель».</SAN_Research_FactionTanks.description>
   <SAN_Research_FactionTanks.label>чертежи башен фракций</SAN_Research_FactionTanks.label>
   <SAN_Research_FederationGuns.description>Позволяет получить чертежи лёгкого оружия для десантников: карабина «Кадан» и пистолета-пулемёта «Дера».</SAN_Research_FederationGuns.description>
   <SAN_Research_FederationGuns.label>чертежи десантного оружия</SAN_Research_FederationGuns.label>
@@ -17,7 +17,7 @@
   <SAN_Research_Kettenkrad.description>Позволяет построить «Варан» — компактный воздушный полугусеничный тягач для быстрой переброски лёгкой артиллерии, боеприпасов и небольших отрядов по полю боя.</SAN_Research_Kettenkrad.description>
   <SAN_Research_Kettenkrad.label>тягач «Варан»</SAN_Research_Kettenkrad.label>
   <SAN_Research_Locust.description>Позволяет построить «Велсетель» — бронеавтомобиль с 37-мм орудием, доставляемый на поле боя планером, — и снаряды для него.</SAN_Research_Locust.description>
-  <SAN_Research_Locust.label>воздушный бронеавтомобиль</SAN_Research_Locust.label>
+  <SAN_Research_Locust.label>десантный бронеавтомобиль</SAN_Research_Locust.label>
   <SAN_Research_LongRangeNavigation.description>Позволяет освоить расчёт маршрутов с учётом ветра и высоты, снижая расход топлива воздушного транспорта и увеличивая радиус действия.</SAN_Research_LongRangeNavigation.description>
   <SAN_Research_LongRangeNavigation.label>дальняя навигация</SAN_Research_LongRangeNavigation.label>
   <SAN_Research_NationalGuns.description>Позволяет получить чертежи основного стрелкового оружия Кадерира: винтовки «Кадери», штурмовой винтовки «Дерен» и пулемёта «Кайла».</SAN_Research_NationalGuns.description>
