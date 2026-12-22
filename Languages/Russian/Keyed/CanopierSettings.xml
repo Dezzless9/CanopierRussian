@@ -114,4 +114,5 @@
   <SAN_Settings_RaidGliderAssaultDesc>Пехота высаживается с планеров в центре колонии.</SAN_Settings_RaidGliderAssaultDesc>
   <SAN_Settings_RaidRescueCamp>Лагерь с пленниками для похищенных колонистов</SAN_Settings_RaidRescueCamp>
   <SAN_Settings_RaidRescueCampDesc>Похищенного рейдерами колониста некоторое время держат в лагере на карте мира, куда вы можете отправиться и освободить его — в какой бы враждебной фракции его ни увезли. Выкл.: его просто забирают, как в ванильной игре.</SAN_Settings_RaidRescueCampDesc>
+  <SAN_Canopier_Body>взрослый</SAN_Canopier_Body>
 </LanguageData>

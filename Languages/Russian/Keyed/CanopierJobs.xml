@@ -39,14 +39,14 @@
   <SAN_Job_Extract_Rescued>Подняли на борт: {0} ({1}/{2})</SAN_Job_Extract_Rescued>
   <SAN_Job_Extract_InCaravan>{0} идёт с нашим караваном и засчитывается как вывезенный. ({1}/{2})</SAN_Job_Extract_InCaravan>
   <SAN_Job_Extract_DoneLabel>Отряд эвакуирован</SAN_Job_Extract_DoneLabel>
-  <SAN_Job_Extract_DoneText>Мы вывезли {1} из {2} бойцов отряда {0}. Никого не оставили.\n\nДоброжелательность с {0}: +{3}.</SAN_Job_Extract_DoneText>
+  <SAN_Job_Extract_DoneText>Успешно вывезено {1} из {2} бойцов отряда {0}.\n\nДоброжелательность с {0}: +{3}.</SAN_Job_Extract_DoneText>
   <SAN_Job_Extract_Joined>{0} остаётся с нами по собственному выбору.</SAN_Job_Extract_Joined>
   <SAN_Job_Extract_PartialLabel>Отряд эвакуирован частично</SAN_Job_Extract_PartialLabel>
   <SAN_Job_Extract_PartialText>Мы вывезли лишь {1} из {2} бойцов отряда {0}. Остальные не вернулись.\n\nДоброжелательность с {0}: +{3}.</SAN_Job_Extract_PartialText>
   <SAN_Job_Extract_PeaceText>Мы вывезли {1} из {2} бойцов отряда {0}.\n\nДоброжелательность с {0}: +{3}.</SAN_Job_Extract_PeaceText>
   <SAN_Job_TendShare>Сюда входит и +{0} за лечение, которое мы им оказали.</SAN_Job_TendShare>
   <SAN_Job_Extract_FailLabel>Отряд потерян</SAN_Job_Extract_FailLabel>
-  <SAN_Job_Extract_FailText>Мы не вывезли никого из отрезанного отряда {0}.\n\nМы взяли задание и не выполнили его. Доброжелательность с {0}: −{1}.</SAN_Job_Extract_FailText>
+  <SAN_Job_Extract_FailText>Не удалось спасти никого из отрезанного отряда {0}.\n\nДоброжелательность с {0}: −{1}.</SAN_Job_Extract_FailText>
 
   <SAN_Job_Medevac_Label>Запрос на медэвакуацию: {0}</SAN_Job_Medevac_Label>
   <SAN_Job_Medevac_Text>Вызов от {0}: в одном из их форпостов тяжелораненый, и своими силами там его уже не спасти. На него уже прикрепили подъёмный аэростат и просят нас пролететь, подхватить трос и вылечить его в нашей больнице.\n\nПосле принятия у нас есть {1} дн., чтобы его подхватить. Дольше он не протянет.\nРасстояние: {2} клеток от нашей колонии. Спускаться никому не нужно — выберите форпост на карте мира и используйте «Подхватить транспортом».\nНаграда: когда он вылечится и вернётся домой, {3} серебра и доброжелательность +{4}. Если через {6} дн. после срока подхвата он так и не встанет на ноги, задание закончится без награды и без вины.\n\nЕго спустят на парашюте без сознания. Спасите его, уложите в постель и лечите.\n\nОтказ не в обиду. Но если принять задание и не спасти его, доброжелательность −{5}.</SAN_Job_Medevac_Text>
@@ -59,10 +59,10 @@
   <SAN_Job_Medevac_Caught>Трос аэростата {0} подхвачен. Возвращаемся домой.</SAN_Job_Medevac_Caught>
   <SAN_Job_Medevac_NothingToCatch>Подхватывать было некого. Транспорт возвращается.</SAN_Job_Medevac_NothingToCatch>
   <SAN_Job_Medevac_DoneLabel>Лечение {0} завершено</SAN_Job_Medevac_DoneLabel>
-  <SAN_Job_Medevac_DoneText>После лечения {0} возвращается к {1}. Наша больница спасла жизнь.\n\nВ благодарность на парашюте спускается {2} серебра. Доброжелательность с {1}: +{3}.</SAN_Job_Medevac_DoneText>
+  <SAN_Job_Medevac_DoneText>Полностью поправившись, {0} возвращается к {1}.\n\nВ благодарность на парашюте спускается {2} серебра. Доброжелательность с {1}: +{3}.</SAN_Job_Medevac_DoneText>
   <SAN_Job_Medevac_DiedLabel>Смерть: {0}</SAN_Job_Medevac_DiedLabel>
-  <SAN_Job_Medevac_DiedHereText>Мы доставили {0} в свою колонию, но спасти не смогли.\n\nМы взяли задание и не выполнили его. Доброжелательность с {1}: −{2}.</SAN_Job_Medevac_DiedHereText>
-  <SAN_Job_Medevac_DiedThereText>Транспорт так и не пришёл. {0}, ожидая на тросе аэростата, умер.\n\nМы взяли задание и не выполнили его. Доброжелательность с {1}: −{2}.</SAN_Job_Medevac_DiedThereText>
+  <SAN_Job_Medevac_DiedHereText>Несмотря на то, что {0} доставили в колонию, спасти не удалось.\n\nДоброжелательность с {1}: −{2}.</SAN_Job_Medevac_DiedHereText>
+  <SAN_Job_Medevac_DiedThereText>Транспорт не прибыл вовремя, и {0} умер, ожидая на тросе аэростата.\n\nДоброжелательность с {1}: −{2}.</SAN_Job_Medevac_DiedThereText>
   <SAN_Job_Medevac_OverLabel>Медэвакуация окончена: {0}</SAN_Job_Medevac_OverLabel>
   <SAN_Job_Medevac_OverText>{0} так и не удалось встать на ноги и пойти домой. {1} больше не ждёт и заканчивает задание здесь.\n\nЭтот человек жив, так что вины на нас нет — но и награды не будет: она полагалась за то, чтобы вернуться домой вылеченным. Если {0} когда-нибудь встанет на ноги, то домой пойдёт самостоятельно.</SAN_Job_Medevac_OverText>
 

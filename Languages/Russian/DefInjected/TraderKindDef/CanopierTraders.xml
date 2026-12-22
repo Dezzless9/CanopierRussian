@@ -1,5 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <SAN_Base_Canopier.label>торговец канопьерского поселения</SAN_Base_Canopier.label>
-  <SAN_Caravan_Canopier.label>канопьерский торговец</SAN_Caravan_Canopier.label>
+  <SAN_Caravan_Canopier.label>канопьерский торговец обычными товарами</SAN_Caravan_Canopier.label>
+  <SAN_Caravan_Canopier_Combat.label>канопьерский военный поставщик</SAN_Caravan_Canopier_Combat.label>
+  <SAN_Caravan_Canopier_Exotic.label>канопьерский торговец экзотическими товарами</SAN_Caravan_Canopier_Exotic.label>
+  <SAN_Visitor_Canopier.label>канопьерский торговец</SAN_Visitor_Canopier.label>
 </LanguageData>

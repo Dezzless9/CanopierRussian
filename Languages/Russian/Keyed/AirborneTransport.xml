@@ -79,13 +79,17 @@
   <SAN_AirborneTransport_VisitNoPassengers>На борту не нашлось никого, кто мог бы посетить {0}; самолёт летит домой с грузом.</SAN_AirborneTransport_VisitNoPassengers>
   <SAN_AirborneTransport_NoTank>{0}: бронеавтомобиль нельзя сбросить с транспортного самолёта на парашюте. Бронеавтомобили доставляются только планером. Отмените погрузку, чтобы выгрузить его, а затем загрузите его в планер.</SAN_AirborneTransport_NoTank>
   <SAN_AirborneTransport_NoForeignVehicle>{0}: эту машину нельзя погрузить в транспорт. Отмените погрузку, чтобы выгрузить её.</SAN_AirborneTransport_NoForeignVehicle>
-  <SAN_AirborneTransport_GiftOption>Сбросить как подарок ({0})</SAN_AirborneTransport_GiftOption>
-  <SAN_AirborneTransport_GiftNoPeople>людей и животных нельзя сбросить как подарок</SAN_AirborneTransport_GiftNoPeople>
-  <SAN_AirborneTransport_GiftNothing>на борту ничего нет</SAN_AirborneTransport_GiftNothing>
+  <SAN_AirborneTransport_GiftCommand>Отправить подарок</SAN_AirborneTransport_GiftCommand>
+  <SAN_AirborneTransport_GiftCommandDesc>Отправить предметы, людей и животных на борту в поселение другой фракции в качестве подарка. Транспорт не садится: он сбрасывает подарок на парашютах и возвращается туда, откуда вылетел. Всё и все на борту, кроме пилота и второго пилота, будут отданы; отданные люди не вернутся. Расходует топливо на путь туда и обратно.</SAN_AirborneTransport_GiftCommandDesc>
+  <SAN_AirborneTransport_GiftNeedsSettlement>Выберите поселение другой фракции.</SAN_AirborneTransport_GiftNeedsSettlement>
+  <SAN_AirborneTransport_GiftNotTaken>Эта фракция не принимает подарки.</SAN_AirborneTransport_GiftNotTaken>
+  <SAN_AirborneTransport_GiftNoLodger>Гостей по заданию нельзя отдать.</SAN_AirborneTransport_GiftNoLodger>
+  <SAN_AirborneTransport_GiftPeopleConfirm>Эти колонисты тоже будут отданы и не вернутся: {0}</SAN_AirborneTransport_GiftPeopleConfirm>
+  <SAN_AirborneTransport_GiftNothing>На борту нечего дарить.</SAN_AirborneTransport_GiftNothing>
   <SAN_AirborneTransport_NoTankCaravan>{0}: бронеавтомобиль не может лететь на транспортном самолёте (только планером). Отделите бронеавтомобиль от каравана, затем отправляйтесь.</SAN_AirborneTransport_NoTankCaravan>
   <SAN_AirborneTransport_NoForeignVehicleCaravan>{0}: эта машина не может лететь на транспортном самолёте. Отделите её от каравана, затем отправляйтесь.</SAN_AirborneTransport_NoForeignVehicleCaravan>
-  <SAN_AirborneTransport_GiftMapOpen>мы уже там</SAN_AirborneTransport_GiftMapOpen>
-  <SAN_AirborneTransport_GiftDropped>Подарок сброшен на {0}. Доброжелательность: {1}.</SAN_AirborneTransport_GiftDropped>
+  <SAN_AirborneTransport_GiftMapOpen>Наши люди уже в этом поселении.</SAN_AirborneTransport_GiftMapOpen>
+  <SAN_AirborneTransport_GiftDropped>Подарок доставлен в {0}. Доброжелательность: {1}.</SAN_AirborneTransport_GiftDropped>
   <SAN_AirborneTransport_DeliveryLoading>транспорт загружают чем-то другим или он всё ещё разгружается</SAN_AirborneTransport_DeliveryLoading>
   <SAN_AirborneTransport_GiftUndelivered>Подарок некому принять; самолёт снова летит домой.</SAN_AirborneTransport_GiftUndelivered>
   <SAN_Scout_Option>Разведывательный полёт (успех: {0})</SAN_Scout_Option>

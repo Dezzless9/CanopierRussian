@@ -41,7 +41,14 @@
   <SAN_Tank_RoundMachineGun>пулемётный патрон</SAN_Tank_RoundMachineGun>
   <SAN_Tank_RoundAuto>автовыбор</SAN_Tank_RoundAuto>
   <SAN_Tank_RoundChoice>Снаряд: {0}</SAN_Tank_RoundChoice>
-  <SAN_Tank_RoundChoiceDesc>Выберите, чем стреляет главное орудие.\n\nАвтовыбор: бронебойные снаряды по технике и механоидам, фугасные — по всему остальному. Если выбранный тип закончится, орудие будет стрелять тем, что осталось.</SAN_Tank_RoundChoiceDesc>
+  <SAN_Tank_RoundChoiceDesc>Выберите, чем стреляет главное орудие.\n\nАвтовыбор: бронебойные снаряды по технике и механоидам (у бронеавтомобиля «Редморта» — кумулятивные), фугасные — по всему остальному. Если выбранный тип закончится, орудие будет стрелять тем, что осталось.</SAN_Tank_RoundChoiceDesc>
+  <SAN_Tank_RackChoice>{0}: {1}</SAN_Tank_RackChoice>
+  <SAN_Tank_RackChoiceDesc>Выберите тип снарядов для этой боеукладки (Combat Extended).
+
+При загрузке другого типа уже заряженные снаряды выгружаются рядом с машиной, а грузчики приносят выбранные. Вне карты сначала расходуются уже заряженные снаряды.</SAN_Tank_RackChoiceDesc>
+  <SAN_EjectShells>Выгрузить снаряды</SAN_EjectShells>
+  <SAN_EjectShellsDesc>Выгрузить все заряженные снаряды и положить их рядом. Это сделает колонист, назначенный на базовые работы.</SAN_EjectShellsDesc>
+  <SAN_EjectShells_Empty>Нет снарядов для выгрузки</SAN_EjectShells_Empty>
   <SAN_Tank_AutoLoadDesc>Автозагрузка: пока включена, грузчики пополняют боеукладку до заданного запаса ({0}). Пока на карте есть активные враги, они делают это только тогда, когда запас опускается до {1} от заданного. Перетащите полосу, чтобы задать запас.</SAN_Tank_AutoLoadDesc>
   <SAN_Settings_TankFireOnTheMove>Стрельба бронеавтомобиля на ходу (по умолчанию: выкл.)</SAN_Settings_TankFireOnTheMove>
   <SAN_Settings_TankFireOnTheMoveDesc>Когда включено, бронеавтомобиль в режиме призыва с «Стрелять по усмотрению» продолжает стрелять из главного орудия на ходу. Интервал между выстрелами в {0} раз больше, чем при стрельбе с места, башня сначала должна быть наведена на цель, а точность ниже (множитель стрелка ×{1}). Когда выключено, бронеавтомобиль, как и любой колонист, останавливается для стрельбы. Применяется сразу.</SAN_Settings_TankFireOnTheMoveDesc>
@@ -53,4 +60,7 @@
   <SAN_TankCookOff_Label>Вот-вот сдетонирует боеукладка: {0}</SAN_TankCookOff_Label>
   <SAN_TankWreck_HullLabel>Обломки: {0}</SAN_TankWreck_HullLabel>
   <SAN_TankWreck_TurretLabel>Обломки башни: {0}</SAN_TankWreck_TurretLabel>
+  <SAN_FieldGun_RoundChoice>Снаряды: {0}</SAN_FieldGun_RoundChoice>
+  <SAN_FieldGun_RoundChoiceDesc>Выберите, какими снарядами стреляет орудие. При смене типа заряженные снаряды выкладываются рядом, а грузчики и заряжающий приносят выбранные.</SAN_FieldGun_RoundChoiceDesc>
+  <SAN_FieldGun_RoundLoaded>Заряжено: {0}</SAN_FieldGun_RoundLoaded>
 </LanguageData>

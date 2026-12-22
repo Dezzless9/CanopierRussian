@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Ammo_75mmInfantryGun_HE.label>75-мм фугасный снаряд лёгкого полевого орудия</SAN_Ammo_75mmInfantryGun_HE.label>
+  <SAN_Ammo_75mmInfantryGun_HE.description>Фугасный снаряд для лёгкого полевого орудия. Разрушает укрепления и стены и поражает всё вокруг, но почти не пробивает броню.</SAN_Ammo_75mmInfantryGun_HE.description>
+  <SAN_Bullet_75mmInfantryGun_HE.label>75-мм фугасный снаряд лёгкого полевого орудия</SAN_Bullet_75mmInfantryGun_HE.label>
+  <SAN_Ammo_75mmInfantryGun_HEAT.label>75-мм кумулятивный снаряд лёгкого полевого орудия</SAN_Ammo_75mmInfantryGun_HEAT.label>
+  <SAN_Ammo_75mmInfantryGun_HEAT.description>Кумулятивный противотанковый снаряд для лёгкого полевого орудия. Пробивает броню бронеавтомобиля, но охватывает меньшую площадь, чем фугасный.</SAN_Ammo_75mmInfantryGun_HEAT.description>
+  <SAN_Bullet_75mmInfantryGun_HEAT.label>75-мм кумулятивный снаряд лёгкого полевого орудия</SAN_Bullet_75mmInfantryGun_HEAT.label>
+  <SAN_Projectile_FieldGunHEAT.label>75-мм кумулятивный снаряд лёгкого полевого орудия</SAN_Projectile_FieldGunHEAT.label>
+  <SAN_Projectile_VelvaraAP.label>20-мм бронебойный зенитный снаряд</SAN_Projectile_VelvaraAP.label>
+</LanguageData>

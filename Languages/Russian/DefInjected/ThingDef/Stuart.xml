@@ -4,7 +4,7 @@
   <SAN_StuartGun.description>37-мм орудие бронеавтомобиля «Велсетель».</SAN_StuartGun.description>
   <SAN_StuartGun.label>37-мм орудие</SAN_StuartGun.label>
   <SAN_StuartGun.verbs.Verb_ShootTank.label>37-мм орудие</SAN_StuartGun.verbs.Verb_ShootTank.label>
-  <SAN_StuartOrder.description>Собрать один бронеавтомобиль «Велсетель». Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него (снаряды бронеавтомобиля) нужно изготовить и зарядить отдельно.</SAN_StuartOrder.description>
+  <SAN_StuartOrder.description>Собрать один бронеавтомобиль «Велсетель». Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него нужно изготовить и зарядить отдельно.</SAN_StuartOrder.description>
   <SAN_StuartOrder.label>бронеавтомобиль «Велсетель»</SAN_StuartOrder.label>
   <SAN_StuartPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_StuartPawn.comps.CompRefuelable.fuelGizmoLabel>
   <SAN_StuartPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_StuartPawn.comps.CompRefuelable.fuelLabel>

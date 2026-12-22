@@ -16,7 +16,7 @@
   <SAN_Ammo_114mmHowitzer_HEAT.description>Кумулятивный противотанковый снаряд для гаубицы бронеавтомобиля. Пробивает толстую броню, но охватывает меньшую площадь, чем фугасный снаряд.</SAN_Ammo_114mmHowitzer_HEAT.description>
   <SAN_Bullet_114mmHowitzer_HEAT.label>114-мм кумулятивный гаубичный снаряд</SAN_Bullet_114mmHowitzer_HEAT.label>
   <SAN_Ammo_114mmHowitzer_HE.label>114-мм фугасный гаубичный снаряд</SAN_Ammo_114mmHowitzer_HE.label>
-  <SAN_Ammo_114mmHowitzer_HE.description>Фугасный снаряд для главного орудия бронеавтомобиля. Взрыв поражает людей и стены вокруг, но почти не пробивает броню.</SAN_Ammo_114mmHowitzer_HE.description>
+  <SAN_Ammo_114mmHowitzer_HE.description>Фугасный снаряд для гаубицы бронеавтомобиля. Взрыв поражает людей и стены вокруг, но почти не пробивает броню.</SAN_Ammo_114mmHowitzer_HE.description>
   <SAN_Bullet_114mmHowitzer_HE.label>114-мм фугасный гаубичный снаряд</SAN_Bullet_114mmHowitzer_HE.label>
   <SAN_Projectile_37mm_HE.label>37-мм фугасный снаряд</SAN_Projectile_37mm_HE.label>
   <SAN_Projectile_45mm_HE.label>фугасный снаряд 45×310 мм R</SAN_Projectile_45mm_HE.label>

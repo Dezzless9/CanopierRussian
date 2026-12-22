@@ -2,8 +2,8 @@
 <LanguageData>
   <SAN_Kadera_LeaderTitle>вари</SAN_Kadera_LeaderTitle>
   <SAN_Veyra_NotBeliever>{PAWN_nameDef} не исповедует эту веру</SAN_Veyra_NotBeliever>
-  <SAN_Veyra_AlreadyHas>{PAWN_nameDef} всё ещё имеет парашют, полученный от этой общины</SAN_Veyra_AlreadyHas>
-  <SAN_Veyra_Given>{PAWN_nameDef} получает {PAWN_possessive} собственный парашют. Mi-sa veyra.</SAN_Veyra_Given>
+  <SAN_Veyra_AlreadyHas>У {PAWN_nameDef} уже есть парашют, полученный от этой общины.</SAN_Veyra_AlreadyHas>
+  <SAN_Veyra_Given>{PAWN_nameDef} получает свой собственный парашют. Mi-sa veyra.</SAN_Veyra_Given>
   <SAN_EmptyVeyra_LiftedAll>Пустой парашют был похоронен. Больше никто не горюет о том, что {PAWN_nameDef} оставили позади.</SAN_EmptyVeyra_LiftedAll>
   <SAN_EmptyVeyra_LiftedPresent>Пустой парашют был похоронен. Пришедшие смирились с тем, что оставили {PAWN_nameDef} позади.</SAN_EmptyVeyra_LiftedPresent>
   <SAN_Veyra_GivenNotWorn>Его не удалось надеть, поэтому положили к ногам получателя по имени {PAWN_nameDef}.</SAN_Veyra_GivenNotWorn>

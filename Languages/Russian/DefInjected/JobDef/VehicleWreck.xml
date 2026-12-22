@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_RepairWreck.reportString>восстанавливает обломки TargetA.</SAN_RepairWreck.reportString>
+  <SAN_SalvageWreck.reportString>разбирает обломки TargetA.</SAN_SalvageWreck.reportString>
+</LanguageData>

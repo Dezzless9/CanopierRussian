@@ -3,7 +3,7 @@
   <SAN_BT42Gun.description>114-мм гаубица бронеавтомобиля «Редморта».</SAN_BT42Gun.description>
   <SAN_BT42Gun.label>114-мм гаубица</SAN_BT42Gun.label>
   <SAN_BT42Gun.verbs.Verb_ShootTank.label>114-мм гаубица</SAN_BT42Gun.verbs.Verb_ShootTank.label>
-  <SAN_BT42Order.description>Собрать один бронеавтомобиль «Редморта». Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него (снаряды бронеавтомобиля) нужно изготовить и зарядить отдельно.</SAN_BT42Order.description>
+  <SAN_BT42Order.description>Собрать один бронеавтомобиль «Редморта». Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него нужно изготовить и зарядить отдельно.</SAN_BT42Order.description>
   <SAN_BT42Order.label>бронеавтомобиль «Редморта»</SAN_BT42Order.label>
   <SAN_BT42Pawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_BT42Pawn.comps.CompRefuelable.fuelGizmoLabel>
   <SAN_BT42Pawn.comps.CompRefuelable.fuelLabel>топливо</SAN_BT42Pawn.comps.CompRefuelable.fuelLabel>

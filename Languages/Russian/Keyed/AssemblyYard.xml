@@ -19,7 +19,7 @@
   <SAN_AssemblyYard_Disassemble>Разобрать технику</SAN_AssemblyYard_Disassemble>
   <SAN_AssemblyYard_DisassembleDesc>Разобрать {0}. Все, кто на борту, высаживаются, колонист разбирает машину как строительную работу, и возвращается половина материалов. Груз и снаряды с борта выгружаются рядом со двором.</SAN_AssemblyYard_DisassembleDesc>
   <SAN_AssemblyYard_Retrofit>Заменить башню</SAN_AssemblyYard_Retrofit>
-  <SAN_AssemblyYard_RetrofitDesc>Заменить башню {0} на башню другого бронеавтомобиля. Когда материалы новой башни доставлены, колонист устанавливает её, и возвращается половина материалов старой башни. Прочность, топливо и снаряды сохраняются.</SAN_AssemblyYard_RetrofitDesc>
+  <SAN_AssemblyYard_RetrofitDesc>Заменить башню {0} на башню другого бронеавтомобиля. Когда материалы новой башни доставлены, колонист устанавливает её, и возвращается половина материалов старой башни. Прочность и топливо сохраняются. Снаряды сохраняются, если подходят к новой башне; неподходящие складываются рядом.</SAN_AssemblyYard_RetrofitDesc>
   <SAN_AssemblyYard_CancelDisassemble>Отменить разбор техники</SAN_AssemblyYard_CancelDisassemble>
   <SAN_AssemblyYard_CancelRetrofit>Отменить замену башни</SAN_AssemblyYard_CancelRetrofit>
   <SAN_AssemblyYard_CancelDesc>Остановить работу и вернуть машину на двор в прежнем виде. Привезённые для замены башни материалы возвращаются.</SAN_AssemblyYard_CancelDesc>

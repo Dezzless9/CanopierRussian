@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_CanopierExtractionJob.label>запрос на эвакуацию застрявшего отряда</SAN_CanopierExtractionJob.label>
-  <SAN_CanopierMedevacJob.label>запрос на медэвакуацию</SAN_CanopierMedevacJob.label>
-  <SAN_CanopierSupplyJob.label>запрос на сброс припасов</SAN_CanopierSupplyJob.label>
+  <SAN_CanopierExtractionJob.label>задание на эвакуацию застрявшего отряда</SAN_CanopierExtractionJob.label>
+  <SAN_CanopierMedevacJob.label>задание на медэвакуацию</SAN_CanopierMedevacJob.label>
+  <SAN_CanopierSupplyJob.label>задание на сброс припасов</SAN_CanopierSupplyJob.label>
 </LanguageData>

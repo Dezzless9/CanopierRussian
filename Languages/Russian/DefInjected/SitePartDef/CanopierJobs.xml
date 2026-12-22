@@ -3,8 +3,8 @@
   <SAN_MedevacCamp.approachOrderString>Идти к {0}</SAN_MedevacCamp.approachOrderString>
   <SAN_MedevacCamp.approachingReportString>Идёт к {0}.</SAN_MedevacCamp.approachingReportString>
   <SAN_MedevacCamp.arrivedLetter>Здесь лежат раненые. Прикрепите подъёмные аэростаты и вызовите самолёт для подхвата, чтобы вернуть их в нашу колонию.</SAN_MedevacCamp.arrivedLetter>
-  <SAN_MedevacCamp.description>Дружественный форпост, где на тяжелораненых уже закреплены подъёмные аэростаты. Пролетающий сверху воздушный транспорт может подхватить тросы и доставить их в нашу колонию. Приземляться не нужно.</SAN_MedevacCamp.description>
-  <SAN_MedevacCamp.label>раненые, ожидающие медэвакуации</SAN_MedevacCamp.label>
+  <SAN_MedevacCamp.description>Дружественный форпост, где на тяжелораненом уже закреплён подъёмный аэростат. Пролетающий сверху воздушный транспорт может подхватить трос и доставить раненого в нашу колонию, не приземляясь.</SAN_MedevacCamp.description>
+  <SAN_MedevacCamp.label>раненый, ожидающий медэвакуации</SAN_MedevacCamp.label>
   <SAN_StrandedSquad.approachOrderString>Идти спасать {0}</SAN_StrandedSquad.approachOrderString>
   <SAN_StrandedSquad.approachingReportString>Идёт спасать {0}.</SAN_StrandedSquad.approachingReportString>
   <SAN_StrandedSquad.arrivedLetter>Застрявший отряд здесь. Связист с парашютной рацией может прикрепить подъёмные аэростаты и вызвать самолёт для подхвата, чтобы поднять их одного за другим. Враг видел нашу высадку — скоро прибудет патруль.</SAN_StrandedSquad.arrivedLetter>

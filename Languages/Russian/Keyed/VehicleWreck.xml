@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Wreck_Repair>Восстановить обломки</SAN_Wreck_Repair>
+  <SAN_Wreck_RepairDesc>Восстановить {0} после уничтожения, чтобы технику снова можно было использовать. Колонист выполняет это как строительную работу, расходуя {1} стали и {2} компонентов. Оставшиеся повреждения устраняются обычным ремонтом техники.</SAN_Wreck_RepairDesc>
+  <SAN_Wreck_Salvage>Разобрать обломки</SAN_Wreck_Salvage>
+  <SAN_Wreck_SalvageDesc>Разобрать {0} после уничтожения на {1} стали и {2} компонентов. Колонист выполняет это как строительную работу.</SAN_Wreck_SalvageDesc>
+  <SAN_Wreck_Repaired>Восстановление завершено: {0}.</SAN_Wreck_Repaired>
+  <SAN_Wreck_Salvaged>Разбор завершён: {0}.</SAN_Wreck_Salvaged>
+</LanguageData>

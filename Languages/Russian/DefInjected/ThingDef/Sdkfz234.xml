@@ -4,7 +4,7 @@
   <SAN_Sdkfz234Gun.description>50-мм орудие бронеавтомобиля «Кадерсетель».</SAN_Sdkfz234Gun.description>
   <SAN_Sdkfz234Gun.label>50-мм орудие</SAN_Sdkfz234Gun.label>
   <SAN_Sdkfz234Gun.verbs.Verb_ShootTank.label>50-мм орудие</SAN_Sdkfz234Gun.verbs.Verb_ShootTank.label>
-  <SAN_Sdkfz234Order.description>Собрать один бронеавтомобиль «Кадерсетель» по проекту Кадерира. Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него (снаряды бронеавтомобиля) нужно изготовить и зарядить отдельно.</SAN_Sdkfz234Order.description>
+  <SAN_Sdkfz234Order.description>Собрать один бронеавтомобиль «Кадерсетель» по проекту Кадерира. Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него нужно изготовить и зарядить отдельно.</SAN_Sdkfz234Order.description>
   <SAN_Sdkfz234Order.label>бронеавтомобиль «Кадерсетель»</SAN_Sdkfz234Order.label>
   <SAN_Sdkfz234Pawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_Sdkfz234Pawn.comps.CompRefuelable.fuelGizmoLabel>
   <SAN_Sdkfz234Pawn.comps.CompRefuelable.fuelLabel>топливо</SAN_Sdkfz234Pawn.comps.CompRefuelable.fuelLabel>

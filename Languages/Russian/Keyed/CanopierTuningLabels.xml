@@ -530,7 +530,7 @@
   <SAN_Tuning_SAN_RaidTuning_hqGunSpread>Разброс орудий фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqGunSpread>
   <SAN_Tuning_SAN_RaidTuning_hqGunSpread_Desc>При двух орудиях — на сколько клеток каждое выносится в сторону. Чем выше, тем шире между ними расстояние.</SAN_Tuning_SAN_RaidTuning_hqGunSpread_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryAAReach>Дальность выбора позиции вражеским зенитным орудием</SAN_Tuning_SAN_RaidTuning_batteryAAReach>
-  <SAN_Tuning_SAN_RaidTuning_batteryAAReach_Desc>Наземная дальность, по которой вражеское зенитное орудие выбирает позицию (держите её меньше его наземной дальности 29,9); саму дальность это не меняет.</SAN_Tuning_SAN_RaidTuning_batteryAAReach_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryAAReach_Desc>Наземная дальность, по которой вражеское зенитное орудие выбирает позицию (держите её в пределах фактической дальности орудия); саму дальность это не меняет.</SAN_Tuning_SAN_RaidTuning_batteryAAReach_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryAARelocateCloser>Дистанция сближения вражеского зенитного орудия</SAN_Tuning_SAN_RaidTuning_batteryAARelocateCloser>
   <SAN_Tuning_SAN_RaidTuning_batteryAARelocateCloser_Desc>На сколько клеток ближе к обычной позиции перемещается вражеское зенитное орудие, когда теряет буксирующий его тягач «Варан» (0 — дистанция сохраняется; оно никогда не переезжает просто от безделья). Чем выше, тем теснее оно подходит.</SAN_Tuning_SAN_RaidTuning_batteryAARelocateCloser_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryFieldGunKind>Полевое орудие вражеской батареи</SAN_Tuning_SAN_RaidTuning_batteryFieldGunKind>
@@ -622,6 +622,8 @@
   <SAN_Tuning_SAN_TransportTuning_landingSeparation_Desc>Минимальное расстояние между местами приземления — для наших десантов, стартового десантирования, а также вражеских и союзных парашютных рейдов. Чем выше, тем сильнее они рассеиваются.</SAN_Tuning_SAN_TransportTuning_landingSeparation_Desc>
   <SAN_Tuning_SAN_TransportTuning_landingSearchRadius>Радиус поиска при занятом месте приземления</SAN_Tuning_SAN_TransportTuning_landingSearchRadius>
   <SAN_Tuning_SAN_TransportTuning_landingSearchRadius_Desc>Если выбранная клетка приземления занята (крыша, вода, постройка или не хватает места для корпуса техники), в этом радиусе ищется другая. Если её нет — где угодно на карте.</SAN_Tuning_SAN_TransportTuning_landingSearchRadius_Desc>
+  <SAN_Tuning_SAN_TransportTuning_airBeaconRadius>Радиус кольца воздушного маяка</SAN_Tuning_SAN_TransportTuning_airBeaconRadius>
+  <SAN_Tuning_SAN_TransportTuning_airBeaconRadius_Desc>Наши люди и припасы опускаются вместе в пределах этого радиуса воздушного маяка.</SAN_Tuning_SAN_TransportTuning_airBeaconRadius_Desc>
   <SAN_Tuning_SAN_TransportTuning_joinLandingCells>Радиус приземления присоединяющегося</SAN_Tuning_SAN_TransportTuning_joinLandingCells>
   <SAN_Tuning_SAN_TransportTuning_joinLandingCells_Desc>Присоединяющийся спускается на парашюте в этом радиусе от колониста. Если места нет — берётся следующий радиус.</SAN_Tuning_SAN_TransportTuning_joinLandingCells_Desc>
   <SAN_Tuning_SAN_TransportTuning_joinLandingFallbackCells>Радиус приземления присоединяющегося (широкий)</SAN_Tuning_SAN_TransportTuning_joinLandingFallbackCells>
@@ -761,6 +763,14 @@
   <SAN_Tuning_SAN_TransportTuning_flakStopBeforeLandingTicks_Desc>Зенитные орудия перестают стрелять по прыгающим и планерам за столько времени до касания земли. Чем выше, тем раньше прекращают.</SAN_Tuning_SAN_TransportTuning_flakStopBeforeLandingTicks_Desc>
   <SAN_Tuning_SAN_TransportTuning_flakStopBeforePodTicks>Зенитный огонь прекращается до приземления (транспортные капсулы)</SAN_Tuning_SAN_TransportTuning_flakStopBeforePodTicks>
   <SAN_Tuning_SAN_TransportTuning_flakStopBeforePodTicks_Desc>Зенитные орудия перестают стрелять по транспортным капсулам за столько времени до их приземления. Чем выше, тем раньше прекращают.</SAN_Tuning_SAN_TransportTuning_flakStopBeforePodTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakDamage>Урон зенитного огня по самолётам из модов на технику</SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakDamage>
+  <SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakDamage_Desc>Урон взрыва, когда одна зенитная очередь попадает по самолёту из Vehicle Framework. Чем выше, тем быстрее он падает.</SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakDamage_Desc>
+  <SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakPenetration>Бронепробитие зенитного огня по самолётам из модов на технику</SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakPenetration>
+  <SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakPenetration_Desc>Насколько этот урон пробивает броню самолёта. Чем выше, тем меньше броня его задерживает.</SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakPenetration_Desc>
+  <SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakPenetrationCE>Бронепробитие зенитного огня по самолётам из модов на технику (CE)</SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakPenetrationCE>
+  <SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakPenetrationCE_Desc>То же самое с Combat Extended, в миллиметрах. Чем выше, тем меньше броня его задерживает.</SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakPenetrationCE_Desc>
+  <SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakDamageCE>Урон зенитного огня по самолётам из модов на технику (CE)</SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakDamageCE>
+  <SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakDamageCE_Desc>То же самое с Combat Extended. Чем выше, тем быстрее он падает.</SAN_Tuning_SAN_TransportTuning_foreignAircraftFlakDamageCE_Desc>
   <SAN_Tuning_SAN_TransportTuning_crashFires>Пожары при крушении</SAN_Tuning_SAN_TransportTuning_crashFires>
   <SAN_Tuning_SAN_TransportTuning_crashFires_Desc>Пожары, возникающие в месте падения транспорта или планера. Чем выше, тем сильнее горит.</SAN_Tuning_SAN_TransportTuning_crashFires_Desc>
   <SAN_Tuning_SAN_TransportTuning_crashFireSize>Размер пожара при крушении</SAN_Tuning_SAN_TransportTuning_crashFireSize>

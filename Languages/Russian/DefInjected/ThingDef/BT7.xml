@@ -3,7 +3,7 @@
   <SAN_BT7Gun.description>45-мм орудие бронеавтомобиля «Ретсетель».</SAN_BT7Gun.description>
   <SAN_BT7Gun.label>45-мм орудие</SAN_BT7Gun.label>
   <SAN_BT7Gun.verbs.Verb_ShootTank.label>45-мм орудие</SAN_BT7Gun.verbs.Verb_ShootTank.label>
-  <SAN_BT7Order.description>Собрать один бронеавтомобиль «Ретсетель» по проекту Ретара. Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него (снаряды бронеавтомобиля) нужно изготовить и зарядить отдельно.</SAN_BT7Order.description>
+  <SAN_BT7Order.description>Собрать один бронеавтомобиль «Ретсетель» по проекту Ретара. Экипаж — три человека: водитель, наводчик и командир.\n\nЕго можно разместить только в центре сборочной площадки. После завершения бронеавтомобиль встаёт на площадке. Снаряды для него нужно изготовить и зарядить отдельно.</SAN_BT7Order.description>
   <SAN_BT7Order.label>бронеавтомобиль «Ретсетель»</SAN_BT7Order.label>
   <SAN_BT7Pawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_BT7Pawn.comps.CompRefuelable.fuelGizmoLabel>
   <SAN_BT7Pawn.comps.CompRefuelable.fuelLabel>топливо</SAN_BT7Pawn.comps.CompRefuelable.fuelLabel>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MakeSAN_Ammo_75mmInfantryGun_HE.label>сделать 10 75-мм фугасных снарядов лёгкого полевого орудия</MakeSAN_Ammo_75mmInfantryGun_HE.label>
+  <MakeSAN_Ammo_75mmInfantryGun_HE.description>Делает 10 75-мм фугасных снарядов лёгкого полевого орудия.</MakeSAN_Ammo_75mmInfantryGun_HE.description>
+  <MakeSAN_Ammo_75mmInfantryGun_HE.jobString>делает 75-мм фугасные снаряды лёгкого полевого орудия.</MakeSAN_Ammo_75mmInfantryGun_HE.jobString>
+  <MakeSAN_Ammo_75mmInfantryGun_HEAT.label>сделать 10 75-мм кумулятивных снарядов лёгкого полевого орудия</MakeSAN_Ammo_75mmInfantryGun_HEAT.label>
+  <MakeSAN_Ammo_75mmInfantryGun_HEAT.description>Делает 10 75-мм кумулятивных снарядов лёгкого полевого орудия.</MakeSAN_Ammo_75mmInfantryGun_HEAT.description>
+  <MakeSAN_Ammo_75mmInfantryGun_HEAT.jobString>делает 75-мм кумулятивные снаряды лёгкого полевого орудия.</MakeSAN_Ammo_75mmInfantryGun_HEAT.jobString>
+</LanguageData>
