@@ -5,7 +5,7 @@
   <SAN_RadioTrade_Hostile>Враждебны — торговли нет</SAN_RadioTrade_Hostile>
   <SAN_RadioTrade_NoBeacon>Нужен торговый радиомаяк под питанием (или орбитальный торговый маяк)</SAN_RadioTrade_NoBeacon>
   <SAN_RadioTrade_NoHook>Нужен грузовой крюк под открытым небом</SAN_RadioTrade_NoHook>
-  <SAN_RadioTrade_Booked>{FACTION_name}: сделка подтверждена. Проданное загружено на грузовой крюк; их транспорт прибудет за ним примерно через {HOURS} ч. и сбросит на парашютах купленное.</SAN_RadioTrade_Booked>
+  <SAN_RadioTrade_Booked>{FACTION_name}: сделка подтверждена. Проданные товары погружены на грузовой крюк; транспорт заберёт их примерно через {HOURS} ч. В это же время на парашютах сбросят купленные товары.</SAN_RadioTrade_Booked>
   <SAN_RadioTrade_Arrived>Транспорт фракции {FACTION_name} над грузовым крюком — сбрасывает на парашютах купленное.</SAN_RadioTrade_Arrived>
   <SAN_RadioTrade_ArrivedPickup>Транспорт фракции {FACTION_name} идёт за грузом на грузовом крюке.</SAN_RadioTrade_ArrivedPickup>
   <SAN_RadioTrade_Snatched>Транспорт фракции {FACTION_name} подхватил груз с грузового крюка.</SAN_RadioTrade_Snatched>
