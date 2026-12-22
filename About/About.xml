@@ -18,9 +18,7 @@
     <li>Ludeon.RimWorld.Ideology</li>
     <li>CETeam.CombatExtended</li>
   </loadAfter>
-  <description>Неофициальный русский перевод Canopier для RimWorld 1.7.
-
-Нужен оригинальный Canopier, а также Harmony, Biotech и Odyssey. В списке модов оригинал должен стоять выше перевода. После включения выберите русский язык в настройках игры.
+  <description>Неофициальный русский перевод Canopier для RimWorld 1.7. Нужны оригинальный Canopier, Harmony, Biotech и Odyssey.
 
 Перевод выполнен с помощью ИИ. Заметили ошибку или опечатку? Напишите в комментариях.</description>
 </ModMetaData>
