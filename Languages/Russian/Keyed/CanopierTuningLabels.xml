@@ -273,11 +273,11 @@
   <SAN_Tuning_SAN_VehicleTuning_velvaraTwoGunDefenders>Вражеская база: 2 зенитных орудия (защитников от)</SAN_Tuning_SAN_VehicleTuning_velvaraTwoGunDefenders>
   <SAN_Tuning_SAN_VehicleTuning_velvaraTwoGunDefenders_Desc>Вражеская база, где не меньше этого числа защитников, держит две «Велвары» (зенитных орудия).</SAN_Tuning_SAN_VehicleTuning_velvaraTwoGunDefenders_Desc>
   <SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds>Запасные снаряды зенитного орудия</SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds>
-  <SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds_Desc>Запасные снаряды, сложенные рядом с зенитными орудиями вражеских баз и рейдов, а также с одолженными союзниками орудиями. Снаряды, заряженные в орудие, не считаются.</SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds_Desc>Запасные снаряды, сложенные рядом с зенитными орудиями вражеских баз и рейдов. Снаряды, заряженные в орудие, не считаются.</SAN_Tuning_SAN_VehicleTuning_velvaraSpareRounds_Desc>
   <SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing>Интервал между зенитными орудиями</SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing>
-  <SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing_Desc>На каком расстоянии друг от друга ставят зенитные орудия, когда размещают несколько сразу: орудия вражеских баз и фронтовых штабов, а также одолженные союзником. Чем выше, тем шире они расставлены (может поместиться меньше орудий, в том числе одолженных).</SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing_Desc>На каком расстоянии друг от друга ставят зенитные орудия, когда размещают несколько сразу: орудия вражеских баз и фронтовых штабов. Чем выше, тем шире они расставлены (может поместиться меньше орудий).</SAN_Tuning_SAN_VehicleTuning_velvaraGunSpacing_Desc>
   <SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius>Поиск места для зенитного орудия (ближний)</SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius>
-  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius_Desc>Первое кольцо, в котором ищется место для зенитных орудий вражеских баз, фронтовых штабов и одолженных союзником. Здесь рассматриваются только просторные клетки, куда помещается корпус.</SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius_Desc>
+  <SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius_Desc>Первое кольцо, в котором ищется место для зенитных орудий вражеских баз и фронтовых штабов. Здесь рассматриваются только просторные клетки, куда помещается корпус.</SAN_Tuning_SAN_VehicleTuning_velvaraSpotNearRadius_Desc>
   <SAN_Tuning_SAN_VehicleTuning_velvaraSpotMidRadius>Поиск места для зенитного орудия (средний)</SAN_Tuning_SAN_VehicleTuning_velvaraSpotMidRadius>
   <SAN_Tuning_SAN_VehicleTuning_velvaraSpotMidRadius_Desc>Более широкое кольцо, которое ищется, если в ближнем места нет. Всё ещё только просторные клетки.</SAN_Tuning_SAN_VehicleTuning_velvaraSpotMidRadius_Desc>
   <SAN_Tuning_SAN_VehicleTuning_velvaraSpotFarRadius>Поиск места для зенитного орудия (дальний)</SAN_Tuning_SAN_VehicleTuning_velvaraSpotFarRadius>
@@ -326,7 +326,7 @@
   <SAN_Tuning_SAN_RaidTuning_batteryChance_Desc>Шанс, что рейд выше порога орудий приведёт полевое или зенитное орудие. Увеличьте значение, чтобы чаще встречать орудия.</SAN_Tuning_SAN_RaidTuning_batteryChance_Desc>
   <SAN_Tuning_SAN_RaidTuning_gliderSquad_Section>Планеры</SAN_Tuning_SAN_RaidTuning_gliderSquad_Section>
   <SAN_Tuning_SAN_RaidTuning_gliderSquad>Пехоты на планер</SAN_Tuning_SAN_RaidTuning_gliderSquad>
-  <SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>Солдат, перевозимых одним планером, — и во вражеских рейдах, и в союзных планерных штурмах. Уменьшите значение, и те же силы придут на большем числе планеров.</SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>
+  <SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>Солдат, перевозимых одним планером. Уменьшите значение, и те же силы придут на большем числе планеров.</SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>
   <SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode>Расчёт очков планерного штурма по</SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode>
   <SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode_Desc>Планерный штурм Ретара урезает пехоту так же, как ванильный рейд, прибывающий этим способом, — по множителю и минимуму очков для этого способа прибытия. Если при таких очках угрозы этот способ не выбирается, штурм не приходит. По умолчанию — ванильное «Высадка в центре» (×0,5 до ×0,3, ничего при 300 очках и ниже).</SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryCacheShells_Section>Размещение вражеских орудий</SAN_Tuning_SAN_RaidTuning_batteryCacheShells_Section>
@@ -357,9 +357,9 @@
   <SAN_Tuning_SAN_RaidTuning_hqMinPoints>Порог фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqMinPoints>
   <SAN_Tuning_SAN_RaidTuning_hqMinPoints_Desc>Наименьшие очки угрозы для фронтового штаба — вражеского лагеря на карте мира, который раз за разом шлёт волны на колонию. Увеличьте значение, чтобы штабы появлялись позже.</SAN_Tuning_SAN_RaidTuning_hqMinPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqMinTiles>Мин. расстояние до штаба</SAN_Tuning_SAN_RaidTuning_hqMinTiles>
-  <SAN_Tuning_SAN_RaidTuning_hqMinTiles_Desc>Ближайшее расстояние от колонии, на котором может появиться фронтовой штаб или лагерь похитителей. Увеличьте значение, чтобы они держались дальше.</SAN_Tuning_SAN_RaidTuning_hqMinTiles_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqMinTiles_Desc>Ближайшее расстояние от колонии, на котором может появиться фронтовой штаб или лагерь интернированных. Увеличьте значение, чтобы они держались дальше.</SAN_Tuning_SAN_RaidTuning_hqMinTiles_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqMaxTiles>Макс. расстояние до штаба</SAN_Tuning_SAN_RaidTuning_hqMaxTiles>
-  <SAN_Tuning_SAN_RaidTuning_hqMaxTiles_Desc>Самое дальнее расстояние от колонии, на котором может появиться фронтовой штаб или лагерь похитителей, по расстоянию пешего пути. Увеличьте значение, и до них будет труднее добраться.</SAN_Tuning_SAN_RaidTuning_hqMaxTiles_Desc>
+  <SAN_Tuning_SAN_RaidTuning_hqMaxTiles_Desc>Самое дальнее расстояние от колонии, на котором может появиться фронтовой штаб или лагерь интернированных, по расстоянию пешего пути. Увеличьте значение, и до них будет труднее добраться.</SAN_Tuning_SAN_RaidTuning_hqMaxTiles_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqDeadlineDays>Срок дани фронтового штаба</SAN_Tuning_SAN_RaidTuning_hqDeadlineDays>
   <SAN_Tuning_SAN_RaidTuning_hqDeadlineDays_Desc>Если фронтовой штаб всё ещё стоит спустя столько дней, его командир требует дань. Увеличьте значение, чтобы было больше времени на удар.</SAN_Tuning_SAN_RaidTuning_hqDeadlineDays_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqGarrisonShare>Размер гарнизона штаба</SAN_Tuning_SAN_RaidTuning_hqGarrisonShare>
@@ -440,7 +440,7 @@
   <SAN_Tuning_SAN_RaidTuning_siegeMinPoints>Порог осадного рейда</SAN_Tuning_SAN_RaidTuning_siegeMinPoints>
   <SAN_Tuning_SAN_RaidTuning_siegeMinPoints_Desc>Наименьшие очки угрозы для парашютного осадного рейда. Увеличьте значение, чтобы осады появлялись позже.</SAN_Tuning_SAN_RaidTuning_siegeMinPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Section>Похищенные колонисты</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Section>
-  <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor>Охрана лагеря похитителей</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor>
+  <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor>Охрана лагеря интернированных</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor>
   <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Desc>Размер сил врага, охраняющих лагерь, где держат похищенных колонистов, как доля текущих очков угрозы. Увеличьте значение, чтобы спасение было труднее.</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Section>Фронтовой штаб</SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Section>
   <SAN_Tuning_SAN_RaidTuning_hqRansomPerPower>Выкуп (серебро за ед. боевой мощи)</SAN_Tuning_SAN_RaidTuning_hqRansomPerPower>

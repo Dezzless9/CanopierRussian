@@ -27,6 +27,10 @@
   <SAN_Kettenkrad_NoFuel>Топливо кончилось — чтобы двигаться, нужно химтопливо</SAN_Kettenkrad_NoFuel>
   <SAN_Kettenkrad_Immobile>Тягач «Варан» не может двигаться: {0} — уничтожено</SAN_Kettenkrad_Immobile>
   <SAN_Kettenkrad_GunLost>Не может стрелять: {0} — уничтожено</SAN_Kettenkrad_GunLost>
+  <SAN_Kettenkrad_Load>Погрузить груз</SAN_Kettenkrad_Load>
+  <SAN_Kettenkrad_LoadDesc>Выберите, что погрузить на тягач «Варан». Колонисты принесут груз. На борт помещается до {0} кг.</SAN_Kettenkrad_LoadDesc>
+  <SAN_Kettenkrad_LoadCancel>Отменить погрузку</SAN_Kettenkrad_LoadCancel>
+  <SAN_Kettenkrad_LoadCancelDesc>Остановить погрузку. Груз, уже находящийся на борту, останется на месте.</SAN_Kettenkrad_LoadCancelDesc>
   <SAN_Kettenkrad_LoadCargo>Погрузить на тягач «Варан»</SAN_Kettenkrad_LoadCargo>
   <SAN_Kettenkrad_UnloadCargo>Выгрузить груз</SAN_Kettenkrad_UnloadCargo>
   <SAN_Kettenkrad_LoadWounded>Погрузить раненых на тягач «Варан»</SAN_Kettenkrad_LoadWounded>

@@ -4,5 +4,5 @@
   <SAN_RescueCamp.approachingReportString>Идёт в рейд на {0}.</SAN_RescueCamp.approachingReportString>
   <SAN_RescueCamp.arrivedLetter>Один из наших людей заперт в камере этого лагеря. Доберитесь до него, помогите — и он вернётся с вами.</SAN_RescueCamp.arrivedLetter>
   <SAN_RescueCamp.description>Временный лагерь, где удерживают одного из наших похищенных людей. Доберитесь до пленника в камере и помогите ему выбраться, чтобы вернуть его домой.</SAN_RescueCamp.description>
-  <SAN_RescueCamp.label>лагерь с пленниками</SAN_RescueCamp.label>
+  <SAN_RescueCamp.label>лагерь интернированных</SAN_RescueCamp.label>
 </LanguageData>
