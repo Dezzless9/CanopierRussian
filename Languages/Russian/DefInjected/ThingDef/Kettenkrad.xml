@@ -5,7 +5,7 @@
   <SAN_KettenkradPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_KettenkradPawn.comps.CompRefuelable.fuelGizmoLabel>
   <SAN_KettenkradPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_KettenkradPawn.comps.CompRefuelable.fuelLabel>
   <SAN_KettenkradPawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_KettenkradPawn.comps.CompRefuelable.outOfFuelMessage>
-  <SAN_KettenkradPawn.description>Небольшой гусеничный тягач с одним передним колесом. Управляется одним водителем и может взять ещё двоих на заднее сиденье.\n\nНебольшой и быстрый, он пролезает по узким проходам, но броня у него тонкая, поэтому пули попадают и по пассажирам. Повреждённый тягач ремонтируют навыком строительства.</SAN_KettenkradPawn.description>
+  <SAN_KettenkradPawn.description>Небольшой гусеничный тягач с одним передним колесом. Управляется одним водителем и может взять ещё двоих на заднее сиденье. Он берёт до 150 кг груза, а на заднее сиденье можно уложить до двух раненых.\n\nНебольшой и быстрый, он пролезает по узким проходам, но броня у него тонкая, поэтому пули попадают и по пассажирам. Повреждённый тягач ремонтируют навыком строительства.</SAN_KettenkradPawn.description>
   <SAN_KettenkradPawn.label>тягач «Варан»</SAN_KettenkradPawn.label>
   <SAN_KettenkradPawn.tools.0.label>корпус</SAN_KettenkradPawn.tools.0.label>
 </LanguageData>

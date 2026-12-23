@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <SAN_AirborneTransport_ParadropCommand>Запустить десантирование</SAN_AirborneTransport_ParadropCommand>
-  <SAN_AirborneTransport_ParadropCommandDesc>Высадить загруженных людей любой расы и груз над поселением, объектом или пустой клеткой карты мира, после чего самолёт автоматически вернётся в исходную точку вылета. Химтопливо расходуется на обоих отрезках пути.</SAN_AirborneTransport_ParadropCommandDesc>
+  <SAN_AirborneTransport_ParadropCommandDesc>Высадить загруженных людей любой расы и груз над поселением, объектом или пустой клеткой карты мира, после чего самолёт автоматически вернётся в исходную точку вылета. Химтопливо расходуется на обоих отрезках пути. Выберите поселение, в котором находится самолёт, чтобы высадить десант в любом месте его карты; расход химтоплива на такой сброс — всего {0}.</SAN_AirborneTransport_ParadropCommandDesc>
   <SAN_AirborneTransport_MapTargetRequired>Эту клетку нельзя использовать как цель десантирования.</SAN_AirborneTransport_MapTargetRequired>
   <SAN_AirborneTransport_NoAirInSpace>В космосе нет воздуха: ни парашют, ни планер там не спустятся, и транспорт туда не долетит.</SAN_AirborneTransport_NoAirInSpace>
   <SAN_AirborneTransport_DifferentTargetRequired>Выберите цель, отличную от исходного поселения.</SAN_AirborneTransport_DifferentTargetRequired>

@@ -27,4 +27,12 @@
   <SAN_Kettenkrad_NoFuel>Топливо кончилось — чтобы двигаться, нужно химтопливо</SAN_Kettenkrad_NoFuel>
   <SAN_Kettenkrad_Immobile>Тягач «Варан» не может двигаться: {0} — уничтожено</SAN_Kettenkrad_Immobile>
   <SAN_Kettenkrad_GunLost>Не может стрелять: {0} — уничтожено</SAN_Kettenkrad_GunLost>
+  <SAN_Kettenkrad_LoadCargo>Погрузить на тягач «Варан»</SAN_Kettenkrad_LoadCargo>
+  <SAN_Kettenkrad_UnloadCargo>Выгрузить груз</SAN_Kettenkrad_UnloadCargo>
+  <SAN_Kettenkrad_LoadWounded>Погрузить раненых на тягач «Варан»</SAN_Kettenkrad_LoadWounded>
+  <SAN_Kettenkrad_UnloadWounded>Выгрузить раненых</SAN_Kettenkrad_UnloadWounded>
+  <SAN_Kettenkrad_UnloadCargoDesc>Выгрузить весь груз рядом с тягачом «Варан».</SAN_Kettenkrad_UnloadCargoDesc>
+  <SAN_Kettenkrad_UnloadWoundedDesc>Выгрузить всех, кто лежит на заднем сиденье, рядом с тягачом «Варан».</SAN_Kettenkrad_UnloadWoundedDesc>
+  <SAN_Kettenkrad_Wounded>Раненые: {0}</SAN_Kettenkrad_Wounded>
+  <SAN_Kettenkrad_WoundedLeft>{0} не может ехать с вами и снят с тягача «Варан».</SAN_Kettenkrad_WoundedLeft>
 </LanguageData>

@@ -17,6 +17,7 @@
   <SAN_HQ_DemandRefuse>Отказать</SAN_HQ_DemandRefuse>
   <SAN_HQ_RansomLabel>Предложение выкупа за {0}</SAN_HQ_RansomLabel>
   <SAN_HQ_RansomText>{0} на связи. Верните им пленённого командира {1}, и они пришлют {2} серебра и восстановят отношения (доброжелательность +{3}).</SAN_HQ_RansomText>
+  <SAN_HQ_RansomTextSilver>{0} на связи. Они предлагают {2} серебра, если вы вернёте им пленённого командира {1}.</SAN_HQ_RansomTextSilver>
   <SAN_HQ_RansomAccept>Вернуть</SAN_HQ_RansomAccept>
   <SAN_HQ_RansomRefuse>Отказать</SAN_HQ_RansomRefuse>
   <SAN_HQ_EndedPeace>{1} больше не воюют с нами. {0} сворачивает операцию.</SAN_HQ_EndedPeace>
