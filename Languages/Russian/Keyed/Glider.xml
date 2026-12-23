@@ -7,7 +7,7 @@
   <SAN_Glider_Launch>Начать штурм</SAN_Glider_Launch>
   <SAN_Glider_LaunchDesc>Отбуксируйте к цели прицепленные планеры ({0} шт.) и отцепите их над ней. Обратного пути нет — всем, кто приземлится, придётся идти обратно в зону действия небесного крюка.\n\nКаждый планер приземляется по отдельному броску; управляет им тот, кто на борту.</SAN_Glider_LaunchDesc>
   <SAN_Glider_TransportCooldown>Самолёт ещё не может снова лететь ({0})</SAN_Glider_TransportCooldown>
-  <SAN_Glider_TransportHoldNotEmpty>На транспорте есть кто-то или что-то кроме экипажа — сначала разгрузите его</SAN_Glider_TransportHoldNotEmpty>
+  <SAN_Glider_TransportHoldNotEmpty>На транспорте есть кто-то, кроме экипажа, или кто-то ещё назначен на погрузку — сначала разгрузите его или отмените погрузку</SAN_Glider_TransportHoldNotEmpty>
   <SAN_Glider_OutOfRange>Вне дальности планера</SAN_Glider_OutOfRange>
   <SAN_Glider_TargetLabel>{0} / {1} клеток — в одну сторону. Обратно до подхвата пешком: {2} клеток</SAN_Glider_TargetLabel>
   <SAN_Glider_NeedsMapParent>Там негде приземлиться</SAN_Glider_NeedsMapParent>

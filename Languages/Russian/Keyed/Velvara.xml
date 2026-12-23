@@ -54,7 +54,7 @@
   <SAN_Velvara_SkyGlider>вражеский планер</SAN_Velvara_SkyGlider>
   <SAN_Velvara_SkyTransport>вражеский транспорт</SAN_Velvara_SkyTransport>
   <SAN_Velvara_SkyPod>вражеская транспортная капсула</SAN_Velvara_SkyPod>
-  <SAN_Velvara_GliderBrokeUp>Один из планеров фракции {0} развалился в воздухе от зенитного огня. Никто из тех, кто был на борту, не выжил.</SAN_Velvara_GliderBrokeUp>
+  <SAN_Velvara_GliderBrokeUp>Один из планеров фракции {0} развалился в воздухе от зенитного огня.</SAN_Velvara_GliderBrokeUp>
   <SAN_Velvara_TransportHit>Вражеский транспорт, получивший попадание зенитного огня, разворачивается, оставляя за собой дым. {0} чел. так и не успели его покинуть.</SAN_Velvara_TransportHit>
   <SAN_Velvara_TransportHitAll>Вражеский транспорт, получивший попадание зенитного огня, пролетает мимо, оставляя за собой дым.</SAN_Velvara_TransportHitAll>
   <SAN_Velvara_TransportDownLabel>Вражеский транспорт сбит</SAN_Velvara_TransportDownLabel>
@@ -85,9 +85,9 @@
   <SAN_Velvara_LocatorNotHome>Это не домашняя карта — не слушаем</SAN_Velvara_LocatorNotHome>
   <SAN_Velvara_SearchlightOn>Вкл. — ночью цели в небе в пределах {0} клеток поражаются как днём</SAN_Velvara_SearchlightOn>
   <SAN_Velvara_SearchlightOff>Выкл. — ночью зенитный огонь без подсветки</SAN_Velvara_SearchlightOff>
-  <SAN_Velvara_OurGliderBrokeUp>От зенитного огня один из наших планеров развалился в воздухе. Никто из находившихся на борту не выжил.</SAN_Velvara_OurGliderBrokeUp>
+  <SAN_Velvara_OurGliderBrokeUp>От зенитного огня один из наших планеров развалился в воздухе.</SAN_Velvara_OurGliderBrokeUp>
   <SAN_Velvara_CrewCommand>Расчёт зенитного орудия</SAN_Velvara_CrewCommand>
-  <SAN_Velvara_CrewCommandDesc>Назначьте наводчика и заряжающего этого зенитного орудия (как пилота и второго пилота транспорта). Когда звучит воздушная тревога, они приходят к этому орудию по работе «ПВО» и садятся на него, а когда тревога кончается — сходят. Если они спят или отдыхают, тревога будит и отправляет их (небольшой удар по настроению, раз в день).\n\nСтреляет один наводчик; с заряжающим очереди идут чаще. Колонист занимает только одно место на одном орудии.</SAN_Velvara_CrewCommandDesc>
+  <SAN_Velvara_CrewCommandDesc>Назначьте наводчика и заряжающего этого зенитного орудия (как пилота и второго пилота транспорта). Когда звучит воздушная тревога, они приходят к этому орудию по работе «ПВО» и садятся на него, а когда тревога кончается — сходят. Если они спят или отдыхают, тревога будит и отправляет их (небольшой удар по настроению, раз в день).\n\nСтреляет один наводчик; с заряжающим очереди идут чаще по парашютистам и наземным целям. Колонист занимает только одно место на одном орудии.</SAN_Velvara_CrewCommandDesc>
   <SAN_Velvara_GunnerSlot>Наводчик</SAN_Velvara_GunnerSlot>
   <SAN_Velvara_LoaderSlot>Заряжающий</SAN_Velvara_LoaderSlot>
   <SAN_Velvara_SlotEmpty>(пусто)</SAN_Velvara_SlotEmpty>
@@ -95,7 +95,7 @@
   <SAN_Velvara_CrewCandidate>{0} (Стрельба {1})</SAN_Velvara_CrewCandidate>
   <SAN_Velvara_CrewElsewhere>— в расчёте: {0}</SAN_Velvara_CrewElsewhere>
   <SAN_Velvara_CrewLine>Наводчик: {0} · Заряжающий: {1}</SAN_Velvara_CrewLine>
-  <SAN_Velvara_CrewWindowNote>Когда звучит воздушная тревога, они приходят по работе «ПВО» — по её приоритету во вкладке работы, прерывая то, чем заняты. Если они спят или отдыхают, их будят и отправляют. Стреляет один наводчик; с заряжающим перерыв между очередями сокращается на {0} с.</SAN_Velvara_CrewWindowNote>
+  <SAN_Velvara_CrewWindowNote>Когда звучит воздушная тревога, они приходят по работе «ПВО» — по её приоритету во вкладке работы, прерывая то, чем заняты. Если они спят или отдыхают, их будят и отправляют. Стреляет один наводчик; с заряжающим перерыв между очередями при стрельбе по парашютистам и наземным целям сокращается на {0} с.</SAN_Velvara_CrewWindowNote>
   <SAN_Velvara_Immobile>Зенитное орудие не может двигаться: {0} — уничтожено</SAN_Velvara_Immobile>
   <SAN_Velvara_GunLost>Зенитное орудие не может стрелять: {0} — уничтожено</SAN_Velvara_GunLost>
 </LanguageData>

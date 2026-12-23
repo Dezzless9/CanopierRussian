@@ -12,7 +12,7 @@
   <SAN_Tuning_SAN_OperationsTuning_jobFailGoodwill>Потеря доброжелательности при провале задания</SAN_Tuning_SAN_OperationsTuning_jobFailGoodwill>
   <SAN_Tuning_SAN_OperationsTuning_jobFailGoodwill_Desc>Доброжелательность, теряемая с фракцией-заказчиком при провале принятого задания. Увеличьте значение, чтобы провал был болезненнее.</SAN_Tuning_SAN_OperationsTuning_jobFailGoodwill_Desc>
   <SAN_Tuning_SAN_OperationsTuning_jobPartialEnough>Порог частичного успеха</SAN_Tuning_SAN_OperationsTuning_jobPartialEnough>
-  <SAN_Tuning_SAN_OperationsTuning_jobPartialEnough_Desc>Если доставлена хотя бы такая доля припасов или спасена такая доля отряда, это считается частичным успехом и оплачивается. Увеличьте значение, чтобы частичный успех давался труднее.</SAN_Tuning_SAN_OperationsTuning_jobPartialEnough_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobPartialEnough_Desc>Если доставлена хотя бы такая доля припасов, это считается частичным успехом и оплачивается. Застрявший отряд платит за каждого спасённого, даже за одного; спасите хотя бы такую долю — и один из них может присоединиться к вам. Увеличьте значение, чтобы усложнить оба задания.</SAN_Tuning_SAN_OperationsTuning_jobPartialEnough_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplyDays_Section>Задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyDays_Section>
   <SAN_Tuning_SAN_OperationsTuning_supplyDays>Срок задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyDays>
   <SAN_Tuning_SAN_OperationsTuning_supplyDays_Desc>Сколько дней отведено на сброс припасов осаждённому форпосту, прежде чем задание провалится. Увеличьте значение для большего запаса времени.</SAN_Tuning_SAN_OperationsTuning_supplyDays_Desc>
@@ -51,7 +51,7 @@
   <SAN_Tuning_SAN_OperationsTuning_medevacCareDays>Ожидание лечения при медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacCareDays>
   <SAN_Tuning_SAN_OperationsTuning_medevacCareDays_Desc>На сколько дней после срока эвакуации задание ждёт, пока пациент поправится и уйдёт. Если к этому времени он встал на ноги в нашей колонии — задание оплачивается. Если всё ещё лежит — оно завершается без награды и без штрафа.</SAN_Tuning_SAN_OperationsTuning_medevacCareDays_Desc>
   <SAN_Tuning_SAN_OperationsTuning_medevacGoodwill>Доброжелательность за медэвакуацию</SAN_Tuning_SAN_OperationsTuning_medevacGoodwill>
-  <SAN_Tuning_SAN_OperationsTuning_medevacGoodwill_Desc>Доброжелательность, получаемая от заказчика за вывоз пациента.</SAN_Tuning_SAN_OperationsTuning_medevacGoodwill_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacGoodwill_Desc>Доброжелательность, получаемая от заказчика после того, как вывезенный вами пациент выздоровеет и уйдёт.</SAN_Tuning_SAN_OperationsTuning_medevacGoodwill_Desc>
   <SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Section>Разведка</SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Section>
   <SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance>Базовый шанс успеха разведки</SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance>
   <SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Desc>Базовый шанс успеха разведывательного полёта транспорта над вражеской базой. Навык пилота его повышает, вражеские зенитные орудия — понижают.</SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Desc>
