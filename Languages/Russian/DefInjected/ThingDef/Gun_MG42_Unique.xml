@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_MG42MachineGun_Unique.comps.CompEquippableAbilityReloadable_Canopier.chargeNoun>заряд</SAN_Gun_MG42MachineGun_Unique.comps.CompEquippableAbilityReloadable_Canopier.chargeNoun>
+  <SAN_Gun_MG42MachineGun_Unique.comps.CompEquippableAbilityReloadable_Canopier.cooldownGerund>перезарядка</SAN_Gun_MG42MachineGun_Unique.comps.CompEquippableAbilityReloadable_Canopier.cooldownGerund>
+  <SAN_Gun_MG42MachineGun_Unique.comps.CompUniqueWeapon.namerLabels.0>пулемёт «Кайла»</SAN_Gun_MG42MachineGun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <SAN_Gun_MG42MachineGun_Unique.comps.CompUniqueWeapon.namerLabels.1>пулемёт</SAN_Gun_MG42MachineGun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <SAN_Gun_MG42MachineGun_Unique.comps.CompUniqueWeapon.namerLabels.2>ручной пулемёт</SAN_Gun_MG42MachineGun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <SAN_Gun_MG42MachineGun_Unique.description>Пулемёт «Кайла» с индивидуально подогнанными деталями.</SAN_Gun_MG42MachineGun_Unique.description>
+  <SAN_Gun_MG42MachineGun_Unique.label>уникальный пулемёт «Кайла»</SAN_Gun_MG42MachineGun_Unique.label>
+  <SAN_Gun_MG42MachineGun_Unique.verbs.Verb_ShootCanopier.label>уникальный пулемёт «Кайла»</SAN_Gun_MG42MachineGun_Unique.verbs.Verb_ShootCanopier.label>
+</LanguageData>

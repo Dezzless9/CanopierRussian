@@ -14,6 +14,8 @@
   <SAN_Velvara_CrewLost>Один из расчёта выбыл, и зенитное орудие остановилось</SAN_Velvara_CrewLost>
   <SAN_Velvara_CrewDowned>{0} выведен из строя, и расчёт зенитного орудия оставил его</SAN_Velvara_CrewDowned>
   <SAN_Velvara_CrewMental>У {0} случился психический срыв, и расчёт зенитного орудия оставил его</SAN_Velvara_CrewMental>
+  <SAN_Velvara_CrewLabor>У {0} начались роды, и она покинула зенитное орудие</SAN_Velvara_CrewLabor>
+  <SAN_Velvara_CrewLaborAll>У {0} начались роды, и расчёт зенитного орудия оставил его</SAN_Velvara_CrewLaborAll>
   <SAN_Velvara_CrewHit>Ранение у орудия вывело {0} из строя, и расчёт зенитного орудия оставил его</SAN_Velvara_CrewHit>
   <SAN_Velvara_Destroyed>Зенитное орудие уничтожено, а его расчёт успел выбраться</SAN_Velvara_Destroyed>
   <SAN_Velvara_Deploy>Развернуть</SAN_Velvara_Deploy>

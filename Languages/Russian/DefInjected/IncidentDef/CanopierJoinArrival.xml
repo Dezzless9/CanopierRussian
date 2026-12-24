@@ -2,5 +2,5 @@
 <LanguageData>
   <SAN_Canopier_ParachuteJoin.label>высадка канопьерских добровольцев</SAN_Canopier_ParachuteJoin.label>
   <SAN_Canopier_ParachuteJoin.letterLabel>высадка канопьерских добровольцев</SAN_Canopier_ParachuteJoin.letterLabel>
-  <SAN_Canopier_ParachuteJoin.letterText>Канопьер по имени [PAWN_nameDef] спускается на парашюте к колонии. [PAWN_pronoun] хочет присоединиться к ней.</SAN_Canopier_ParachuteJoin.letterText>
+  <SAN_Canopier_ParachuteJoin.letterText>Канопьер по имени [PAWN_nameDef] хочет присоединиться к вашей колонии. Если вы согласитесь, [PAWN_pronoun] спустится к ней на парашюте.</SAN_Canopier_ParachuteJoin.letterText>
 </LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SAN_Gun_StG44Rifle_Unique.comps.CompEquippableAbilityReloadable_Canopier.chargeNoun>заряд</SAN_Gun_StG44Rifle_Unique.comps.CompEquippableAbilityReloadable_Canopier.chargeNoun>
+  <SAN_Gun_StG44Rifle_Unique.comps.CompEquippableAbilityReloadable_Canopier.cooldownGerund>перезарядка</SAN_Gun_StG44Rifle_Unique.comps.CompEquippableAbilityReloadable_Canopier.cooldownGerund>
+  <SAN_Gun_StG44Rifle_Unique.comps.CompUniqueWeapon.namerLabels.0>штурмовая винтовка «Дерен»</SAN_Gun_StG44Rifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <SAN_Gun_StG44Rifle_Unique.comps.CompUniqueWeapon.namerLabels.1>штурмовая винтовка</SAN_Gun_StG44Rifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <SAN_Gun_StG44Rifle_Unique.comps.CompUniqueWeapon.namerLabels.2>боевая винтовка</SAN_Gun_StG44Rifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <SAN_Gun_StG44Rifle_Unique.description>Штурмовая винтовка «Дерен» с индивидуально подогнанными деталями.</SAN_Gun_StG44Rifle_Unique.description>
+  <SAN_Gun_StG44Rifle_Unique.label>уникальная штурмовая винтовка «Дерен»</SAN_Gun_StG44Rifle_Unique.label>
+  <SAN_Gun_StG44Rifle_Unique.verbs.Verb_ShootCanopier.label>уникальная штурмовая винтовка «Дерен»</SAN_Gun_StG44Rifle_Unique.verbs.Verb_ShootCanopier.label>
+</LanguageData>

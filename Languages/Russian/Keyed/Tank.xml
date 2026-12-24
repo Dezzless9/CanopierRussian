@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <SAN_Tank_Board>Сесть на борт</SAN_Tank_Board>
-  <SAN_Tank_BoardDesc>Выберите колониста, чтобы посадить его в бронеавтомобиль. По порядку посадки это водитель, наводчик и командир. Для движения достаточно {0} чел. на борту; чтобы стрелять, нужен ещё и наводчик.</SAN_Tank_BoardDesc>
+  <SAN_Tank_BoardDesc>Выберите колониста, чтобы посадить его в бронеавтомобиль, затем место: водитель, наводчик или командир. Для движения нужен водитель, а для стрельбы — наводчик.</SAN_Tank_BoardDesc>
+  <SAN_Tank_BoardDriver>Сесть водителем</SAN_Tank_BoardDriver>
+  <SAN_Tank_BoardGunner>Сесть наводчиком</SAN_Tank_BoardGunner>
+  <SAN_Tank_BoardGunnerSkill>Сесть наводчиком (Стрельба {0})</SAN_Tank_BoardGunnerSkill>
+  <SAN_Tank_BoardCommander>Сесть командиром</SAN_Tank_BoardCommander>
+  <SAN_Tank_SeatTaken>{0} уже сидит на этом месте</SAN_Tank_SeatTaken>
+  <SAN_Tank_Seats>Водитель: {0} · Наводчик: {1} · Командир: {2}</SAN_Tank_Seats>
   <SAN_Tank_CrewFull>Свободных мест нет</SAN_Tank_CrewFull>
   <SAN_Tank_NotOurCrew>Экипаж бронеавтомобиля могут составлять только колонисты</SAN_Tank_NotOurCrew>
   <SAN_Tank_CrewNoPath>{0} не может добраться до бронеавтомобиля</SAN_Tank_CrewNoPath>
@@ -13,6 +19,8 @@
   <SAN_Tank_CrewLost>Бронеавтомобиль остановился: экипаж потерян</SAN_Tank_CrewLost>
   <SAN_Tank_CrewDowned>{0} выведен из строя, и все вышли из бронеавтомобиля</SAN_Tank_CrewDowned>
   <SAN_Tank_CrewMental>У {0} случился психический срыв, и все вышли из бронеавтомобиля</SAN_Tank_CrewMental>
+  <SAN_Tank_CrewLabor>У {0} начались роды, и она вышла из бронеавтомобиля</SAN_Tank_CrewLabor>
+  <SAN_Tank_CrewLaborAll>У {0} начались роды, и все вышли из бронеавтомобиля</SAN_Tank_CrewLaborAll>
   <SAN_Tank_CrewHit>Снаряд пробил броню и вывел {0} из строя — все вышли из бронеавтомобиля</SAN_Tank_CrewHit>
   <SAN_Tank_Destroyed>Бронеавтомобиль уничтожен, а экипаж успел выбраться</SAN_Tank_Destroyed>
   <SAN_Tank_CrewUnfit>{0} в таком состоянии не может служить в экипаже бронеавтомобиля</SAN_Tank_CrewUnfit>
@@ -24,11 +32,11 @@
   <SAN_Tank_DeployDesc>Поставить готовый бронеавтомобиль на землю рядом с этим местом.</SAN_Tank_DeployDesc>
   <SAN_Tank_DeployNoRoom>Здесь негде поставить бронеавтомобиль</SAN_Tank_DeployNoRoom>
   <SAN_Tank_DeployNoMap>Здесь бронеавтомобиль поставить нельзя</SAN_Tank_DeployNoMap>
-  <SAN_Tank_NoGunner>Нет наводчика, стрелять нельзя — посадите ещё одного</SAN_Tank_NoGunner>
-  <SAN_Tank_GunnerCannotShoot>Наводчик {0} не может стрелять — посадите вторым кого-то другого</SAN_Tank_GunnerCannotShoot>
+  <SAN_Tank_NoGunner>Нет наводчика, стрелять нельзя — посадите кого-нибудь на его место</SAN_Tank_NoGunner>
+  <SAN_Tank_GunnerCannotShoot>Наводчик {0} не может стрелять — посадите кого-нибудь другого на его место</SAN_Tank_GunnerCannotShoot>
   <SAN_Tank_NoShells>Снаряды кончились — зарядите: {0}</SAN_Tank_NoShells>
   <SAN_Tank_Commanded>Командир на борту — стрельба быстрее и точнее</SAN_Tank_Commanded>
-  <SAN_Tank_NoCommander>Нет командира — посадите третьего, чтобы стрелять лучше</SAN_Tank_NoCommander>
+  <SAN_Tank_NoCommander>Нет командира — посадите кого-нибудь на его место, чтобы стрелять лучше</SAN_Tank_NoCommander>
   <SAN_Tank_NoFuel>Топливо кончилось, движение невозможно — загрузите химтопливо</SAN_Tank_NoFuel>
   <SAN_Tank_Designate>Огонь</SAN_Tank_Designate>
   <SAN_Tank_TeaTime>Угол чаепития</SAN_Tank_TeaTime>

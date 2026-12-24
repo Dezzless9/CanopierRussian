@@ -13,6 +13,8 @@
   <SAN_Kettenkrad_CrewLost>Тягач «Варан» потерял пассажиров и остановился</SAN_Kettenkrad_CrewLost>
   <SAN_Kettenkrad_CrewDowned>{0} выведен из строя, и все высадились из тягача «Варан»</SAN_Kettenkrad_CrewDowned>
   <SAN_Kettenkrad_CrewMental>У {0} случился психический срыв, и все высадились из тягача «Варан»</SAN_Kettenkrad_CrewMental>
+  <SAN_Kettenkrad_CrewLabor>У {0} начались роды, и она слезла с тягача «Варан»</SAN_Kettenkrad_CrewLabor>
+  <SAN_Kettenkrad_CrewLaborAll>У {0} начались роды, и все высадились из тягача «Варан»</SAN_Kettenkrad_CrewLaborAll>
   <SAN_Kettenkrad_CrewHit>Ранение вывело {0} из строя, и все высадились из тягача «Варан»</SAN_Kettenkrad_CrewHit>
   <SAN_Kettenkrad_Destroyed>Тягач «Варан» уничтожен, а все, кто был на борту, успели выбраться</SAN_Kettenkrad_Destroyed>
   <SAN_Kettenkrad_CrewUnfit>{0} в таком состоянии не может ехать на тягаче «Варан»</SAN_Kettenkrad_CrewUnfit>

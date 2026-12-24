@@ -13,6 +13,8 @@
   <SAN_TankDeck_CrewLost>Пассажиры сверху потеряны</SAN_TankDeck_CrewLost>
   <SAN_TankDeck_CrewDowned>{0} выведен из строя и упал с брони</SAN_TankDeck_CrewDowned>
   <SAN_TankDeck_CrewMental>Психический срыв заставил {0} слезть с брони</SAN_TankDeck_CrewMental>
+  <SAN_TankDeck_CrewLabor>У {0} начались роды, и она слезла с брони бронеавтомобиля</SAN_TankDeck_CrewLabor>
+  <SAN_TankDeck_CrewLaborAll>У {0} начались роды, и все пассажиры сверху слезли с брони</SAN_TankDeck_CrewLaborAll>
   <SAN_TankDeck_CrewHit>Попадание сбило {0} с брони бронеавтомобиля</SAN_TankDeck_CrewHit>
   <SAN_TankDeck_Destroyed>Бронеавтомобиль уничтожен, и пассажиры сверху успели спрыгнуть</SAN_TankDeck_Destroyed>
   <SAN_TankDeck_CrewUnfit>{0} в таком состоянии не может ехать сверху на бронеавтомобиле</SAN_TankDeck_CrewUnfit>

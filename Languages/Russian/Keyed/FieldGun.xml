@@ -14,6 +14,8 @@
   <SAN_FieldGun_CrewLost>Один из расчёта выбыл, и полевое орудие остановилось</SAN_FieldGun_CrewLost>
   <SAN_FieldGun_CrewDowned>{0} выведен из строя, и расчёт полевого орудия оставил его</SAN_FieldGun_CrewDowned>
   <SAN_FieldGun_CrewMental>У {0} случился психический срыв, и расчёт полевого орудия оставил его</SAN_FieldGun_CrewMental>
+  <SAN_FieldGun_CrewLabor>У {0} начались роды, и она покинула полевое орудие</SAN_FieldGun_CrewLabor>
+  <SAN_FieldGun_CrewLaborAll>У {0} начались роды, и расчёт полевого орудия оставил его</SAN_FieldGun_CrewLaborAll>
   <SAN_FieldGun_CrewHit>Ранение у орудия вывело {0} из строя, и расчёт полевого орудия оставил его</SAN_FieldGun_CrewHit>
   <SAN_FieldGun_Destroyed>Полевое орудие уничтожено, а его расчёт успел выбраться</SAN_FieldGun_Destroyed>
   <SAN_FieldGun_Deploy>Развернуть</SAN_FieldGun_Deploy>
