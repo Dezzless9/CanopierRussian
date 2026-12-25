@@ -2,7 +2,7 @@
 <LanguageData>
   <SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Section>Задания</SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Section>
   <SAN_Tuning_SAN_OperationsTuning_jobAnswerDays>Окно ответа на задание</SAN_Tuning_SAN_OperationsTuning_jobAnswerDays>
-  <SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Desc>Когда канопьерская фракция предлагает задание, у вас есть столько дней на согласие, прежде чем оно исчезнет. Увеличьте значение, чтобы было больше времени на раздумья.</SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Desc>Когда канопирская фракция предлагает задание, у вас есть столько дней на согласие, прежде чем оно исчезнет. Увеличьте значение, чтобы было больше времени на раздумья.</SAN_Tuning_SAN_OperationsTuning_jobAnswerDays_Desc>
   <SAN_Tuning_SAN_OperationsTuning_jobRestDays>Перерыв между заданиями</SAN_Tuning_SAN_OperationsTuning_jobRestDays>
   <SAN_Tuning_SAN_OperationsTuning_jobRestDays_Desc>Дней затишья после завершения задания, прежде чем появится следующее. Увеличьте значение, чтобы заданий было меньше.</SAN_Tuning_SAN_OperationsTuning_jobRestDays_Desc>
   <SAN_Tuning_SAN_OperationsTuning_jobMinTiles>Мин. расстояние до места задания</SAN_Tuning_SAN_OperationsTuning_jobMinTiles>
@@ -312,7 +312,7 @@
   <SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders_Desc>Каждая вражеская база получает постоянное число защитников из этого диапазона; сравнение с порогами для 1 и 2 орудий определяет число её зенитных орудий.</SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders_Desc>
   <SAN_Tuning_SAN_RaidTuning_tankPoints_Section>Бронеавтомобили в рейдах</SAN_Tuning_SAN_RaidTuning_tankPoints_Section>
   <SAN_Tuning_SAN_RaidTuning_tankPoints>Порог бронеавтомобиля в рейде</SAN_Tuning_SAN_RaidTuning_tankPoints>
-  <SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>Начиная с такого числа очков угрозы вражеский канопьерский рейд приводит один бронеавтомобиль с шансом «Шанс бронеавтомобиля в рейде». Бронеавтомобиль и его экипаж берутся из очков рейда, поэтому пехоты будет на столько же меньше (как в ванили). Увеличьте значение, чтобы бронеавтомобили приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>Начиная с такого числа очков угрозы вражеский канопирский рейд приводит один бронеавтомобиль с шансом «Шанс бронеавтомобиля в рейде». Бронеавтомобиль и его экипаж берутся из очков рейда, поэтому пехоты будет на столько же меньше (как в ванили). Увеличьте значение, чтобы бронеавтомобили приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_twoTankPoints>Порог двух бронеавтомобилей</SAN_Tuning_SAN_RaidTuning_twoTankPoints>
   <SAN_Tuning_SAN_RaidTuning_twoTankPoints_Desc>Начиная с такого числа очков угрозы один бронеавтомобиль приходит всегда, а второй — с шансом «Шанс бронеавтомобиля в рейде». Увеличьте значение, чтобы рейды с двумя бронеавтомобилями появлялись позже.</SAN_Tuning_SAN_RaidTuning_twoTankPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_tankChance>Шанс бронеавтомобиля в рейде</SAN_Tuning_SAN_RaidTuning_tankChance>
@@ -712,12 +712,12 @@
   <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild>Предел жажды падения у ребёнка после тренировок</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild>
   <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>Насколько низко тренировками на вышке можно опустить жажду падения у ребёнка. По умолчанию — 0 (полностью облегчена). Чем выше, тем сильнее у детей остаётся жажда.</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>
   <SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom>Порог приоритета вышки</SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom>
-  <SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom_Desc>Канопьер, у которого жажда падения выросла до этого уровня, сначала выбирает прыжковую вышку, а не другие развлечения. Чем ниже значение, тем чаще он выбирает вышку, чем выше — тем реже. При 100% вышка выбирается случайным образом наравне с другими развлечениями и становится приоритетной, только когда жажда падения заполнена полностью.</SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom_Desc>Канопир, у которого жажда падения выросла до этого уровня, сначала выбирает прыжковую вышку, а не другие развлечения. Чем ниже значение, тем чаще он выбирает вышку, чем выше — тем реже. При 100% вышка выбирается случайным образом наравне с другими развлечениями и становится приоритетной, только когда жажда падения заполнена полностью.</SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom_Desc>
   <SAN_Tuning_SAN_CanopierTuning_practiceMinShare>Доля тренировки для зачёта</SAN_Tuning_SAN_CanopierTuning_practiceMinShare>
   <SAN_Tuning_SAN_CanopierTuning_practiceMinShare_Desc>Тренировка должна пройти не меньше этой доли своей длительности, чтобы засчитаться. Если позвали в середине — не засчитывается. Чем выше, тем ближе она должна быть к завершению.</SAN_Tuning_SAN_CanopierTuning_practiceMinShare_Desc>
   <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Section>Вера Кадеры</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Section>
   <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor>Скорбь о павших в операции товарищах</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor>
-  <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Desc>Множитель для прочих печальных мыслей, которые канопьер с жаждой падения получает из-за товарища, павшего в операции; Кадера (их вера) считает это последним прыжком. Чем выше, тем сильнее скорбь.</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Desc>Множитель для прочих печальных мыслей, которые канопир с жаждой падения получает из-за товарища, павшего в операции; Кадера (их вера) считает это последним прыжком. Чем выше, тем сильнее скорбь.</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Desc>
   <SAN_Tuning_SAN_CanopierTuning_togetherWindowTicks>Окно совместного прыжка</SAN_Tuning_SAN_CanopierTuning_togetherWindowTicks>
   <SAN_Tuning_SAN_CanopierTuning_togetherWindowTicks_Desc>Прыгающие должны приземлиться на одной карте в пределах этого времени, чтобы это засчиталось как совместный прыжок (догмат Кадеры «совместное падение»). Чем выше, тем проще.</SAN_Tuning_SAN_CanopierTuning_togetherWindowTicks_Desc>
   <SAN_Tuning_SAN_CanopierTuning_togetherMinimum>Минимум для совместного прыжка</SAN_Tuning_SAN_CanopierTuning_togetherMinimum>

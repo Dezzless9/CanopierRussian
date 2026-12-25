@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_Canopier_Commune.description>«Ретар» означает «братство товарищей». Их девиз — «Mir kade, mir rede»: мы падаем — мы возвращаемся. Падаем вместе — поднимаемся вместе.\n\nДесантные части строятся по отделениям и ротам, а не по одиночкам. Главное для них — подразделение, которое прыгает вместе и вместе возвращается домой; поэтому и высаживаются они единым целым, и двигаются единым целым.\n\nСнаряжение выбирают не эффектное, а такое, которое легко чинить и заменять. Они не бросают товарищей и потому принимают канопьеров, которым некуда идти. Как только отношения налаживаются, они присылают помощь целым отрядом.</SAN_Canopier_Commune.description>
+  <SAN_Canopier_Commune.description>«Ретар» означает «братство товарищей». Их девиз — «Mir kade, mir rede»: мы падаем — мы возвращаемся. Падаем вместе — поднимаемся вместе.\n\nДесантные части строятся по отделениям и ротам, а не по одиночкам. Главное для них — подразделение, которое прыгает вместе и вместе возвращается домой; поэтому и высаживаются они единым целым, и двигаются единым целым.\n\nСнаряжение выбирают не эффектное, а такое, которое легко чинить и заменять. Они не бросают товарищей и потому принимают канопиров, которым некуда идти. Как только отношения налаживаются, они присылают помощь целым отрядом.</SAN_Canopier_Commune.description>
   <SAN_Canopier_Commune.fixedName>Ретар</SAN_Canopier_Commune.fixedName>
   <SAN_Canopier_Commune.label>Ретар</SAN_Canopier_Commune.label>
   <SAN_Canopier_Commune.leaderTitle>начальник десанта</SAN_Canopier_Commune.leaderTitle>
-  <SAN_Canopier_Commune.pawnSingular>ретарский канопьер</SAN_Canopier_Commune.pawnSingular>
-  <SAN_Canopier_Commune.pawnsPlural>ретарские канопьеры</SAN_Canopier_Commune.pawnsPlural>
+  <SAN_Canopier_Commune.pawnSingular>ретарский канопир</SAN_Canopier_Commune.pawnSingular>
+  <SAN_Canopier_Commune.pawnsPlural>ретарские канопиры</SAN_Canopier_Commune.pawnsPlural>
 </LanguageData>

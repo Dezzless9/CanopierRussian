@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <SAN_Settings_Category>Канопьер</SAN_Settings_Category>
+  <SAN_Settings_Category>Канопир</SAN_Settings_Category>
   <SAN_Settings_RestartNote>Настройки непосредственно ниже вступают в силу после перезапуска. Они определяют, какие файлы читаются, поэтому уже загруженное изменить не могут.</SAN_Settings_RestartNote>
   <SAN_Settings_NoRestartNote>Настройки ниже применяются сразу.</SAN_Settings_NoRestartNote>
   <SAN_Settings_Quality>Разрешение текстур</SAN_Settings_Quality>
@@ -14,7 +14,7 @@
 Люди других типов телосложения по-прежнему носят эту одежду — просто она принимает форму оставленного типа.</SAN_Settings_LimitBodyTypesDesc>
   <SAN_Settings_TabGeneral>Общие</SAN_Settings_TabGeneral>
   <SAN_Settings_TabTuning>Числа</SAN_Settings_TabTuning>
-  <SAN_Tuning_Def_SAN_CanopierTuning>Канопьер</SAN_Tuning_Def_SAN_CanopierTuning>
+  <SAN_Tuning_Def_SAN_CanopierTuning>Канопир</SAN_Tuning_Def_SAN_CanopierTuning>
   <SAN_Tuning_Def_SAN_TransportTuning>Транспорт и десантирование</SAN_Tuning_Def_SAN_TransportTuning>
   <SAN_Tuning_Def_SAN_OperationsTuning>Задания и операции</SAN_Tuning_Def_SAN_OperationsTuning>
   <SAN_Tuning_Def_SAN_VehicleTuning>Техника</SAN_Tuning_Def_SAN_VehicleTuning>
@@ -82,13 +82,13 @@
   <SAN_Tuning_Err_With>не сочетается с {0} — сначала измените то значение</SAN_Tuning_Err_With>
   <SAN_Tuning_Err_Other>недопустимое значение ({0})</SAN_Tuning_Err_Other>
   <SAN_Settings_TabRaids>Рейды</SAN_Settings_TabRaids>
-  <SAN_Settings_RaidIntro>Выберите, рейды канопьерских небесных фракций (Ретар, Кадерир) используют новое поведение рейдов из этого мода или проходят как в ванильной игре. Применяется сразу. Уже находящийся на карте рейд сохраняет способ прибытия, свои бронеавтомобили, орудия и командира, а уже действующий фронтовой штаб или лагерь интернированных продолжит работу, а рейды уже принятого задания пойдут так, как начались; переноска сбитых с ног меняется сразу, даже для уже прибывшего рейда.</SAN_Settings_RaidIntro>
-  <SAN_Settings_RaidModeCanopier>Рейды канопьеров — использовать все новые рейды этого мода (по умолчанию)</SAN_Settings_RaidModeCanopier>
+  <SAN_Settings_RaidIntro>Выберите, рейды канопирских небесных фракций (Ретар, Кадерир) используют новое поведение рейдов из этого мода или проходят как в ванильной игре. Применяется сразу. Уже находящийся на карте рейд сохраняет способ прибытия, свои бронеавтомобили, орудия и командира, а уже действующий фронтовой штаб или лагерь интернированных продолжит работу, а рейды уже принятого задания пойдут так, как начались; переноска сбитых с ног меняется сразу, даже для уже прибывшего рейда.</SAN_Settings_RaidIntro>
+  <SAN_Settings_RaidModeCanopier>Рейды канопиров — использовать все новые рейды этого мода (по умолчанию)</SAN_Settings_RaidModeCanopier>
   <SAN_Settings_RaidModeCanopierDesc>Включено всё нижеперечисленное: парашютные десанты, миномётная осада, особый стиль боя каждой фракции, бронеавтомобили и орудия, а также события рейдов.</SAN_Settings_RaidModeCanopierDesc>
-  <SAN_Settings_RaidModeVanilla>Ванильные рейды — канопьерские фракции совершают рейды как ванильные фракции</SAN_Settings_RaidModeVanilla>
-  <SAN_Settings_RaidModeVanillaDesc>Канопьерские фракции приходят пешком или любым другим способом, какой выберет ванильная игра, и атакуют по-ванильному. Бронеавтомобили и орудия с ними не идут, и никакие события рейдов из этого мода (фронтовой штаб, планерный штурм, лагерь интернированных) не происходят. Фракции, их люди, оружие и одежда остаются.</SAN_Settings_RaidModeVanillaDesc>
+  <SAN_Settings_RaidModeVanilla>Ванильные рейды — канопирские фракции совершают рейды как ванильные фракции</SAN_Settings_RaidModeVanilla>
+  <SAN_Settings_RaidModeVanillaDesc>Канопирские фракции приходят пешком или любым другим способом, какой выберет ванильная игра, и атакуют по-ванильному. Бронеавтомобили и орудия с ними не идут, и никакие события рейдов из этого мода (фронтовой штаб, планерный штурм, лагерь интернированных) не происходят. Фракции, их люди, оружие и одежда остаются.</SAN_Settings_RaidModeVanillaDesc>
   <SAN_Settings_RaidModeCustom>Пользовательский — включайте и выключайте каждый пункт ниже по отдельности</SAN_Settings_RaidModeCustom>
-  <SAN_Settings_RaidModeCustomDesc>Начинается с переключателей выбранного ранее режима (рейды канопьеров: всё включено; ванильные рейды: всё выключено).</SAN_Settings_RaidModeCustomDesc>
+  <SAN_Settings_RaidModeCustomDesc>Начинается с переключателей выбранного ранее режима (рейды канопиров: всё включено; ванильные рейды: всё выключено).</SAN_Settings_RaidModeCustomDesc>
   <SAN_Settings_RaidPresetNote>Переключатели ниже показывают, что даёт выбранный режим. Чтобы менять их по отдельности, выберите «Пользовательский».</SAN_Settings_RaidPresetNote>
   <SAN_Settings_RaidSectionArrive>Как они прибывают</SAN_Settings_RaidSectionArrive>
   <SAN_Settings_RaidSectionFight>Как они сражаются</SAN_Settings_RaidSectionFight>

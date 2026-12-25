@@ -22,7 +22,7 @@
   <SAN_Research_LongRangeNavigation.label>дальняя навигация</SAN_Research_LongRangeNavigation.label>
   <SAN_Research_NationalGuns.description>Позволяет получить чертежи основного стрелкового оружия Кадерира: винтовки «Кадери», штурмовой винтовки «Дерен» и пулемёта «Кайла».</SAN_Research_NationalGuns.description>
   <SAN_Research_NationalGuns.label>чертежи оружия Кадерира</SAN_Research_NationalGuns.label>
-  <SAN_Research_Radio.description>Восстанавливает основы разрозненной десантной доктрины канопьеров и полевой связи. Служит фундаментом для всех последующих исследований воздушной техники и операций.</SAN_Research_Radio.description>
+  <SAN_Research_Radio.description>Восстанавливает основы разрозненной десантной доктрины канопиров и полевой связи. Служит фундаментом для всех последующих исследований воздушной техники и операций.</SAN_Research_Radio.description>
   <SAN_Research_Radio.label>основы десанта</SAN_Research_Radio.label>
   <SAN_Research_Skyhook.description>Позволяет создать оборудование небесного крюка, с помощью которого проходящие транспорты на лету подхватывают людей и грузы с земли. После исследования также открываются задания на эвакуацию застрявших отрядов и медэвакуацию.</SAN_Research_Skyhook.description>
   <SAN_Research_Skyhook.label>второе восхождение</SAN_Research_Skyhook.label>

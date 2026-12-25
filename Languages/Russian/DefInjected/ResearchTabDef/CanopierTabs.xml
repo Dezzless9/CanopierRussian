@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_Canopier.generalDescription>Возрождает забытую десантную и манёвренную тактику канопьеров.\n\nИсследования строятся на промышленных технологиях.</SAN_Canopier.generalDescription>
-  <SAN_Canopier.generalTitle>Десантная доктрина канопьеров</SAN_Canopier.generalTitle>
-  <SAN_Canopier.label>Канопьер</SAN_Canopier.label>
+  <SAN_Canopier.generalDescription>Возрождает забытую десантную и манёвренную тактику канопиров.\n\nИсследования строятся на промышленных технологиях.</SAN_Canopier.generalDescription>
+  <SAN_Canopier.generalTitle>Десантная доктрина канопиров</SAN_Canopier.generalTitle>
+  <SAN_Canopier.label>Канопир</SAN_Canopier.label>
 </LanguageData>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <SAN_Canopier_ApparelNotCanopierShaped>не сшито для тела канопьера</SAN_Canopier_ApparelNotCanopierShaped>
-  <SAN_Canopier_ApparelCanopierOnly>скроено под тело канопьера; представители других рас не могут это носить</SAN_Canopier_ApparelCanopierOnly>
+  <SAN_Canopier_ApparelNotCanopierShaped>не сшито для тела канопира</SAN_Canopier_ApparelNotCanopierShaped>
+  <SAN_Canopier_ApparelCanopierOnly>скроено под тело канопира; представители других рас не могут это носить</SAN_Canopier_ApparelCanopierOnly>
 </LanguageData>

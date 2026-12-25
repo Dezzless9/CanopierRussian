@@ -8,7 +8,7 @@
   <SAN_Magazine_Full>Магазин полон.</SAN_Magazine_Full>
   <SAN_Magazine_Ammo>Боезапас: {0}/{1}</SAN_Magazine_Ammo>
   <SAN_Magazine_AmmoReloading>Боезапас: {0}/{1} (перезарядка)</SAN_Magazine_AmmoReloading>
-  <SAN_Settings_Magazine>Боеприпасы оружия канопьеров (применяется сразу; с Combat Extended не действует)</SAN_Settings_Magazine>
+  <SAN_Settings_Magazine>Боеприпасы оружия канопиров (применяется сразу; с Combat Extended не действует)</SAN_Settings_Magazine>
   <SAN_Settings_MagazineAuto>Автоматически — при боеприпасах другого мода используется он</SAN_Settings_MagazineAuto>
   <SAN_Settings_MagazineAutoDesc>Если другой мод, например Yayo's Combat, повесил на оружие свои боеприпасы, перезарядкой занимается он; иначе используется магазин этого мода. Так две системы перезарядки не дерутся за одно оружие.</SAN_Settings_MagazineAutoDesc>
   <SAN_Settings_MagazineAlwaysOwn>Всегда магазин этого мода</SAN_Settings_MagazineAlwaysOwn>

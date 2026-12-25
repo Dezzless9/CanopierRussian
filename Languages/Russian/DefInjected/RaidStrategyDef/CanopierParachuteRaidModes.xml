@@ -2,10 +2,10 @@
 <LanguageData>
   <SAN_CanopierAssault.arrivalTextEnemy>Они сначала соберутся с силами, а потом атакуют.</SAN_CanopierAssault.arrivalTextEnemy>
   <SAN_CanopierAssault.arrivalTextFriendly>Спускаются дружественные десантники.</SAN_CanopierAssault.arrivalTextFriendly>
-  <SAN_CanopierAssault.letterLabelEnemy>Рейд канопьеров</SAN_CanopierAssault.letterLabelEnemy>
-  <SAN_CanopierAssault.letterLabelFriendly>Воздушная помощь канопьеров</SAN_CanopierAssault.letterLabelFriendly>
+  <SAN_CanopierAssault.letterLabelEnemy>Рейд канопиров</SAN_CanopierAssault.letterLabelEnemy>
+  <SAN_CanopierAssault.letterLabelFriendly>Воздушная помощь канопиров</SAN_CanopierAssault.letterLabelFriendly>
   <SAN_CanopierParachuteSiege.arrivalTextEnemy>Противник сбросил к краю карты миномёты и фугасные снаряды. Он укрепится мешками с песком и начнёт обстреливать колонию.</SAN_CanopierParachuteSiege.arrivalTextEnemy>
   <SAN_CanopierParachuteSiege.arrivalTextFriendly>Дружественные силы разворачивают у края карты воздушную миномётную позицию.</SAN_CanopierParachuteSiege.arrivalTextFriendly>
-  <SAN_CanopierParachuteSiege.letterLabelEnemy>Воздушный миномётный рейд канопьеров</SAN_CanopierParachuteSiege.letterLabelEnemy>
-  <SAN_CanopierParachuteSiege.letterLabelFriendly>Воздушная помощь канопьеров</SAN_CanopierParachuteSiege.letterLabelFriendly>
+  <SAN_CanopierParachuteSiege.letterLabelEnemy>Воздушный миномётный рейд канопиров</SAN_CanopierParachuteSiege.letterLabelEnemy>
+  <SAN_CanopierParachuteSiege.letterLabelFriendly>Воздушная помощь канопиров</SAN_CanopierParachuteSiege.letterLabelFriendly>
 </LanguageData>

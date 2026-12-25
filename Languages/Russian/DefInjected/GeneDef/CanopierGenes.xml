@@ -13,9 +13,9 @@
   <SAN_Canopier_Gene_LightFrame.description>Полый, лёгкий скелет. Движения быстрые, но сил для удара ровно настолько же меньше, а тело легко ранить.</SAN_Canopier_Gene_LightFrame.description>
   <SAN_Canopier_Gene_LightFrame.label>лёгкий костяк</SAN_Canopier_Gene_LightFrame.label>
   <SAN_Canopier_Gene_LightFrame.labelShortAdj>легкокостный</SAN_Canopier_Gene_LightFrame.labelShortAdj>
-  <SAN_Canopier_Gene_MembraneScar.description>След предков, паривших на перепонках. Способность к планированию исчезла полностью. Это также генетический маркер канопьерского рода.</SAN_Canopier_Gene_MembraneScar.description>
+  <SAN_Canopier_Gene_MembraneScar.description>След предков, паривших на перепонках. Способность к планированию исчезла полностью. Это также генетический маркер канопирского рода.</SAN_Canopier_Gene_MembraneScar.description>
   <SAN_Canopier_Gene_MembraneScar.label>рудиментарный шрам перепонки</SAN_Canopier_Gene_MembraneScar.label>
-  <SAN_Canopier_Gene_MembraneScar.labelShortAdj>канопьерский</SAN_Canopier_Gene_MembraneScar.labelShortAdj>
+  <SAN_Canopier_Gene_MembraneScar.labelShortAdj>канопирский</SAN_Canopier_Gene_MembraneScar.labelShortAdj>
   <SAN_Canopier_Gene_RudderTail.description>Остаток хвоста, когда-то управлявшего планированием. Он быстро выравнивает тело, поэтому прицеливание становится чуть быстрее и точнее.</SAN_Canopier_Gene_RudderTail.description>
   <SAN_Canopier_Gene_RudderTail.label>рулевой хвост</SAN_Canopier_Gene_RudderTail.label>
   <SAN_Canopier_Gene_RudderTail.labelShortAdj>хвостатый</SAN_Canopier_Gene_RudderTail.labelShortAdj>

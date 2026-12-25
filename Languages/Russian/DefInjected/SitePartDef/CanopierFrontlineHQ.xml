@@ -3,6 +3,6 @@
   <SAN_FrontlineHQ.approachOrderString>Атаковать {0}</SAN_FrontlineHQ.approachOrderString>
   <SAN_FrontlineHQ.approachingReportString>Идёт атаковать {0}.</SAN_FrontlineHQ.approachingReportString>
   <SAN_FrontlineHQ.arrivedLetter>Это вражеский фронтовой штаб. Уничтожьте здание штаба или одолейте командира — и их операция окончена.</SAN_FrontlineHQ.arrivedLetter>
-  <SAN_FrontlineHQ.description>Фронтовой штаб, развёрнутый канопьерской фракцией. Отсюда командир руководит операцией против нашей колонии. Укрепления обращены в нашу сторону, а с тыла оборона тонка.</SAN_FrontlineHQ.description>
+  <SAN_FrontlineHQ.description>Фронтовой штаб, развёрнутый канопирской фракцией. Отсюда командир руководит операцией против нашей колонии. Укрепления обращены в нашу сторону, а с тыла оборона тонка.</SAN_FrontlineHQ.description>
   <SAN_FrontlineHQ.label>фронтовой штаб</SAN_FrontlineHQ.label>
 </LanguageData>

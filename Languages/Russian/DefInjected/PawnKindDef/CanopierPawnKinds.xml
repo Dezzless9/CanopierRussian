@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_Canopier_Colonist.label>канопьер-десантник</SAN_Canopier_Colonist.label>
-  <SAN_Canopier_JoinColonist.label>канопьер-десантник</SAN_Canopier_JoinColonist.label>
-  <SAN_Canopier_StartColonist.label>канопьер-десантник</SAN_Canopier_StartColonist.label>
+  <SAN_Canopier_Colonist.label>канопир-десантник</SAN_Canopier_Colonist.label>
+  <SAN_Canopier_JoinColonist.label>канопир-десантник</SAN_Canopier_JoinColonist.label>
+  <SAN_Canopier_StartColonist.label>канопир-десантник</SAN_Canopier_StartColonist.label>
 </LanguageData>
