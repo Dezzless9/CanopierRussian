@@ -7,7 +7,6 @@
   <SAN_Raid_HoldingLine>Рейд {1} {2} удерживает линию огня.</SAN_Raid_HoldingLine>
   <SAN_Raid_Advancing>Рейд {1} {2} наступает единым строем.</SAN_Raid_Advancing>
   <SAN_Raid_Assaulting>Рейд {1} {2} идёт на штурм!</SAN_Raid_Assaulting>
-  <SAN_Raid_Leaving>Рейд {1} решает не множить потери и отступает в порядке.</SAN_Raid_Leaving>
   <SAN_Raid_CarryComrades>{0} бойцов уносят своих сбитых с ног товарищей.</SAN_Raid_CarryComrades>
   <SAN_EnemyGlider_Landed>Планер фракции {0} приземлился.</SAN_EnemyGlider_Landed>
   <SAN_EnemyTank_Came>В рейде участвует {1} фракции {0}.</SAN_EnemyTank_Came>

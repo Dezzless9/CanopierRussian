@@ -319,9 +319,9 @@
   <SAN_Tuning_SAN_RaidTuning_tankChance_Desc>Шанс, что рейд выше порога приведёт бронеавтомобиль; выше порога двух бронеавтомобилей — шанс второго. Увеличьте значение, чтобы чаще встречать бронеавтомобили.</SAN_Tuning_SAN_RaidTuning_tankChance_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryPoints_Section>Полевые и зенитные орудия в рейдах</SAN_Tuning_SAN_RaidTuning_batteryPoints_Section>
   <SAN_Tuning_SAN_RaidTuning_batteryPoints>Порог орудия в рейде</SAN_Tuning_SAN_RaidTuning_batteryPoints>
-  <SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>Начиная с такого числа очков угрозы вражеский рейд приводит одно полевое или зенитное орудие с шансом «Шанс орудия в рейде». Орудие, тягач «Варан» и их расчёты берутся из очков рейда, поэтому пехоты будет на столько же меньше (как в ванили). Увеличьте значение, чтобы орудия приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>Начиная с такого числа очков угрозы вражеский рейд с вероятностью из настройки «Шанс орудия в рейде» приводит по одному полевому и зенитному орудию. Орудия, тягачи «Варан» и их расчёты берутся из очков рейда, поэтому пехоты будет на столько же меньше (как в ванили). Увеличьте значение, чтобы орудия приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_sureBatteryPoints>Порог гарантированного орудия в рейде</SAN_Tuning_SAN_RaidTuning_sureBatteryPoints>
-  <SAN_Tuning_SAN_RaidTuning_sureBatteryPoints_Desc>Начиная с такого числа очков угрозы рейд всегда приводит одно полевое или зенитное орудие. Увеличьте значение, чтобы это происходило позже.</SAN_Tuning_SAN_RaidTuning_sureBatteryPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_sureBatteryPoints_Desc>Начиная с такого числа очков угрозы рейд всегда приводит по одному полевому и зенитному орудию. Увеличьте значение, чтобы это происходило позже.</SAN_Tuning_SAN_RaidTuning_sureBatteryPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryChance>Шанс орудия в рейде</SAN_Tuning_SAN_RaidTuning_batteryChance>
   <SAN_Tuning_SAN_RaidTuning_batteryChance_Desc>Шанс, что рейд выше порога орудий приведёт полевое или зенитное орудие. Увеличьте значение, чтобы чаще встречать орудия.</SAN_Tuning_SAN_RaidTuning_batteryChance_Desc>
   <SAN_Tuning_SAN_RaidTuning_gliderSquad_Section>Планеры</SAN_Tuning_SAN_RaidTuning_gliderSquad_Section>
@@ -400,7 +400,7 @@
   <SAN_Tuning_SAN_RaidTuning_batteryIdleBeforeMoving>Простой вражеского орудия перед переездом</SAN_Tuning_SAN_RaidTuning_batteryIdleBeforeMoving>
   <SAN_Tuning_SAN_RaidTuning_batteryIdleBeforeMoving_Desc>Если стрелять не по чему, сколько времени вражеское полевое орудие ждёт, прежде чем переехать на лучшее место (зенитные орудия остаются). Уменьшите значение, и оно будет двигаться чаще.</SAN_Tuning_SAN_RaidTuning_batteryIdleBeforeMoving_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryPushTimeout>Тайм-аут перекатывания вражеского орудия</SAN_Tuning_SAN_RaidTuning_batteryPushTimeout>
-  <SAN_Tuning_SAN_RaidTuning_batteryPushTimeout_Desc>Сколько времени расчёт вражеского орудия толкает сложенное орудие, прежде чем сдаться и развернуть его на месте.</SAN_Tuning_SAN_RaidTuning_batteryPushTimeout_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryPushTimeout_Desc>Сколько времени расчёт вражеского орудия, потерявший свой тягач «Варан», толкает сложенное орудие, прежде чем сдаться и развернуть его на месте.</SAN_Tuning_SAN_RaidTuning_batteryPushTimeout_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryLeaveTimeout>Тайм-аут отхода вражеского орудия</SAN_Tuning_SAN_RaidTuning_batteryLeaveTimeout>
   <SAN_Tuning_SAN_RaidTuning_batteryLeaveTimeout_Desc>Сколько времени у отступающего рейда есть, чтобы сложить и увезти орудие; после этого всё, что не успели увезти, остаётся. Уменьшите значение, и орудия будут чаще оставаться.</SAN_Tuning_SAN_RaidTuning_batteryLeaveTimeout_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryFailedPostRadius>Радиус места, куда орудие не смогло доехать</SAN_Tuning_SAN_RaidTuning_batteryFailedPostRadius>
@@ -487,7 +487,7 @@
   <SAN_Tuning_SAN_RaidTuning_siegeChance>Шанс осадного рейда</SAN_Tuning_SAN_RaidTuning_siegeChance>
   <SAN_Tuning_SAN_RaidTuning_siegeChance_Desc>Шанс, что вражеский парашютный рейд превратится в осаду с миномётным лагерем; фракция, которая не умеет её ставить, высаживается у края. Вместе с «Шансом десанта по периметру» — не более 100%.</SAN_Tuning_SAN_RaidTuning_siegeChance_Desc>
   <SAN_Tuning_SAN_RaidTuning_perimeterDropChance>Шанс десанта по периметру</SAN_Tuning_SAN_RaidTuning_perimeterDropChance>
-  <SAN_Tuning_SAN_RaidTuning_perimeterDropChance_Desc>Шанс, что вражеский парашютный рейд высадится прямо вокруг колонии; остальные высаживаются у края карты. Увеличьте значение, чтобы чаще были неожиданные высадки.</SAN_Tuning_SAN_RaidTuning_perimeterDropChance_Desc>
+  <SAN_Tuning_SAN_RaidTuning_perimeterDropChance_Desc>Шанс, что парашютный рейд Кадерира высадится прямо вокруг колонии; остальные высаживаются у края карты. Ретар всегда высаживается одной массой прямо у края карты. Увеличьте значение, чтобы чаще были неожиданные высадки.</SAN_Tuning_SAN_RaidTuning_perimeterDropChance_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqTributePerPoint_Section>Фронтовой штаб</SAN_Tuning_SAN_RaidTuning_hqTributePerPoint_Section>
   <SAN_Tuning_SAN_RaidTuning_hqTributePerPoint>Дань штабу (серебро за очко)</SAN_Tuning_SAN_RaidTuning_hqTributePerPoint>
   <SAN_Tuning_SAN_RaidTuning_hqTributePerPoint_Desc>Дань, требуемая в срок: серебро за каждое очко угрозы операции против штаба, с округлением вверх до 50. Увеличьте значение, чтобы дань была дороже.</SAN_Tuning_SAN_RaidTuning_hqTributePerPoint_Desc>
@@ -541,8 +541,8 @@
   <SAN_Tuning_SAN_RaidTuning_siegeShellDef_Desc>Миномётные снаряды, которые запасает парашютный осадный лагерь. По умолчанию — фугасные.</SAN_Tuning_SAN_RaidTuning_siegeShellDef_Desc>
   <SAN_Tuning_SAN_RaidTuning_siegeMealDef>Еда осады</SAN_Tuning_SAN_RaidTuning_siegeMealDef>
   <SAN_Tuning_SAN_RaidTuning_siegeMealDef_Desc>Еда, которую запасает парашютный осадный лагерь. По умолчанию — упакованные пайки.</SAN_Tuning_SAN_RaidTuning_siegeMealDef_Desc>
-  <SAN_Tuning_SAN_RaidTuning_siegeBaseRadius>Радиус осадного лагеря</SAN_Tuning_SAN_RaidTuning_siegeBaseRadius>
-  <SAN_Tuning_SAN_RaidTuning_siegeBaseRadius_Desc>Радиус парашютного осадного лагеря (как у ванильной осады). Чем выше, тем шире раскинут лагерь.</SAN_Tuning_SAN_RaidTuning_siegeBaseRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_siegeBaseRadius>Радиус обороны осаждающих</SAN_Tuning_SAN_RaidTuning_siegeBaseRadius>
+  <SAN_Tuning_SAN_RaidTuning_siegeBaseRadius_Desc>Насколько далеко осаждающие выходят сражаться, охраняя свой лагерь. Чем выше, тем дальше они выходят.</SAN_Tuning_SAN_RaidTuning_siegeBaseRadius_Desc>
   <SAN_Tuning_SAN_RaidTuning_siegeBuilderShare>Доля строителей в осаде</SAN_Tuning_SAN_RaidTuning_siegeBuilderShare>
   <SAN_Tuning_SAN_RaidTuning_siegeBuilderShare_Desc>Доля осаждающих, которые строят лагерь (как у ванильной осады). Чем выше, тем быстрее идёт стройка.</SAN_Tuning_SAN_RaidTuning_siegeBuilderShare_Desc>
   <SAN_Tuning_SAN_RaidTuning_siegeSandbagRing>Кольцо мешков с песком в осаде</SAN_Tuning_SAN_RaidTuning_siegeSandbagRing>
@@ -631,8 +631,8 @@
   <SAN_Tuning_SAN_TransportTuning_minExitGapTicks>Интервал между прыгающими</SAN_Tuning_SAN_TransportTuning_minExitGapTicks>
   <SAN_Tuning_SAN_TransportTuning_minExitGapTicks_Desc>Наименьшее время между выходом одного прыгающего из двери и следующим. Чем выше, тем длиннее колонна и медленнее десантирование.</SAN_Tuning_SAN_TransportTuning_minExitGapTicks_Desc>
   <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Section>Транспорт</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Section>
-  <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks>Ожидание экипажа вылета небесного крюка</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks>
-  <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Desc>Сколько времени вылет небесного крюка (подхвата на аэростаты) остаётся забронированным, пока экипаж не может подняться на борт. После этого бронь снимается.</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Desc>
+  <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks>Ожидание экипажа для вылета небесного крюка или перемещения</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks>
+  <SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Desc>Сколько времени вылет небесного крюка (подхвата на аэростаты) или рейс перемещения остаётся забронированным, пока экипаж не может подняться на борт. После этого бронь снимается.</SAN_Tuning_SAN_TransportTuning_crewBoardingGraceTicks_Desc>
   <SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks>Окно разгрузки после посадки</SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks>
   <SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks_Desc>Сколько времени севший транспорт продолжает пытаться разгрузиться. После этого он прекращает, даже если груз остался.</SAN_Tuning_SAN_TransportTuning_unloadAfterLandingTicks_Desc>
   <SAN_Tuning_SAN_TransportTuning_relocateFuel>Топливо на перемещение</SAN_Tuning_SAN_TransportTuning_relocateFuel>
@@ -708,9 +708,9 @@
   <SAN_Tuning_SAN_CanopierTuning_practiceRelief>Облегчение жажды падения тренировкой</SAN_Tuning_SAN_CanopierTuning_practiceRelief>
   <SAN_Tuning_SAN_CanopierTuning_practiceRelief_Desc>Насколько одна тренировка прыжков снижает жажду падения (потребность прыгать). Чем выше, тем большего можно добиться одной тренировкой.</SAN_Tuning_SAN_CanopierTuning_practiceRelief_Desc>
   <SAN_Tuning_SAN_CanopierTuning_practiceFloor>Нижний предел жажды падения после тренировок</SAN_Tuning_SAN_CanopierTuning_practiceFloor>
-  <SAN_Tuning_SAN_CanopierTuning_practiceFloor_Desc>Насколько низко тренировками можно опустить жажду падения; ниже помогает только настоящий прыжок. Чем ниже, тем сильнее тренировки облегчают её.</SAN_Tuning_SAN_CanopierTuning_practiceFloor_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFloor_Desc>Насколько низко тренировками можно опустить жажду падения; ниже помогает только настоящий прыжок или средство от жажды падения. Чем ниже, тем сильнее тренировки облегчают её.</SAN_Tuning_SAN_CanopierTuning_practiceFloor_Desc>
   <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild>Предел жажды падения у ребёнка после тренировок</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild>
-  <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>Насколько низко тренировками на вышке можно опустить жажду падения у ребёнка. Ребёнок не может ни прыгать, ни принимать средство, поэтому по умолчанию — 0 (полностью облегчена). Чем выше, тем сильнее у детей остаётся жажда.</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>Насколько низко тренировками на вышке можно опустить жажду падения у ребёнка. По умолчанию — 0 (полностью облегчена). Чем выше, тем сильнее у детей остаётся жажда.</SAN_Tuning_SAN_CanopierTuning_practiceFloorChild_Desc>
   <SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom>Порог приоритета вышки</SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom>
   <SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom_Desc>Канопьер, у которого жажда падения выросла до этого уровня, сначала выбирает прыжковую вышку, а не другие развлечения. Чем ниже значение, тем чаще он выбирает вышку, чем выше — тем реже. При 100% вышка выбирается случайным образом наравне с другими развлечениями и становится приоритетной, только когда жажда падения заполнена полностью.</SAN_Tuning_SAN_CanopierTuning_practiceFirstFrom_Desc>
   <SAN_Tuning_SAN_CanopierTuning_practiceMinShare>Доля тренировки для зачёта</SAN_Tuning_SAN_CanopierTuning_practiceMinShare>

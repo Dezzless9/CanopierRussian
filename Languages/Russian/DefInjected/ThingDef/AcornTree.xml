@@ -2,6 +2,6 @@
 <LanguageData>
   <SAN_Acorn.description>Жёлуди, опавшие под желудёвым деревом. Их можно есть сырыми или использовать в готовке. Вместе с листьями психоида из них делают средство от жажды падения.</SAN_Acorn.description>
   <SAN_Acorn.label>жёлуди</SAN_Acorn.label>
-  <SAN_Plant_AcornTree.description>Дерево, дающее жёлуди. Взрослое дерево роняет жёлуди под собой, затем немного отрастает и снова роняет их. Если его срубить, древесины получится столько же, сколько от дуба.</SAN_Plant_AcornTree.description>
+  <SAN_Plant_AcornTree.description>Дерево, дающее жёлуди. Взрослое дерево роняет жёлуди под собой, затем немного теряет в росте и снова приносит их, когда отрастёт. Если его срубить, древесины получится столько же, сколько от дуба.</SAN_Plant_AcornTree.description>
   <SAN_Plant_AcornTree.label>желудёвое дерево</SAN_Plant_AcornTree.label>
 </LanguageData>

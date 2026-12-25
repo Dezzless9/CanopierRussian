@@ -52,6 +52,7 @@
   <SAN_Velvara_Traversing>Поворачиваем орудие</SAN_Velvara_Traversing>
   <SAN_Velvara_TargetOutOfArc>Зенитное орудие не может туда достать</SAN_Velvara_TargetOutOfArc>
   <SAN_Velvara_EngagingSky>Стрельба по небу: {0}</SAN_Velvara_EngagingSky>
+  <SAN_Velvara_SkyRoofed>Под крышей: по небу стрелять нельзя.</SAN_Velvara_SkyRoofed>
   <SAN_Velvara_SkyParatrooper>десантник {0}</SAN_Velvara_SkyParatrooper>
   <SAN_Velvara_SkyGlider>вражеский планер</SAN_Velvara_SkyGlider>
   <SAN_Velvara_SkyTransport>вражеский транспорт</SAN_Velvara_SkyTransport>
