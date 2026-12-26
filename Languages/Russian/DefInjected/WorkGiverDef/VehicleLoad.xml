@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_LoadVehicleCargo.gerund>загружает груз</SAN_LoadVehicleCargo.gerund>
+  <SAN_LoadVehicleCargo.gerund>загрузить груз в</SAN_LoadVehicleCargo.gerund>
   <SAN_LoadVehicleCargo.label>погрузка груза на тягач «Варан»</SAN_LoadVehicleCargo.label>
   <SAN_LoadVehicleCargo.verb>загружать груз</SAN_LoadVehicleCargo.verb>
 </LanguageData>

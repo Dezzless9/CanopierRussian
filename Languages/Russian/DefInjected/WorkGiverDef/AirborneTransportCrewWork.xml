@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_BoardAssignedAirborneTransport.gerund>садится на борт</SAN_BoardAssignedAirborneTransport.gerund>
+  <SAN_BoardAssignedAirborneTransport.gerund>сесть на</SAN_BoardAssignedAirborneTransport.gerund>
   <SAN_BoardAssignedAirborneTransport.label>посадка на назначенный транспорт</SAN_BoardAssignedAirborneTransport.label>
   <SAN_BoardAssignedAirborneTransport.verb>сесть на борт</SAN_BoardAssignedAirborneTransport.verb>
 </LanguageData>

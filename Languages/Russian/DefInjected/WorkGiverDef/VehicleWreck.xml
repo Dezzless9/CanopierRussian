@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_RepairWreck.gerund>восстанавливает</SAN_RepairWreck.gerund>
+  <SAN_RepairWreck.gerund>восстановить</SAN_RepairWreck.gerund>
   <SAN_RepairWreck.label>восстановление обломков</SAN_RepairWreck.label>
   <SAN_RepairWreck.verb>восстановить</SAN_RepairWreck.verb>
-  <SAN_SalvageWreck.gerund>разбирает</SAN_SalvageWreck.gerund>
+  <SAN_SalvageWreck.gerund>разобрать</SAN_SalvageWreck.gerund>
   <SAN_SalvageWreck.label>разбор обломков</SAN_SalvageWreck.label>
   <SAN_SalvageWreck.verb>разобрать</SAN_SalvageWreck.verb>
 </LanguageData>

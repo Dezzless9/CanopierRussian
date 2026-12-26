@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_EjectShells.gerund>выгружает снаряды из</SAN_EjectShells.gerund>
+  <SAN_EjectShells.gerund>разрядить</SAN_EjectShells.gerund>
   <SAN_EjectShells.label>выгрузка снарядов</SAN_EjectShells.label>
   <SAN_EjectShells.verb>выгружать снаряды</SAN_EjectShells.verb>
 </LanguageData>

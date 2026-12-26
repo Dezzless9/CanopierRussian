@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <SAN_LoadTankShells.gerund>загружает снаряды</SAN_LoadTankShells.gerund>
+  <SAN_LoadTankShells.gerund>загрузить снаряды в</SAN_LoadTankShells.gerund>
   <SAN_LoadTankShells.label>загрузка снарядов в бронеавтомобиль</SAN_LoadTankShells.label>
   <SAN_LoadTankShells.verb>загружать снаряды</SAN_LoadTankShells.verb>
 </LanguageData>
