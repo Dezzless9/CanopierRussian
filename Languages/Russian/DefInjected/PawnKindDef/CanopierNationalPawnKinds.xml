@@ -1,6 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <SAN_Canopier_NationalCivilian.label>гражданин Кадерира</SAN_Canopier_NationalCivilian.label>
+  <SAN_Canopier_NationalDeputy.label>заместитель командира отряда Кадерира</SAN_Canopier_NationalDeputy.label>
   <SAN_Canopier_NationalDropper.label>десантник-штурмовик Кадерира</SAN_Canopier_NationalDropper.label>
   <SAN_Canopier_NationalElite.label>элитный десантник Кадерира</SAN_Canopier_NationalElite.label>
   <SAN_Canopier_NationalEnvoy.label>посланник Кадерира</SAN_Canopier_NationalEnvoy.label>

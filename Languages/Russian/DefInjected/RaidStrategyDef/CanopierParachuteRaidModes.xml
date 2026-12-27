@@ -1,6 +1,6 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <SAN_CanopierAssault.arrivalTextEnemy>Они сначала соберутся с силами, а потом атакуют.</SAN_CanopierAssault.arrivalTextEnemy>
+  <SAN_CanopierAssault.arrivalTextEnemy>Они скоро атакуют.</SAN_CanopierAssault.arrivalTextEnemy>
   <SAN_CanopierAssault.arrivalTextFriendly>Спускаются дружественные десантники.</SAN_CanopierAssault.arrivalTextFriendly>
   <SAN_CanopierAssault.letterLabelEnemy>Рейд канопиров</SAN_CanopierAssault.letterLabelEnemy>
   <SAN_CanopierAssault.letterLabelFriendly>Воздушная помощь канопиров</SAN_CanopierAssault.letterLabelFriendly>

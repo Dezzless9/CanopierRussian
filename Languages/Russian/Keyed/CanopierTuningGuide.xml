@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Tuning_SAN_CanopierTuning_practiceRelief_Up>Проще обходиться одними тренировками</SAN_Tuning_SAN_CanopierTuning_practiceRelief_Up>
+  <SAN_Tuning_SAN_CanopierTuning_practiceRelief_Down>Чаще нужны настоящие прыжки</SAN_Tuning_SAN_CanopierTuning_practiceRelief_Down>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFloor_Up>Одни тренировки помогают меньше</SAN_Tuning_SAN_CanopierTuning_practiceFloor_Up>
+  <SAN_Tuning_SAN_CanopierTuning_practiceFloor_Down>Одни тренировки снимают почти всё</SAN_Tuning_SAN_CanopierTuning_practiceFloor_Down>
+  <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Up>Сильнее скорбит о павшем товарище</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Up>
+  <SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Down>Скорбит меньше</SAN_Tuning_SAN_CanopierTuning_lightGriefFactor_Down>
+  <SAN_Tuning_SAN_TransportTuning_baseMishapChance_Up>Больше происшествий при десантировании с необученным пилотом</SAN_Tuning_SAN_TransportTuning_baseMishapChance_Up>
+  <SAN_Tuning_SAN_TransportTuning_baseMishapChance_Down>Меньше происшествий</SAN_Tuning_SAN_TransportTuning_baseMishapChance_Down>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingMaxChance_Up>Необученные прыгуны чаще травмируют ноги</SAN_Tuning_SAN_TransportTuning_hardLandingMaxChance_Up>
+  <SAN_Tuning_SAN_TransportTuning_hardLandingMaxChance_Down>Травмируются реже</SAN_Tuning_SAN_TransportTuning_hardLandingMaxChance_Down>
+  <SAN_Tuning_SAN_TransportTuning_navigationFuelFactor_Up>Расходует больше топлива</SAN_Tuning_SAN_TransportTuning_navigationFuelFactor_Up>
+  <SAN_Tuning_SAN_TransportTuning_navigationFuelFactor_Down>Расходует меньше топлива и летает дальше</SAN_Tuning_SAN_TransportTuning_navigationFuelFactor_Down>
+  <SAN_Tuning_SAN_TransportTuning_transportDownHits_Up>Дольше держится под огнём зенитных орудий</SAN_Tuning_SAN_TransportTuning_transportDownHits_Up>
+  <SAN_Tuning_SAN_TransportTuning_transportDownHits_Down>Легче сбивается</SAN_Tuning_SAN_TransportTuning_transportDownHits_Down>
+  <SAN_Tuning_SAN_TransportTuning_airDeathChance_Up>Прыгуны, поражённые в воздухе, чаще погибают</SAN_Tuning_SAN_TransportTuning_airDeathChance_Up>
+  <SAN_Tuning_SAN_TransportTuning_airDeathChance_Down>Погибают реже</SAN_Tuning_SAN_TransportTuning_airDeathChance_Down>
+  <SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance_Up>Больше людей выживает при крушении</SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance_Up>
+  <SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance_Down>Больше людей погибает</SAN_Tuning_SAN_TransportTuning_transportCrashSurviveChance_Down>
+  <SAN_Tuning_SAN_OperationsTuning_jobRestDays_Up>Задания появляются реже</SAN_Tuning_SAN_OperationsTuning_jobRestDays_Up>
+  <SAN_Tuning_SAN_OperationsTuning_jobRestDays_Down>Задания появляются чаще</SAN_Tuning_SAN_OperationsTuning_jobRestDays_Down>
+  <SAN_Tuning_SAN_OperationsTuning_jobMaxTiles_Up>Задания бывают и дальше, и топлива уходит больше</SAN_Tuning_SAN_OperationsTuning_jobMaxTiles_Up>
+  <SAN_Tuning_SAN_OperationsTuning_jobMaxTiles_Down>Только близкие задания</SAN_Tuning_SAN_OperationsTuning_jobMaxTiles_Down>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDays_Up>Больше времени на доставку припасов</SAN_Tuning_SAN_OperationsTuning_supplyDays_Up>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDays_Down>Меньше запаса времени</SAN_Tuning_SAN_OperationsTuning_supplyDays_Down>
+  <SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue_Up>Выше оплата</SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue_Up>
+  <SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue_Down>Ниже оплата</SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue_Down>
+  <SAN_Tuning_SAN_OperationsTuning_extractionJoinChance_Up>Спасённые чаще остаются в вашей колонии</SAN_Tuning_SAN_OperationsTuning_extractionJoinChance_Up>
+  <SAN_Tuning_SAN_OperationsTuning_extractionJoinChance_Down>Остаются реже</SAN_Tuning_SAN_OperationsTuning_extractionJoinChance_Down>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Up>Разведка чаще удаётся</SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Up>
+  <SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Down>Разведка чаще проваливается</SAN_Tuning_SAN_OperationsTuning_ownScoutBaseChance_Down>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass_Up>Нужно меньше аэростатов</SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass_Up>
+  <SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass_Down>Нужно больше аэростатов</SAN_Tuning_SAN_OperationsTuning_skyhookMaxCargoMass_Down>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck_Up>Планеры чаще разбиваются при посадке</SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck_Up>
+  <SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck_Down>Разбиваются реже</SAN_Tuning_SAN_OperationsTuning_gliderBaseWreck_Down>
+  <SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel_Up>Бронеавтомобили расходуют меньше топлива</SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel_Up>
+  <SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel_Down>Расходуют больше топлива</SAN_Tuning_SAN_VehicleTuning_tankCellsPerFuel_Down>
+  <SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel_Up>Тягачи «Варан» расходуют меньше топлива</SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel_Up>
+  <SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel_Down>Расходуют больше топлива</SAN_Tuning_SAN_VehicleTuning_kettenkradCellsPerFuel_Down>
+  <SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Up>Ремонт техники занимает больше времени</SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Up>
+  <SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Down>Ремонт идёт быстрее</SAN_Tuning_SAN_VehicleTuning_repairWorkPerSeverity_Down>
+  <SAN_Tuning_SAN_VehicleTuning_tankMoveFireAccuracyFactor_Up>Бронеавтомобили чаще попадают при стрельбе на ходу</SAN_Tuning_SAN_VehicleTuning_tankMoveFireAccuracyFactor_Up>
+  <SAN_Tuning_SAN_VehicleTuning_tankMoveFireAccuracyFactor_Down>Чаще промахиваются</SAN_Tuning_SAN_VehicleTuning_tankMoveFireAccuracyFactor_Down>
+  <SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks_Up>Звукоулавливатель предупреждает раньше</SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks_Up>
+  <SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks_Down>Предупреждает позже</SAN_Tuning_SAN_VehicleTuning_soundLocatorLeadTicks_Down>
+  <SAN_Tuning_SAN_VehicleTuning_searchlightReach_Up>Прожекторы освещают большую площадь</SAN_Tuning_SAN_VehicleTuning_searchlightReach_Up>
+  <SAN_Tuning_SAN_VehicleTuning_searchlightReach_Down>Освещают меньшую площадь</SAN_Tuning_SAN_VehicleTuning_searchlightReach_Down>
+  <SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill_Up>Больше потерь при торговле с фракцией в плохих отношениях</SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill_Up>
+  <SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill_Down>Меньше потерь</SAN_Tuning_SAN_RadioTuning_feeAtZeroGoodwill_Down>
+  <SAN_Tuning_SAN_RadioTuning_feeAtFullGoodwill_Up>Дороже даже при хороших отношениях с фракцией</SAN_Tuning_SAN_RadioTuning_feeAtFullGoodwill_Up>
+  <SAN_Tuning_SAN_RadioTuning_feeAtFullGoodwill_Down>Дешевле</SAN_Tuning_SAN_RadioTuning_feeAtFullGoodwill_Down>
+  <SAN_Tuning_SAN_RadioTuning_restockDays_Up>Товары торговцев пополняются позже</SAN_Tuning_SAN_RadioTuning_restockDays_Up>
+  <SAN_Tuning_SAN_RadioTuning_restockDays_Down>Пополняются раньше</SAN_Tuning_SAN_RadioTuning_restockDays_Down>
+  <SAN_Tuning_SAN_RadioTuning_deliveryHours_Up>Товары прибывают позже</SAN_Tuning_SAN_RadioTuning_deliveryHours_Up>
+  <SAN_Tuning_SAN_RadioTuning_deliveryHours_Down>Товары прибывают раньше</SAN_Tuning_SAN_RadioTuning_deliveryHours_Down>
+  <SAN_Tuning_SAN_RaidTuning_tankPoints_Up>Бронеавтомобили приходят только в крупных рейдах</SAN_Tuning_SAN_RaidTuning_tankPoints_Up>
+  <SAN_Tuning_SAN_RaidTuning_tankPoints_Down>Приходят и в малых рейдах</SAN_Tuning_SAN_RaidTuning_tankPoints_Down>
+  <SAN_Tuning_SAN_RaidTuning_tankChance_Up>Бронеавтомобили приходят чаще</SAN_Tuning_SAN_RaidTuning_tankChance_Up>
+  <SAN_Tuning_SAN_RaidTuning_tankChance_Down>Приходят реже</SAN_Tuning_SAN_RaidTuning_tankChance_Down>
+  <SAN_Tuning_SAN_RaidTuning_batteryPoints_Up>Полевые и зенитные орудия приходят только в крупных рейдах</SAN_Tuning_SAN_RaidTuning_batteryPoints_Up>
+  <SAN_Tuning_SAN_RaidTuning_batteryPoints_Down>Приходят и в малых рейдах</SAN_Tuning_SAN_RaidTuning_batteryPoints_Down>
+  <SAN_Tuning_SAN_RaidTuning_batteryChance_Up>Полевые и зенитные орудия приходят чаще</SAN_Tuning_SAN_RaidTuning_batteryChance_Up>
+  <SAN_Tuning_SAN_RaidTuning_batteryChance_Down>Приходят реже</SAN_Tuning_SAN_RaidTuning_batteryChance_Down>
+  <SAN_Tuning_SAN_RaidTuning_siegeChance_Up>Миномётные осады случаются чаще</SAN_Tuning_SAN_RaidTuning_siegeChance_Up>
+  <SAN_Tuning_SAN_RaidTuning_siegeChance_Down>Случаются реже</SAN_Tuning_SAN_RaidTuning_siegeChance_Down>
+  <SAN_Tuning_SAN_RaidTuning_hqMinPoints_Up>Фронтовые штабы появляются позже</SAN_Tuning_SAN_RaidTuning_hqMinPoints_Up>
+  <SAN_Tuning_SAN_RaidTuning_hqMinPoints_Down>Появляются раньше</SAN_Tuning_SAN_RaidTuning_hqMinPoints_Down>
+  <SAN_Tuning_SAN_RaidTuning_hqDaysPerWave_Up>Штаб шлёт рейды реже</SAN_Tuning_SAN_RaidTuning_hqDaysPerWave_Up>
+  <SAN_Tuning_SAN_RaidTuning_hqDaysPerWave_Down>Шлёт рейды чаще</SAN_Tuning_SAN_RaidTuning_hqDaysPerWave_Down>
+  <SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays_Up>Больше времени, чтобы спасти похищенного колониста</SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays_Up>
+  <SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays_Down>Меньше запаса времени</SAN_Tuning_SAN_RaidTuning_rescueDeadlineDays_Down>
+  <SAN_Tuning_SAN_RaidPlan_Commune_maxPawns_Up>Больше людей в крупных рейдах (игра может замедлиться)</SAN_Tuning_SAN_RaidPlan_Commune_maxPawns_Up>
+  <SAN_Tuning_SAN_RaidPlan_Commune_maxPawns_Down>Меньше людей</SAN_Tuning_SAN_RaidPlan_Commune_maxPawns_Down>
+  <SAN_Tuning_SAN_RaidPlan_Commune_waves_Up>Крупные рейды приходят несколькими волнами</SAN_Tuning_SAN_RaidPlan_Commune_waves_Up>
+  <SAN_Tuning_SAN_RaidPlan_Commune_waves_Down>Приходят все сразу</SAN_Tuning_SAN_RaidPlan_Commune_waves_Down>
+  <SAN_Tuning_SAN_RaidPlan_Commune_pioneers_Up>Сапёры пробивают стену гранатами и врываются внутрь</SAN_Tuning_SAN_RaidPlan_Commune_pioneers_Up>
+  <SAN_Tuning_SAN_RaidPlan_Commune_pioneers_Down>Сапёры не приходят</SAN_Tuning_SAN_RaidPlan_Commune_pioneers_Down>
+  <SAN_Tuning_SAN_RaidPlan_Commune_pioneerPoints_Up>Сапёры приходят только в крупных рейдах</SAN_Tuning_SAN_RaidPlan_Commune_pioneerPoints_Up>
+  <SAN_Tuning_SAN_RaidPlan_Commune_pioneerPoints_Down>Приходят и в малых рейдах</SAN_Tuning_SAN_RaidPlan_Commune_pioneerPoints_Down>
+  <SAN_Tuning_SAN_RaidPlan_Commune_raidLossShare_Up>Несут больше потерь, прежде чем отступить</SAN_Tuning_SAN_RaidPlan_Commune_raidLossShare_Up>
+  <SAN_Tuning_SAN_RaidPlan_Commune_raidLossShare_Down>Отступают раньше</SAN_Tuning_SAN_RaidPlan_Commune_raidLossShare_Down>
+  <SAN_Tuning_SAN_RaidPlan_National_maxPawns_Up>Больше людей в крупных рейдах (игра может замедлиться)</SAN_Tuning_SAN_RaidPlan_National_maxPawns_Up>
+  <SAN_Tuning_SAN_RaidPlan_National_maxPawns_Down>Меньше людей</SAN_Tuning_SAN_RaidPlan_National_maxPawns_Down>
+  <SAN_Tuning_SAN_RaidPlan_National_oneSquadBelowPoints_Up>Крупные рейды ещё приходят одним отрядом</SAN_Tuning_SAN_RaidPlan_National_oneSquadBelowPoints_Up>
+  <SAN_Tuning_SAN_RaidPlan_National_oneSquadBelowPoints_Down>Малые рейды тоже делятся на отряды</SAN_Tuning_SAN_RaidPlan_National_oneSquadBelowPoints_Down>
+  <SAN_Tuning_SAN_RaidPlan_National_commanderDistance_Up>Командир держится дальше позади</SAN_Tuning_SAN_RaidPlan_National_commanderDistance_Up>
+  <SAN_Tuning_SAN_RaidPlan_National_commanderDistance_Down>Выходит вперёд, и его легче убить</SAN_Tuning_SAN_RaidPlan_National_commanderDistance_Down>
+  <SAN_Tuning_SAN_RaidPlan_National_gunBreach_Up>Полевое орудие пробивает стену, а затем они бросаются в атаку</SAN_Tuning_SAN_RaidPlan_National_gunBreach_Up>
+  <SAN_Tuning_SAN_RaidPlan_National_gunBreach_Down>Полевые орудия стены не пробивают</SAN_Tuning_SAN_RaidPlan_National_gunBreach_Down>
+  <SAN_Tuning_SAN_RaidPlan_National_centralDrop_Up>Элитный отряд десантируется в центр колонии</SAN_Tuning_SAN_RaidPlan_National_centralDrop_Up>
+  <SAN_Tuning_SAN_RaidPlan_National_centralDrop_Down>Такой рейд не приходит</SAN_Tuning_SAN_RaidPlan_National_centralDrop_Down>
+  <SAN_Tuning_SAN_RaidPlan_National_commandCar_Up>В крупных рейдах приходит командный бронеавтомобиль</SAN_Tuning_SAN_RaidPlan_National_commandCar_Up>
+  <SAN_Tuning_SAN_RaidPlan_National_commandCar_Down>Командный бронеавтомобиль не приходит</SAN_Tuning_SAN_RaidPlan_National_commandCar_Down>
+  <SAN_Tuning_SAN_RaidPlan_National_raidLossShare_Up>Несут больше потерь, прежде чем отступить</SAN_Tuning_SAN_RaidPlan_National_raidLossShare_Up>
+  <SAN_Tuning_SAN_RaidPlan_National_raidLossShare_Down>Отступают раньше</SAN_Tuning_SAN_RaidPlan_National_raidLossShare_Down>
+  <SAN_Settings_RaidParachuteOn>Они прыгают с транспортных самолётов на парашютах. В крупных рейдах прилетает несколько самолётов.</SAN_Settings_RaidParachuteOn>
+  <SAN_Settings_RaidParachuteOff>Они приходят пешком или любым другим способом, какой выберет ванильная игра. Миномётная осада тоже не приходит.</SAN_Settings_RaidParachuteOff>
+  <SAN_Settings_RaidSiegeOn>Они сбрасывают миномёты и мешки с песком на парашютах, разбивают лагерь и обстреливают вас.</SAN_Settings_RaidSiegeOn>
+  <SAN_Settings_RaidSiegeOff>Осады нет: они сразу идут в атаку.</SAN_Settings_RaidSiegeOff>
+  <SAN_Settings_RaidCombatStyleOn>Ретар атакует единой массой, а Кадерир сражается штурмовыми, огневыми и снайперскими отрядами.</SAN_Settings_RaidCombatStyleOn>
+  <SAN_Settings_RaidCombatStyleOff>Они атакуют сразу, как в ванильной игре. Стены не пробивают и волнами не приходят.</SAN_Settings_RaidCombatStyleOff>
+  <SAN_Settings_RaidCommanderOn>У каждого отряда есть командир (золотая звезда) и заместитель (серебряная звезда). Когда оба выведены из строя, отряд отступает.</SAN_Settings_RaidCommanderOn>
+  <SAN_Settings_RaidCommanderOff>Отряды не отступают, когда падает командир. Командный бронеавтомобиль тоже не приходит.</SAN_Settings_RaidCommanderOff>
+  <SAN_Settings_RaidCarryDownedOn>Они уносят сбитых с ног товарищей с карты.</SAN_Settings_RaidCarryDownedOn>
+  <SAN_Settings_RaidCarryDownedOff>Сбитые с ног остаются лежать там, где упали.</SAN_Settings_RaidCarryDownedOff>
+  <SAN_Settings_RaidTanksOn>В крупных рейдах приходят вражеские бронеавтомобили.</SAN_Settings_RaidTanksOn>
+  <SAN_Settings_RaidTanksOff>Бронеавтомобили и командные бронеавтомобили не приходят.</SAN_Settings_RaidTanksOff>
+  <SAN_Settings_RaidGunsOn>В крупных рейдах они привозят на буксире полевые и зенитные орудия. Иногда пробивают стену полевым орудием.</SAN_Settings_RaidGunsOn>
+  <SAN_Settings_RaidGunsOff>Полевые и зенитные орудия не приходят.</SAN_Settings_RaidGunsOff>
+  <SAN_Settings_RaidFrontlineHQOn>Неподалёку появляется вражеский фронтовой штаб и шлёт рейд за рейдом, пока вы его не уничтожите.</SAN_Settings_RaidFrontlineHQOn>
+  <SAN_Settings_RaidFrontlineHQOff>Фронтовой штаб не появляется.</SAN_Settings_RaidFrontlineHQOff>
+  <SAN_Settings_RaidGliderAssaultOn>Пехота высаживается с планеров в центре вашей колонии.</SAN_Settings_RaidGliderAssaultOn>
+  <SAN_Settings_RaidGliderAssaultOff>Такой рейд не приходит.</SAN_Settings_RaidGliderAssaultOff>
+  <SAN_Settings_RaidRescueCampOn>Похищенного колониста держат в лагере интернированных на карте мира, и вы можете отправиться туда и спасти его.</SAN_Settings_RaidRescueCampOn>
+  <SAN_Settings_RaidRescueCampOff>Их просто забирают, как в ванильной игре.</SAN_Settings_RaidRescueCampOff>
+</LanguageData>

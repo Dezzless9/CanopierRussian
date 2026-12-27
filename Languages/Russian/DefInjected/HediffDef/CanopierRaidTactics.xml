@@ -1,5 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <SAN_RaidCommander.description>Командует этим рейдом. Если командир падёт, рейд отступит.</SAN_RaidCommander.description>
+  <SAN_RaidCommander.description>Командует этим отрядом. Снимите и командира, и того, кто примет командование, — тогда отряд отступит.</SAN_RaidCommander.description>
   <SAN_RaidCommander.label>командир рейда</SAN_RaidCommander.label>
+  <SAN_RaidDeputy.description>Сразу принимает командование, когда командир падает.</SAN_RaidDeputy.description>
+  <SAN_RaidDeputy.label>заместитель командира отряда</SAN_RaidDeputy.label>
 </LanguageData>

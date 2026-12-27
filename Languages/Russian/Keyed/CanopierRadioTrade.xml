@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <SAN_RadioTrade_Option>Радиоторговля</SAN_RadioTrade_Option>
+  <SAN_RadioTrade_Fee>Комиссия радиоторговли</SAN_RadioTrade_Fee>
+  <SAN_RadioTrade_FeeShown>Комиссия радиоторговли: {0}</SAN_RadioTrade_FeeShown>
+  <SAN_RadioTrade_FeeDesc>При покупке цена выше базовой на {0}, а при продаже платят на {0} меньше.</SAN_RadioTrade_FeeDesc>
+  <SAN_RadioTrade_FeeLess>Она уменьшается с ростом доброжелательности и доходит до {0} при доброжелательности 100.</SAN_RadioTrade_FeeLess>
   <SAN_RadioTrade_NoStock>Они не торгуют по радио</SAN_RadioTrade_NoStock>
   <SAN_RadioTrade_Hostile>Враждебны — торговли нет</SAN_RadioTrade_Hostile>
   <SAN_RadioTrade_NoBeacon>Нужен торговый радиомаяк под питанием (или орбитальный торговый маяк)</SAN_RadioTrade_NoBeacon>

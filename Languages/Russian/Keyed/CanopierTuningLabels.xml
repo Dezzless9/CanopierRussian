@@ -102,6 +102,10 @@
   <SAN_Tuning_SAN_OperationsTuning_supplyKinds_Desc>Сколько видов товаров требует одно задание на снабжение; выбираются случайно из списка предметов ниже. Увеличьте значение для более крупных партий.</SAN_Tuning_SAN_OperationsTuning_supplyKinds_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplyMenu>Список предметов для снабжения</SAN_Tuning_SAN_OperationsTuning_supplyMenu>
   <SAN_Tuning_SAN_OperationsTuning_supplyMenu_Desc>Товары, которые может потребовать задание на снабжение, с диапазонами количества.</SAN_Tuning_SAN_OperationsTuning_supplyMenu_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyByWealth>Припасы по богатству колонии</SAN_Tuning_SAN_OperationsTuning_supplyByWealth>
+  <SAN_Tuning_SAN_OperationsTuning_supplyByWealth_Desc>Множитель: чем богаче колония, тем больше товаров запрашивают задания на снабжение. Оплата растёт вместе со стоимостью товаров.</SAN_Tuning_SAN_OperationsTuning_supplyByWealth_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyPayByWealth>Оплата по богатству колонии</SAN_Tuning_SAN_OperationsTuning_supplyPayByWealth>
+  <SAN_Tuning_SAN_OperationsTuning_supplyPayByWealth_Desc>Множитель: чем богаче колония, тем меньше серебра платят за стоимость товаров.</SAN_Tuning_SAN_OperationsTuning_supplyPayByWealth_Desc>
   <SAN_Tuning_SAN_OperationsTuning_jobMinPoints>Минимальная угроза задания</SAN_Tuning_SAN_OperationsTuning_jobMinPoints>
   <SAN_Tuning_SAN_OperationsTuning_jobMinPoints_Desc>Минимальные очки угрозы, по которым определяются силы врагов в каждом задании, чтобы даже на раннем этапе места заданий никогда не были слабее этого.</SAN_Tuning_SAN_OperationsTuning_jobMinPoints_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplyDefenderShare>Сила защитников форпоста</SAN_Tuning_SAN_OperationsTuning_supplyDefenderShare>
@@ -312,21 +316,21 @@
   <SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders_Desc>Каждая вражеская база получает постоянное число защитников из этого диапазона; сравнение с порогами для 1 и 2 орудий определяет число её зенитных орудий.</SAN_Tuning_SAN_VehicleTuning_velvaraBaseDefenders_Desc>
   <SAN_Tuning_SAN_RaidTuning_tankPoints_Section>Бронеавтомобили в рейдах</SAN_Tuning_SAN_RaidTuning_tankPoints_Section>
   <SAN_Tuning_SAN_RaidTuning_tankPoints>Порог бронеавтомобиля в рейде</SAN_Tuning_SAN_RaidTuning_tankPoints>
-  <SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>Начиная с такого числа очков угрозы вражеский канопирский рейд приводит один бронеавтомобиль с шансом «Шанс бронеавтомобиля в рейде». Бронеавтомобиль и его экипаж берутся из очков рейда, поэтому пехоты будет на столько же меньше (как в ванили). Увеличьте значение, чтобы бронеавтомобили приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>Начиная с такого числа очков угрозы вражеский канопирский рейд приводит один бронеавтомобиль с шансом из настройки «Шанс бронеавтомобиля в рейде». Бронеавтомобиль и его экипаж берутся из очков рейда, поэтому пехоты будет на столько же меньше; если это превысит «Долю на технику и орудия», он не приходит. Увеличьте значение, чтобы бронеавтомобили приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_tankPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_twoTankPoints>Порог двух бронеавтомобилей</SAN_Tuning_SAN_RaidTuning_twoTankPoints>
-  <SAN_Tuning_SAN_RaidTuning_twoTankPoints_Desc>Начиная с такого числа очков угрозы один бронеавтомобиль приходит всегда, а второй — с шансом «Шанс бронеавтомобиля в рейде». Увеличьте значение, чтобы рейды с двумя бронеавтомобилями появлялись позже.</SAN_Tuning_SAN_RaidTuning_twoTankPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_twoTankPoints_Desc>Начиная с такого числа очков угрозы один бронеавтомобиль приходит, а второй — с шансом из настройки «Шанс бронеавтомобиля в рейде». Бронеавтомобили сверх «Доли на технику и орудия» не приходят. Увеличьте значение, чтобы рейды с двумя бронеавтомобилями появлялись позже.</SAN_Tuning_SAN_RaidTuning_twoTankPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_tankChance>Шанс бронеавтомобиля в рейде</SAN_Tuning_SAN_RaidTuning_tankChance>
   <SAN_Tuning_SAN_RaidTuning_tankChance_Desc>Шанс, что рейд выше порога приведёт бронеавтомобиль; выше порога двух бронеавтомобилей — шанс второго. Увеличьте значение, чтобы чаще встречать бронеавтомобили.</SAN_Tuning_SAN_RaidTuning_tankChance_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryPoints_Section>Полевые и зенитные орудия в рейдах</SAN_Tuning_SAN_RaidTuning_batteryPoints_Section>
   <SAN_Tuning_SAN_RaidTuning_batteryPoints>Порог орудия в рейде</SAN_Tuning_SAN_RaidTuning_batteryPoints>
-  <SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>Начиная с такого числа очков угрозы вражеский рейд с вероятностью из настройки «Шанс орудия в рейде» приводит по одному полевому и зенитному орудию. Орудия, тягачи «Варан» и их расчёты берутся из очков рейда, поэтому пехоты будет на столько же меньше (как в ванили). Увеличьте значение, чтобы орудия приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>
+  <SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>Начиная с такого числа очков угрозы вражеский рейд с вероятностью из настройки «Шанс орудия в рейде» приводит по одному полевому и зенитному орудию. Орудия, тягачи «Варан» и их расчёты берутся из очков рейда, поэтому пехоты будет на столько же меньше; если это превысит «Долю на технику и орудия», они не приходят. Увеличьте значение, чтобы орудия приходили только с более крупными рейдами.</SAN_Tuning_SAN_RaidTuning_batteryPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_sureBatteryPoints>Порог гарантированного орудия в рейде</SAN_Tuning_SAN_RaidTuning_sureBatteryPoints>
   <SAN_Tuning_SAN_RaidTuning_sureBatteryPoints_Desc>Начиная с такого числа очков угрозы рейд всегда приводит по одному полевому и зенитному орудию. Увеличьте значение, чтобы это происходило позже.</SAN_Tuning_SAN_RaidTuning_sureBatteryPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryChance>Шанс орудия в рейде</SAN_Tuning_SAN_RaidTuning_batteryChance>
   <SAN_Tuning_SAN_RaidTuning_batteryChance_Desc>Шанс, что рейд выше порога орудий приведёт полевое или зенитное орудие. Увеличьте значение, чтобы чаще встречать орудия.</SAN_Tuning_SAN_RaidTuning_batteryChance_Desc>
   <SAN_Tuning_SAN_RaidTuning_gliderSquad_Section>Планеры</SAN_Tuning_SAN_RaidTuning_gliderSquad_Section>
   <SAN_Tuning_SAN_RaidTuning_gliderSquad>Пехоты на планер</SAN_Tuning_SAN_RaidTuning_gliderSquad>
-  <SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>Солдат, перевозимых одним планером. Уменьшите значение, и те же силы придут на большем числе планеров.</SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>
+  <SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>Солдаты, перевозимые одним планером, который приходит с парашютным рейдом. Планерные штурмы настраиваются пунктом «Планерный штурм: бойцов на планер» на вкладке «Рейды Ретара». Увеличьте значение — и на планерах придёт больше пехоты.</SAN_Tuning_SAN_RaidTuning_gliderSquad_Desc>
   <SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode>Расчёт очков планерного штурма по</SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode>
   <SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode_Desc>Планерный штурм Ретара урезает пехоту так же, как ванильный рейд, прибывающий этим способом, — по множителю и минимуму очков для этого способа прибытия. Если при таких очках угрозы этот способ не выбирается, штурм не приходит. По умолчанию — ванильное «Высадка в центре» (×0,5 до ×0,3, ничего при 300 очках и ниже).</SAN_Tuning_SAN_RaidTuning_gliderAssaultPointsMode_Desc>
   <SAN_Tuning_SAN_RaidTuning_batteryCacheShells_Section>Размещение вражеских орудий</SAN_Tuning_SAN_RaidTuning_batteryCacheShells_Section>
@@ -416,9 +420,9 @@
   <SAN_Tuning_SAN_RaidTuning_gliderScatter_Desc>Радиус, в пределах которого вражеские планеры рассредоточиваются при посадке. Уменьшите значение, и они будут садиться кучно.</SAN_Tuning_SAN_RaidTuning_gliderScatter_Desc>
   <SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Section>Массовое десантирование Ретара</SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Section>
   <SAN_Tuning_SAN_RaidTuning_dropBlockRadius>Радиус массового десантирования</SAN_Tuning_SAN_RaidTuning_dropBlockRadius>
-  <SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Desc>При массовом десантировании Ретара (фракции с множеством солдат) — на каком расстоянии от места высадки приземляются десантники. Уменьшите значение, и их скопление будет плотнее.</SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Desc>Когда рейд Ретара приходит на одном транспортном самолёте, на каком расстоянии от точки десантирования они приземляются. Уменьшите значение, и их скопление будет плотнее.</SAN_Tuning_SAN_RaidTuning_dropBlockRadius_Desc>
   <SAN_Tuning_SAN_RaidTuning_dropBlockSeparation>Интервал массового десантирования</SAN_Tuning_SAN_RaidTuning_dropBlockSeparation>
-  <SAN_Tuning_SAN_RaidTuning_dropBlockSeparation_Desc>Наименьшее расстояние между десантниками при массовом десантировании Ретара.</SAN_Tuning_SAN_RaidTuning_dropBlockSeparation_Desc>
+  <SAN_Tuning_SAN_RaidTuning_dropBlockSeparation_Desc>Наименьшее расстояние между прыгающими, когда рейд Ретара приходит на одном транспортном самолёте.</SAN_Tuning_SAN_RaidTuning_dropBlockSeparation_Desc>
   <SAN_Tuning_SAN_RaidTuning_dropInsetFromEdge>Отступ массового десантирования от края</SAN_Tuning_SAN_RaidTuning_dropInsetFromEdge>
   <SAN_Tuning_SAN_RaidTuning_dropInsetFromEdge_Desc>На каком расстоянии от края карты держится место массовой высадки Ретара. Увеличьте значение, и они приземлятся глубже внутрь.</SAN_Tuning_SAN_RaidTuning_dropInsetFromEdge_Desc>
   <SAN_Tuning_SAN_RaidTuning_siegeMaxHoldTicks_Section>Осадный лагерь</SAN_Tuning_SAN_RaidTuning_siegeMaxHoldTicks_Section>
@@ -442,6 +446,8 @@
   <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Section>Похищенные колонисты</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Section>
   <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor>Охрана лагеря интернированных</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor>
   <SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Desc>Размер сил врага, охраняющих лагерь, где держат похищенных колонистов, как доля текущих очков угрозы. Увеличьте значение, чтобы спасение было труднее.</SAN_Tuning_SAN_RaidTuning_rescueCampPointsFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_rescueCampMaxPoints>Предел охраны лагеря интернированных</SAN_Tuning_SAN_RaidTuning_rescueCampMaxPoints>
+  <SAN_Tuning_SAN_RaidTuning_rescueCampMaxPoints_Desc>У охраны лагеря, где держат ваших похищенных людей, очки угрозы никогда не выше этого значения.</SAN_Tuning_SAN_RaidTuning_rescueCampMaxPoints_Desc>
   <SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Section>Фронтовой штаб</SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Section>
   <SAN_Tuning_SAN_RaidTuning_hqRansomPerPower>Выкуп (серебро за ед. боевой мощи)</SAN_Tuning_SAN_RaidTuning_hqRansomPerPower>
   <SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Desc>Выкуп за пойманного командира штаба: серебро за единицу его боевой мощи, с округлением до 50. Увеличьте значение для большего выкупа.</SAN_Tuning_SAN_RaidTuning_hqRansomPerPower_Desc>
@@ -451,9 +457,9 @@
   <SAN_Tuning_SAN_RaidTuning_hqRansomAnswerDays_Desc>Сколько дней отведено на ответ на предложение выкупа за пойманного командира, прежде чем оно сгорит.</SAN_Tuning_SAN_RaidTuning_hqRansomAnswerDays_Desc>
   <SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Section>Боевой порядок</SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Section>
   <SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor>Дистанция линии огня фланговой группы</SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor>
-  <SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Desc>Дистанция линии огня фланговой группы у фракций, делящихся на отряды (умножается на собственную дистанцию линии огня фракции). Уменьшите значение, и они подойдут ближе.</SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Desc>
-  <SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor>Приоритет подавления орудий</SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor>
-  <SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor_Desc>Насколько сильно группа подавления орудий нацеливается на нашу технику и орудия (умножается на собственное значение фракции). Увеличьте значение, и они будут стрелять по ним раньше, чем по людям.</SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Desc>Дистанция линии огня фланговой группы у фракций, делящихся на отряды (умножается на собственную дистанцию линии огня фракции). Уменьшите значение, и они подойдут ближе. Действует, только если «Новый состав рейда» выключен.</SAN_Tuning_SAN_RaidTuning_flankLineDistanceFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor>Приоритет огневого отряда по технике и орудиям</SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor>
+  <SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor_Desc>Насколько сильно огневой отряд нацеливается на нашу технику и орудия (умножается на собственное значение фракции). Увеличьте значение, и они будут стрелять по ним раньше, чем по людям.</SAN_Tuning_SAN_RaidTuning_suppressGunsTargetFactor_Desc>
   <SAN_Tuning_SAN_RaidTuning_lineRadiusMin>Мин. разброс линии огня</SAN_Tuning_SAN_RaidTuning_lineRadiusMin>
   <SAN_Tuning_SAN_RaidTuning_lineRadiusMin_Desc>Наименьший радиус, на который рейд рассредоточивается по линии огня; он растёт на каждого бойца согласно «Разбросу линии огня на бойца».</SAN_Tuning_SAN_RaidTuning_lineRadiusMin_Desc>
   <SAN_Tuning_SAN_RaidTuning_lineRadiusPerPawn>Разброс линии огня на бойца</SAN_Tuning_SAN_RaidTuning_lineRadiusPerPawn>
@@ -496,7 +502,7 @@
   <SAN_Tuning_SAN_RaidTuning_hqTwoGunShells>Снаряды штаба для двух орудий</SAN_Tuning_SAN_RaidTuning_hqTwoGunShells>
   <SAN_Tuning_SAN_RaidTuning_hqTwoGunShells_Desc>При таком числе снарядов и больше фронтовой штаб выставляет два полевых орудия, иначе одно. Уменьшите значение, чтобы раньше столкнуться с двумя орудиями.</SAN_Tuning_SAN_RaidTuning_hqTwoGunShells_Desc>
   <SAN_Tuning_SAN_RaidTuning_reserveRallyFactor>Множитель времени сбора резерва</SAN_Tuning_SAN_RaidTuning_reserveRallyFactor>
-  <SAN_Tuning_SAN_RaidTuning_reserveRallyFactor_Desc>Сколько времени резервный отряд ждёт на сборном пункте (умножается на время сбора фракции). Чем выше, тем позже вводятся резервы.</SAN_Tuning_SAN_RaidTuning_reserveRallyFactor_Desc>
+  <SAN_Tuning_SAN_RaidTuning_reserveRallyFactor_Desc>Сколько времени резервный отряд ждёт на сборном пункте (умножается на время сбора фракции). Чем выше, тем позже вводятся резервы. Действует, только если «Новый состав рейда» выключен.</SAN_Tuning_SAN_RaidTuning_reserveRallyFactor_Desc>
   <SAN_Tuning_SAN_RaidTuning_siegeAssaultDays>Осада до штурма</SAN_Tuning_SAN_RaidTuning_siegeAssaultDays>
   <SAN_Tuning_SAN_RaidTuning_siegeAssaultDays_Desc>Время до того, как парашютная осада перейдёт в штурм (выбирается случайно в этом диапазоне); полученный урон или тяжёлые потери тоже запускают штурм. Чем выше, тем дольше держится осада.</SAN_Tuning_SAN_RaidTuning_siegeAssaultDays_Desc>
   <SAN_Tuning_SAN_RaidTuning_siegeAssaultHarmChance>Штурм осады: шанс за попадание</SAN_Tuning_SAN_RaidTuning_siegeAssaultHarmChance>
@@ -510,7 +516,7 @@
   <SAN_Tuning_SAN_RaidTuning_siegeSandbags>Диапазон мешков с песком в осаде</SAN_Tuning_SAN_RaidTuning_siegeSandbags>
   <SAN_Tuning_SAN_RaidTuning_siegeSandbags_Desc>Число мешков с песком (базовое плюс на солдата) ограничивается этим диапазоном. Чем выше, тем сильнее укреплены лагеря.</SAN_Tuning_SAN_RaidTuning_siegeSandbags_Desc>
   <SAN_Tuning_SAN_RaidTuning_edgeDropRadius>Разброс десанта у края</SAN_Tuning_SAN_RaidTuning_edgeDropRadius>
-  <SAN_Tuning_SAN_RaidTuning_edgeDropRadius_Desc>Насколько далеко десант у края и союзная поддержка рассеиваются вокруг места высадки. Чем выше, тем шире разброс.</SAN_Tuning_SAN_RaidTuning_edgeDropRadius_Desc>
+  <SAN_Tuning_SAN_RaidTuning_edgeDropRadius_Desc>Насколько широко десант союзной поддержки рассеивается вокруг места высадки. В рейдах — на каком наибольшем расстоянии от точки десантирования приземляется отряд. Чем выше, тем шире разброс.</SAN_Tuning_SAN_RaidTuning_edgeDropRadius_Desc>
   <SAN_Tuning_SAN_RaidTuning_perimeterBuildingDropRadius>Разброс десанта по периметру</SAN_Tuning_SAN_RaidTuning_perimeterBuildingDropRadius>
   <SAN_Tuning_SAN_RaidTuning_perimeterBuildingDropRadius_Desc>Насколько далеко рейд, высаживающийся по периметру, рассеивается вокруг построек колонии. Чем выше, тем дальше они приземляются.</SAN_Tuning_SAN_RaidTuning_perimeterBuildingDropRadius_Desc>
   <SAN_Tuning_SAN_RaidTuning_centerDropBuildingRadius>Радиус центра десанта по периметру</SAN_Tuning_SAN_RaidTuning_centerDropBuildingRadius>
@@ -551,6 +557,172 @@
   <SAN_Tuning_SAN_RaidTuning_siegeMortarDef_Desc>Миномёт, который сбрасывает парашютная осада. Если он не принимает «Снаряды осады» или «Ствол осадного миномёта», используются те, что он принимает. По умолчанию — ванильный миномёт.</SAN_Tuning_SAN_RaidTuning_siegeMortarDef_Desc>
   <SAN_Tuning_SAN_RaidTuning_siegeBarrelDef>Ствол осадного миномёта</SAN_Tuning_SAN_RaidTuning_siegeBarrelDef>
   <SAN_Tuning_SAN_RaidTuning_siegeBarrelDef_Desc>Чем пополняют осадные миномёты в качестве топлива (не используется с обычными миномётами). По умолчанию — усиленные стволы.</SAN_Tuning_SAN_RaidTuning_siegeBarrelDef_Desc>
+  <SAN_Tuning_CanopierRaidPlan_roleSquads_Section>Отряды</SAN_Tuning_CanopierRaidPlan_roleSquads_Section>
+  <SAN_Tuning_CanopierRaidPlan_roleSquads>Новый состав рейда</SAN_Tuning_CanopierRaidPlan_roleSquads>
+  <SAN_Tuning_CanopierRaidPlan_roleSquads_Desc>Состав и действия рейдов определяются числами на этой вкладке. Если выключить, бойцов выбирают как в ванили, а остальные настройки этой вкладки не действуют.</SAN_Tuning_CanopierRaidPlan_roleSquads_Desc>
+  <SAN_Tuning_SAN_RaidPlan_Commune_roleSquads_Section>Состав рейда</SAN_Tuning_SAN_RaidPlan_Commune_roleSquads_Section>
+  <SAN_Tuning_SAN_RaidPlan_Commune_roleSquads>Новый состав рейда</SAN_Tuning_SAN_RaidPlan_Commune_roleSquads>
+  <SAN_Tuning_SAN_RaidPlan_Commune_roleSquads_Desc>Состав и действия рейдов определяются числами на этой вкладке. Если выключить, бойцов выбирают как в ванили, а остальные настройки этой вкладки не действуют, кроме планеров.</SAN_Tuning_SAN_RaidPlan_Commune_roleSquads_Desc>
+  <SAN_Tuning_CanopierRaidPlan_squadOrder>Порядок отрядов</SAN_Tuning_CanopierRaidPlan_squadOrder>
+  <SAN_Tuning_CanopierRaidPlan_squadOrder_Desc>Отряды добавляются по одному в этом порядке, пока хватает очков рейда, а потом снова с начала. Укажите отряд несколько раз, чтобы таких отрядов было больше.</SAN_Tuning_CanopierRaidPlan_squadOrder_Desc>
+  <SAN_Tuning_SAN_RaidPlan_Commune_squadOrder>Порядок отрядов</SAN_Tuning_SAN_RaidPlan_Commune_squadOrder>
+  <SAN_Tuning_SAN_RaidPlan_Commune_squadOrder_Desc>Если отряд только один, весь рейд идёт единой массой за одним командиром. Добавьте ещё — и он разделится на отряды в этом порядке, у каждого будет свой командир.</SAN_Tuning_SAN_RaidPlan_Commune_squadOrder_Desc>
+  <SAN_Tuning_CanopierRaidPlan_squadSlots>Бойцы отряда</SAN_Tuning_CanopierRaidPlan_squadSlots>
+  <SAN_Tuning_CanopierRaidPlan_squadSlots_Desc>Типы бойцов в отряде и сколько бойцов каждого типа — для всех видов отрядов. Командир и заместитель добавляются сверх этого. Увеличьте числа — отряды станут больше, но их будет меньше.</SAN_Tuning_CanopierRaidPlan_squadSlots_Desc>
+  <SAN_Tuning_SAN_RaidPlan_Commune_squadSlots>Бойцы рейда</SAN_Tuning_SAN_RaidPlan_Commune_squadSlots>
+  <SAN_Tuning_SAN_RaidPlan_Commune_squadSlots_Desc>Типы бойцов выбираются сверху вниз снова и снова, пока хватает очков рейда. Командир добавляется сверх этого. Увеличьте число для типа, чтобы таких бойцов было больше.</SAN_Tuning_SAN_RaidPlan_Commune_squadSlots_Desc>
+  <SAN_Tuning_CanopierRaidPlan_commanderKind>Тип командира</SAN_Tuning_CanopierRaidPlan_commanderKind>
+  <SAN_Tuning_CanopierRaidPlan_commanderKind_Desc>Тип бойца, который становится командиром отряда, из тех, что встречаются в рейдах этой фракции.</SAN_Tuning_CanopierRaidPlan_commanderKind_Desc>
+  <SAN_Tuning_CanopierRaidPlan_deputies>Заместители</SAN_Tuning_CanopierRaidPlan_deputies>
+  <SAN_Tuning_CanopierRaidPlan_deputies_Desc>У каждого отряда есть заместитель, который сразу принимает командование, когда падает командир. Если выключить, отряд отступает, как только падает его командир.</SAN_Tuning_CanopierRaidPlan_deputies_Desc>
+  <SAN_Tuning_CanopierRaidPlan_deputyKind>Тип заместителя</SAN_Tuning_CanopierRaidPlan_deputyKind>
+  <SAN_Tuning_CanopierRaidPlan_deputyKind_Desc>Тип бойца, который становится заместителем, из тех, что встречаются в рейдах этой фракции.</SAN_Tuning_CanopierRaidPlan_deputyKind_Desc>
+  <SAN_Tuning_CanopierRaidPlan_eliteKind>Тип элитного бойца</SAN_Tuning_CanopierRaidPlan_eliteKind>
+  <SAN_Tuning_CanopierRaidPlan_eliteKind_Desc>Более сильный боец, который в крупных рейдах встаёт на место типов из списка «Типы, заменяемые элитными».</SAN_Tuning_CanopierRaidPlan_eliteKind_Desc>
+  <SAN_Tuning_CanopierRaidPlan_eliteReplaces>Типы, заменяемые элитными</SAN_Tuning_CanopierRaidPlan_eliteReplaces>
+  <SAN_Tuning_CanopierRaidPlan_eliteReplaces_Desc>Каждое место бойца из этих типов может занять элитный боец — с шансом из настройки «Шанс элитного бойца». Оставьте список пустым, и элитные никого не заменят.</SAN_Tuning_CanopierRaidPlan_eliteReplaces_Desc>
+  <SAN_Tuning_CanopierRaidPlan_eliteChance>Шанс элитного бойца</SAN_Tuning_CanopierRaidPlan_eliteChance>
+  <SAN_Tuning_CanopierRaidPlan_eliteChance_Desc>Шанс, что вместо обычного бойца придёт элитный; задаётся очками угрозы и между ними меняется равномерно. Увеличьте значение — врагов будет меньше, но они будут сильнее.</SAN_Tuning_CanopierRaidPlan_eliteChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_oneSquadBelowPoints>Порог одного отряда</SAN_Tuning_CanopierRaidPlan_oneSquadBelowPoints>
+  <SAN_Tuning_CanopierRaidPlan_oneSquadBelowPoints_Desc>Рейд с меньшим числом очков угрозы приходит одним отрядом и без заместителя. Увеличьте значение — и более крупные рейды тоже будут приходить одним отрядом.</SAN_Tuning_CanopierRaidPlan_oneSquadBelowPoints_Desc>
+  <SAN_Tuning_CanopierRaidPlan_maxPawns>Макс. число бойцов</SAN_Tuning_CanopierRaidPlan_maxPawns>
+  <SAN_Tuning_CanopierRaidPlan_maxPawns_Desc>Максимум пехоты в одном рейде, считая командиров; для рейда из нескольких волн — все волны вместе. Увеличьте значение, чтобы в крупных рейдах было больше бойцов; это может замедлить игру.</SAN_Tuning_CanopierRaidPlan_maxPawns_Desc>
+  <SAN_Tuning_CanopierRaidPlan_vehicleShareMax>Доля на технику и орудия</SAN_Tuning_CanopierRaidPlan_vehicleShareMax>
+  <SAN_Tuning_CanopierRaidPlan_vehicleShareMax_Desc>Наибольшая часть очков рейда, которую можно потратить на бронеавтомобили, полевые и зенитные орудия; остальное идёт на пехоту. Увеличьте — техники и орудий будет больше, а пехоты меньше.</SAN_Tuning_CanopierRaidPlan_vehicleShareMax_Desc>
+  <SAN_Tuning_CanopierRaidPlan_commanderDistance_Section>Командир</SAN_Tuning_CanopierRaidPlan_commanderDistance_Section>
+  <SAN_Tuning_CanopierRaidPlan_commanderDistance>Дистанция командира</SAN_Tuning_CanopierRaidPlan_commanderDistance>
+  <SAN_Tuning_CanopierRaidPlan_commanderDistance_Desc>Насколько далеко за отрядом стоит его командир. Уменьшите значение — командир выйдет вперёд, и его будет легче свалить. При 0 он сражается впереди вместе с отрядом.</SAN_Tuning_CanopierRaidPlan_commanderDistance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_commanderJoinsAtMen>Командир вступает в бой при</SAN_Tuning_CanopierRaidPlan_commanderJoinsAtMen>
+  <SAN_Tuning_CanopierRaidPlan_commanderJoinsAtMen_Desc>Если в отряде осталось столько бойцов или меньше (не считая командира), командир выходит вперёд и тоже вступает в бой. Увеличьте значение — и он вступит раньше.</SAN_Tuning_CanopierRaidPlan_commanderJoinsAtMen_Desc>
+  <SAN_Tuning_CanopierRaidPlan_fireLineDistance_Section>Как они сражаются</SAN_Tuning_CanopierRaidPlan_fireLineDistance_Section>
+  <SAN_Tuning_CanopierRaidPlan_fireLineDistance>Дистанция огневого отряда</SAN_Tuning_CanopierRaidPlan_fireLineDistance>
+  <SAN_Tuning_CanopierRaidPlan_fireLineDistance_Desc>На каком расстоянии от наших построек стоит и стреляет огневой отряд (тот, что с пулемётами). Уменьшите значение — он подойдёт ближе.</SAN_Tuning_CanopierRaidPlan_fireLineDistance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_sniperLineDistance>Дистанция снайперского отряда</SAN_Tuning_CanopierRaidPlan_sniperLineDistance>
+  <SAN_Tuning_CanopierRaidPlan_sniperLineDistance_Desc>На каком расстоянии от наших построек стоит и стреляет снайперский отряд. Увеличьте значение — он будет стрелять издалека.</SAN_Tuning_CanopierRaidPlan_sniperLineDistance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_sniperKeepDistance>Снайперский отряд держит дистанцию</SAN_Tuning_CanopierRaidPlan_sniperKeepDistance>
+  <SAN_Tuning_CanopierRaidPlan_sniperKeepDistance_Desc>Когда колонист подходит на это расстояние, снайперский отряд отступает. Увеличьте значение — отряд отступит раньше, и его сложнее будет догнать.</SAN_Tuning_CanopierRaidPlan_sniperKeepDistance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_sniperFallBack>Отход снайперского отряда</SAN_Tuning_CanopierRaidPlan_sniperFallBack>
+  <SAN_Tuning_CanopierRaidPlan_sniperFallBack_Desc>Насколько далеко снайперский отряд отходит каждый раз. Увеличьте значение — и он сразу отойдёт дальше.</SAN_Tuning_CanopierRaidPlan_sniperFallBack_Desc>
+  <SAN_Tuning_CanopierRaidPlan_releaseLossShare>Доля потерь для атаки сразу</SAN_Tuning_CanopierRaidPlan_releaseLossShare>
+  <SAN_Tuning_CanopierRaidPlan_releaseLossShare_Desc>Если один отряд теряет такую долю своих бойцов, пока собирается или ждёт, все отряды атакуют, не дожидаясь. Уменьшите значение — и хватит нескольких потерь.</SAN_Tuning_CanopierRaidPlan_releaseLossShare_Desc>
+  <SAN_Tuning_CanopierRaidPlan_flanking>Повторный обход</SAN_Tuning_CanopierRaidPlan_flanking>
+  <SAN_Tuning_CanopierRaidPlan_flanking_Desc>Штурмовой отряд, который отбили, один раз отходит и снова заходит с фланга или с тыла. Если выключить, он продолжает бой на месте.</SAN_Tuning_CanopierRaidPlan_flanking_Desc>
+  <SAN_Tuning_CanopierRaidPlan_flankLossShare>Доля потерь для отхода</SAN_Tuning_CanopierRaidPlan_flankLossShare>
+  <SAN_Tuning_CanopierRaidPlan_flankLossShare_Desc>Штурмовой отряд, потерявший такую долю бойцов, отходит, чтобы зайти снова. Увеличьте значение — и он останется на передовой, пока не потеряет больше.</SAN_Tuning_CanopierRaidPlan_flankLossShare_Desc>
+  <SAN_Tuning_CanopierRaidPlan_regroupDistance>Дистанция сбора</SAN_Tuning_CanopierRaidPlan_regroupDistance>
+  <SAN_Tuning_CanopierRaidPlan_regroupDistance_Desc>На каком расстоянии от боя штурмовой отряд, отошедший для повторного захода, собирается снова. Увеличьте значение — он уйдёт дальше и вернётся позже.</SAN_Tuning_CanopierRaidPlan_regroupDistance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_regroupTicks>Время сбора</SAN_Tuning_CanopierRaidPlan_regroupTicks>
+  <SAN_Tuning_CanopierRaidPlan_regroupTicks_Desc>Сколько штурмовой отряд, отошедший для повторного захода, ждёт в сборе перед новой атакой. Увеличьте значение — и он вернётся позже.</SAN_Tuning_CanopierRaidPlan_regroupTicks_Desc>
+  <SAN_Tuning_CanopierRaidPlan_raidLossShare>Доля потерь для отступления</SAN_Tuning_CanopierRaidPlan_raidLossShare>
+  <SAN_Tuning_CanopierRaidPlan_raidLossShare_Desc>Когда выведена из строя такая доля всего рейда, все уходят. Для каждого рейда выбирается случайное значение в этом диапазоне. Увеличьте значение — и сначала должно пасть больше врагов.</SAN_Tuning_CanopierRaidPlan_raidLossShare_Desc>
+  <SAN_Tuning_CanopierRaidPlan_pioneers_Section>Рейды, пробивающиеся через стены (один способ на рейд)</SAN_Tuning_CanopierRaidPlan_pioneers_Section>
+  <SAN_Tuning_CanopierRaidPlan_pioneers>Сапёры</SAN_Tuning_CanopierRaidPlan_pioneers>
+  <SAN_Tuning_CanopierRaidPlan_pioneers_Desc>Сапёры пробивают стену гранатами, а остальные входят через пролом. Если выключить, сапёры не приходят.</SAN_Tuning_CanopierRaidPlan_pioneers_Desc>
+  <SAN_Tuning_CanopierRaidPlan_pioneerPoints>Порог сапёров</SAN_Tuning_CanopierRaidPlan_pioneerPoints>
+  <SAN_Tuning_CanopierRaidPlan_pioneerPoints_Desc>Сапёры приходят только в рейдах минимум с таким числом очков угрозы. Увеличьте значение — и они будут приходить только с более крупными рейдами.</SAN_Tuning_CanopierRaidPlan_pioneerPoints_Desc>
+  <SAN_Tuning_CanopierRaidPlan_pioneerChance>Шанс сапёров</SAN_Tuning_CanopierRaidPlan_pioneerChance>
+  <SAN_Tuning_CanopierRaidPlan_pioneerChance_Desc>Шанс, что рейд приведёт сапёров; задаётся очками угрозы и между ними меняется равномерно. Увеличьте значение — и сапёры будут встречаться чаще.</SAN_Tuning_CanopierRaidPlan_pioneerChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_pioneerKind>Тип сапёра</SAN_Tuning_CanopierRaidPlan_pioneerKind>
+  <SAN_Tuning_CanopierRaidPlan_pioneerKind_Desc>Тип бойца, который приходит пробивать стену, из тех, что встречаются в рейдах этой фракции. Боец без гранат может не пробиться.</SAN_Tuning_CanopierRaidPlan_pioneerKind_Desc>
+  <SAN_Tuning_CanopierRaidPlan_pioneerCount>Число сапёров</SAN_Tuning_CanopierRaidPlan_pioneerCount>
+  <SAN_Tuning_CanopierRaidPlan_pioneerCount_Desc>Сколько сапёров в таком рейде; для каждого рейда выбирается случайное число в этом диапазоне. Увеличьте значение — и стена скорее будет пробита до того, как все они падут.</SAN_Tuning_CanopierRaidPlan_pioneerCount_Desc>
+  <SAN_Tuning_CanopierRaidPlan_gunBreach>Пролом полевым орудием</SAN_Tuning_CanopierRaidPlan_gunBreach>
+  <SAN_Tuning_CanopierRaidPlan_gunBreach_Desc>Полевое орудие пробивает брешь в стене, а потом штурмовые отряды входят через неё. Если выключить, такие рейды не приходят.</SAN_Tuning_CanopierRaidPlan_gunBreach_Desc>
+  <SAN_Tuning_CanopierRaidPlan_gunBreachPoints>Порог пролома полевым орудием</SAN_Tuning_CanopierRaidPlan_gunBreachPoints>
+  <SAN_Tuning_CanopierRaidPlan_gunBreachPoints_Desc>Только рейды минимум с таким числом очков угрозы пробивают стену полевым орудием. Увеличьте значение — и это будут только более крупные рейды.</SAN_Tuning_CanopierRaidPlan_gunBreachPoints_Desc>
+  <SAN_Tuning_CanopierRaidPlan_gunBreachChance>Шанс пролома полевым орудием</SAN_Tuning_CanopierRaidPlan_gunBreachChance>
+  <SAN_Tuning_CanopierRaidPlan_gunBreachChance_Desc>Шанс, что рейд пробьёт стену полевым орудием; задаётся очками угрозы и между ними меняется равномерно. Увеличьте значение — и такие рейды будут чаще.</SAN_Tuning_CanopierRaidPlan_gunBreachChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_breachWaitTicks>Ожидание пролома</SAN_Tuning_CanopierRaidPlan_breachWaitTicks>
+  <SAN_Tuning_CanopierRaidPlan_breachWaitTicks_Desc>Дольше всего остальной рейд ждёт пролома; после этого он атакует, даже если прохода нет. Увеличьте значение — и он будет ждать дольше.</SAN_Tuning_CanopierRaidPlan_breachWaitTicks_Desc>
+  <SAN_Tuning_CanopierRaidPlan_breachHoldDistance>Дистанция ожидания</SAN_Tuning_CanopierRaidPlan_breachHoldDistance>
+  <SAN_Tuning_CanopierRaidPlan_breachHoldDistance_Desc>На каком расстоянии от стены остальной рейд ждёт пролома. Увеличьте значение — и нашим орудиям будет труднее до него достать.</SAN_Tuning_CanopierRaidPlan_breachHoldDistance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_centralDrop>Десант в центр</SAN_Tuning_CanopierRaidPlan_centralDrop>
+  <SAN_Tuning_CanopierRaidPlan_centralDrop_Desc>Один элитный отряд десантируется на парашютах в центр колонии, но никогда не сквозь крышу. Если выключить, такие рейды не приходят.</SAN_Tuning_CanopierRaidPlan_centralDrop_Desc>
+  <SAN_Tuning_CanopierRaidPlan_centralDropPoints>Порог десанта в центр</SAN_Tuning_CanopierRaidPlan_centralDropPoints>
+  <SAN_Tuning_CanopierRaidPlan_centralDropPoints_Desc>Элитный отряд десантируется в центр только в рейдах минимум с таким числом очков угрозы. Увеличьте значение — и это будут только более крупные рейды.</SAN_Tuning_CanopierRaidPlan_centralDropPoints_Desc>
+  <SAN_Tuning_CanopierRaidPlan_centralDropChance>Шанс десанта в центр</SAN_Tuning_CanopierRaidPlan_centralDropChance>
+  <SAN_Tuning_CanopierRaidPlan_centralDropChance_Desc>Шанс, что элитный отряд десантируется в центр; задаётся очками угрозы и между ними меняется равномерно. Увеличьте значение — и это будет чаще.</SAN_Tuning_CanopierRaidPlan_centralDropChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_centralDropRadius>Радиус десанта в центр</SAN_Tuning_CanopierRaidPlan_centralDropRadius>
+  <SAN_Tuning_CanopierRaidPlan_centralDropRadius_Desc>На каком расстоянии от центра колонии приземляется элитный отряд. Уменьшите значение — и они приземлятся кучнее.</SAN_Tuning_CanopierRaidPlan_centralDropRadius_Desc>
+  <SAN_Tuning_CanopierRaidPlan_harass>Снайперский обстрел</SAN_Tuning_CanopierRaidPlan_harass>
+  <SAN_Tuning_CanopierRaidPlan_harass_Desc>Снайперский отряд и отряды огневой поддержки сначала открывают огонь издалека, а штурмовые отряды ждут за ними, прежде чем идти в атаку. Техника не приходит. Если выключить, такие рейды не приходят.</SAN_Tuning_CanopierRaidPlan_harass_Desc>
+  <SAN_Tuning_CanopierRaidPlan_harassChance>Шанс снайперского обстрела</SAN_Tuning_CanopierRaidPlan_harassChance>
+  <SAN_Tuning_CanopierRaidPlan_harassChance_Desc>Шанс рейда со снайперским обстрелом; задаётся очками угрозы. Увеличьте значение — и такие рейды будут чаще.</SAN_Tuning_CanopierRaidPlan_harassChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_twoSides>Десант с двух сторон</SAN_Tuning_CanopierRaidPlan_twoSides>
+  <SAN_Tuning_CanopierRaidPlan_twoSides_Desc>Рейдеры делятся надвое и десантируются на парашютах с двух сторон колонии. Техника не приходит. Если выключить, такие рейды не приходят.</SAN_Tuning_CanopierRaidPlan_twoSides_Desc>
+  <SAN_Tuning_CanopierRaidPlan_twoSidesChance>Шанс десанта с двух сторон</SAN_Tuning_CanopierRaidPlan_twoSidesChance>
+  <SAN_Tuning_CanopierRaidPlan_twoSidesChance_Desc>Шанс десанта с двух сторон; задаётся очками угрозы. Увеличьте значение — и такие рейды будут чаще.</SAN_Tuning_CanopierRaidPlan_twoSidesChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_massDrop>Массовый десант пехоты</SAN_Tuning_CanopierRaidPlan_massDrop>
+  <SAN_Tuning_CanopierRaidPlan_massDrop_Desc>Весь рейд, только пехота, приземляется среди построек колонии, но никогда не сквозь крышу. Если выключить, такие рейды не приходят.</SAN_Tuning_CanopierRaidPlan_massDrop_Desc>
+  <SAN_Tuning_CanopierRaidPlan_massDropChance>Шанс массового десанта</SAN_Tuning_CanopierRaidPlan_massDropChance>
+  <SAN_Tuning_CanopierRaidPlan_massDropChance_Desc>Шанс массового десанта; задаётся очками угрозы. Увеличьте значение — и такие рейды будут чаще.</SAN_Tuning_CanopierRaidPlan_massDropChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_earlyFlankChance>Шанс обхода с фланга</SAN_Tuning_CanopierRaidPlan_earlyFlankChance>
+  <SAN_Tuning_CanopierRaidPlan_earlyFlankChance_Desc>Шанс, что при лобовой атаке один штурмовой отряд зайдёт с фланга или с тыла и атакует вместе с остальными. При 0% этого не бывает.</SAN_Tuning_CanopierRaidPlan_earlyFlankChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_unarmedCarFactor>Бронеавтомобили против незащищённой колонии</SAN_Tuning_CanopierRaidPlan_unarmedCarFactor>
+  <SAN_Tuning_CanopierRaidPlan_unarmedCarFactor_Desc>Умножает шанс бронеавтомобиля в рейде, если в вашей колонии нет ни полевого орудия, ни бронеавтомобиля. Уменьшите значение — и их будет приходить меньше; ниже 100% два за один раз не придут.</SAN_Tuning_CanopierRaidPlan_unarmedCarFactor_Desc>
+  <SAN_Tuning_CanopierRaidPlan_commandCar_Section>Командный бронеавтомобиль</SAN_Tuning_CanopierRaidPlan_commandCar_Section>
+  <SAN_Tuning_CanopierRaidPlan_commandCar>Командный бронеавтомобиль</SAN_Tuning_CanopierRaidPlan_commandCar>
+  <SAN_Tuning_CanopierRaidPlan_commandCar_Desc>Один бронеавтомобиль приходит с командиром на борту. Пока он участвует в бою, отряды, потерявшие и командира, и заместителя, не уходят. Если выключить, командный бронеавтомобиль не приходит.</SAN_Tuning_CanopierRaidPlan_commandCar_Desc>
+  <SAN_Tuning_CanopierRaidPlan_commandCarPoints>Порог командного бронеавтомобиля</SAN_Tuning_CanopierRaidPlan_commandCarPoints>
+  <SAN_Tuning_CanopierRaidPlan_commandCarPoints_Desc>Командный бронеавтомобиль может прийти только в рейдах минимум с таким числом очков угрозы. Увеличьте значение — и он будет приходить только с более крупными рейдами.</SAN_Tuning_CanopierRaidPlan_commandCarPoints_Desc>
+  <SAN_Tuning_CanopierRaidPlan_commandCarChance>Шанс командного бронеавтомобиля</SAN_Tuning_CanopierRaidPlan_commandCarChance>
+  <SAN_Tuning_CanopierRaidPlan_commandCarChance_Desc>Шанс, что придёт командный бронеавтомобиль, если в вашем поселении есть полевое орудие или бронеавтомобиль. Если нет ни того, ни другого, он не приходит. Увеличьте значение — и он будет встречаться чаще.</SAN_Tuning_CanopierRaidPlan_commandCarChance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_commandCarRiders>Пассажиры командного бронеавтомобиля</SAN_Tuning_CanopierRaidPlan_commandCarRiders>
+  <SAN_Tuning_CanopierRaidPlan_commandCarRiders_Desc>Сколько человек едет на броне командного бронеавтомобиля, считая заместителя. Увеличьте значение — и с ним придёт больше пехоты.</SAN_Tuning_CanopierRaidPlan_commandCarRiders_Desc>
+  <SAN_Tuning_CanopierRaidPlan_aircraft_Section>Самолёты и планеры</SAN_Tuning_CanopierRaidPlan_aircraft_Section>
+  <SAN_Tuning_CanopierRaidPlan_aircraft>Самолёты</SAN_Tuning_CanopierRaidPlan_aircraft>
+  <SAN_Tuning_CanopierRaidPlan_aircraft_Desc>Сколько самолётов в парашютном рейде; задаётся очками угрозы. Увеличьте значение — и те же люди распределятся по большему числу самолётов.</SAN_Tuning_CanopierRaidPlan_aircraft_Desc>
+  <SAN_Tuning_CanopierRaidPlan_aircraftAcross>Расстояние между самолётами</SAN_Tuning_CanopierRaidPlan_aircraftAcross>
+  <SAN_Tuning_CanopierRaidPlan_aircraftAcross_Desc>Расстояние между самолётами, летящими бок о бок. Увеличьте значение — они полетят шире, и враг приземлится более рассредоточенным.</SAN_Tuning_CanopierRaidPlan_aircraftAcross_Desc>
+  <SAN_Tuning_CanopierRaidPlan_aircraftBack>Отставание самолётов</SAN_Tuning_CanopierRaidPlan_aircraftBack>
+  <SAN_Tuning_CanopierRaidPlan_aircraftBack_Desc>Насколько каждый самолёт отстаёт от того, что ближе к середине. При 0 они летят в один ряд. Увеличьте значение — и строй станет острее, как наконечник стрелы.</SAN_Tuning_CanopierRaidPlan_aircraftBack_Desc>
+  <SAN_Tuning_CanopierRaidPlan_menPerAircraftMax>Макс. на самолёт</SAN_Tuning_CanopierRaidPlan_menPerAircraftMax>
+  <SAN_Tuning_CanopierRaidPlan_menPerAircraftMax_Desc>Максимум людей, прыгающих с одного самолёта; если должно быть больше, прилетает ещё самолёт. Уменьшите значение — самолётов будет больше.</SAN_Tuning_CanopierRaidPlan_menPerAircraftMax_Desc>
+  <SAN_Tuning_CanopierRaidPlan_headingFromNorth>Курс самолётов</SAN_Tuning_CanopierRaidPlan_headingFromNorth>
+  <SAN_Tuning_CanopierRaidPlan_headingFromNorth_Desc>Самолёты входят, отклоняясь от линии север — юг не больше чем на этот угол. При 0 они летят строго с севера или юга, при 90 — с любой стороны.</SAN_Tuning_CanopierRaidPlan_headingFromNorth_Desc>
+  <SAN_Tuning_CanopierRaidPlan_wingDistance>Дистанция десанта остальных отрядов</SAN_Tuning_CanopierRaidPlan_wingDistance>
+  <SAN_Tuning_CanopierRaidPlan_wingDistance_Desc>В рейде, где элитный отряд десантируется в центр, — на каком расстоянии от центра приземляются остальные отряды. Уменьшите значение — и они приземлятся ближе к колонии.</SAN_Tuning_CanopierRaidPlan_wingDistance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_infantryGliders>Планеры с пехотой</SAN_Tuning_CanopierRaidPlan_infantryGliders>
+  <SAN_Tuning_CanopierRaidPlan_infantryGliders_Desc>Сколько планеров с пехотой идёт вместе с парашютным рейдом; задаётся очками угрозы. Увеличьте значение — и на планерах придёт больше пехоты.</SAN_Tuning_CanopierRaidPlan_infantryGliders_Desc>
+  <SAN_Tuning_CanopierRaidPlan_infantryGliderShareMax>Доля в планерах</SAN_Tuning_CanopierRaidPlan_infantryGliderShareMax>
+  <SAN_Tuning_CanopierRaidPlan_infantryGliderShareMax_Desc>Наибольшая доля пехоты парашютного рейда, которая может лететь в планерах. Увеличьте значение — и меньше людей спустятся на парашютах.</SAN_Tuning_CanopierRaidPlan_infantryGliderShareMax_Desc>
+  <SAN_Tuning_CanopierRaidPlan_assaultGliderMen>Планерный штурм: бойцов на планер</SAN_Tuning_CanopierRaidPlan_assaultGliderMen>
+  <SAN_Tuning_CanopierRaidPlan_assaultGliderMen_Desc>Сколько пехоты в одном планере при планерном штурме; если планеров по настройке «Планерный штурм: макс. планеров» не хватает, в каждый садится больше. Уменьшите значение — и планеров будет больше.</SAN_Tuning_CanopierRaidPlan_assaultGliderMen_Desc>
+  <SAN_Tuning_CanopierRaidPlan_assaultGlidersMax>Планерный штурм: макс. планеров</SAN_Tuning_CanopierRaidPlan_assaultGlidersMax>
+  <SAN_Tuning_CanopierRaidPlan_assaultGlidersMax_Desc>Максимум планеров в одном планерном штурме. Уменьшите значение — и в каждом будет лететь больше.</SAN_Tuning_CanopierRaidPlan_assaultGlidersMax_Desc>
+  <SAN_Tuning_CanopierRaidPlan_waves_Section>Рейды волнами</SAN_Tuning_CanopierRaidPlan_waves_Section>
+  <SAN_Tuning_CanopierRaidPlan_waves>Приходить волнами</SAN_Tuning_CanopierRaidPlan_waves>
+  <SAN_Tuning_CanopierRaidPlan_waves_Desc>Крупный рейд приходит несколькими волнами, а не сразу. Если выключить, все придут одновременно.</SAN_Tuning_CanopierRaidPlan_waves_Desc>
+  <SAN_Tuning_CanopierRaidPlan_waveCount>Число волн</SAN_Tuning_CanopierRaidPlan_waveCount>
+  <SAN_Tuning_CanopierRaidPlan_waveCount_Desc>На сколько волн делится рейд; задаётся очками угрозы. Общее число бойцов остаётся тем же. Увеличьте значение — волны будут меньше, а рейд дольше.</SAN_Tuning_CanopierRaidPlan_waveCount_Desc>
+  <SAN_Tuning_CanopierRaidPlan_waveIntervalTicks>Интервал между волнами</SAN_Tuning_CanopierRaidPlan_waveIntervalTicks>
+  <SAN_Tuning_CanopierRaidPlan_waveIntervalTicks_Desc>Сколько проходит после одной волны до следующей. Увеличьте значение — появится передышка; уменьшите — волны пойдут одна за другой.</SAN_Tuning_CanopierRaidPlan_waveIntervalTicks_Desc>
+  <SAN_Tuning_CanopierRaidPlan_sniperFallBackTimes>Снайперский отряд: число отходов</SAN_Tuning_CanopierRaidPlan_sniperFallBackTimes>
+  <SAN_Tuning_CanopierRaidPlan_sniperFallBackTimes_Desc>Сколько раз снайперский отряд отходит за один рейд. После этого он стоит на месте, когда вы подходите. Увеличьте значение — и он будет дольше держаться в стороне.</SAN_Tuning_CanopierRaidPlan_sniperFallBackTimes_Desc>
+  <SAN_Tuning_CanopierRaidPlan_sniperHoldTicks>Снайперский отряд: время стрельбы издалека</SAN_Tuning_CanopierRaidPlan_sniperHoldTicks>
+  <SAN_Tuning_CanopierRaidPlan_sniperHoldTicks_Desc>Дольше всего снайперский отряд только стреляет издалека. После этого он идёт в атаку, как остальные отряды. Увеличьте значение — и он дольше останется в стороне.</SAN_Tuning_CanopierRaidPlan_sniperHoldTicks_Desc>
+  <SAN_Tuning_CanopierRaidPlan_flankMaxTicks>Время на обход</SAN_Tuning_CanopierRaidPlan_flankMaxTicks>
+  <SAN_Tuning_CanopierRaidPlan_flankMaxTicks_Desc>За сколько штурмовой отряд должен отойти, а затем обойти с фланга. После этого он атакует с того места, где находится. Уменьшите значение — и далеко обойти он не успеет.</SAN_Tuning_CanopierRaidPlan_flankMaxTicks_Desc>
+  <SAN_Tuning_CanopierRaidPlan_breachWallCost>Обход вместо пролома стены</SAN_Tuning_CanopierRaidPlan_breachWallCost>
+  <SAN_Tuning_CanopierRaidPlan_breachWallCost_Desc>Они скорее пройдут на столько дольше, чем пробьют одну клетку стальной стены. Уменьшите значение — и они будут чаще пробивать стены.</SAN_Tuning_CanopierRaidPlan_breachWallCost_Desc>
+  <SAN_Tuning_CanopierRaidPlan_breachTurretCost>Насколько они сторонятся турелей</SAN_Tuning_CanopierRaidPlan_breachTurretCost>
+  <SAN_Tuning_CanopierRaidPlan_breachTurretCost_Desc>На пути к стене каждая клетка в радиусе одной из ваших турелей считается пройденной на столько дальше, причём чем ближе к турели, тем сильнее. Увеличьте значение — и они пробьют стену подальше от турелей.</SAN_Tuning_CanopierRaidPlan_breachTurretCost_Desc>
+  <SAN_Tuning_CanopierRaidPlan_breachMiddleRadius>Радиус, который считается ограждённым</SAN_Tuning_CanopierRaidPlan_breachMiddleRadius>
+  <SAN_Tuning_CanopierRaidPlan_breachMiddleRadius_Desc>Рейды пробивают стену, только если стены перекрывают путь к половине земли в этом радиусе от центра поселения. Увеличьте значение — и такие рейды будут только у поселений, широко обнесённых стенами.</SAN_Tuning_CanopierRaidPlan_breachMiddleRadius_Desc>
+  <SAN_Tuning_CanopierRaidPlan_breachDepthMax>Макс. толщина пробиваемой стены</SAN_Tuning_CanopierRaidPlan_breachDepthMax>
+  <SAN_Tuning_CanopierRaidPlan_breachDepthMax_Desc>Стены толще этой не пробиваются. Уменьшите значение — и толстые стены будут легче останавливать их.</SAN_Tuning_CanopierRaidPlan_breachDepthMax_Desc>
+  <SAN_Tuning_CanopierRaidPlan_breachPassTicks>Время на проход через пролом</SAN_Tuning_CanopierRaidPlan_breachPassTicks>
+  <SAN_Tuning_CanopierRaidPlan_breachPassTicks_Desc>Сколько времени у рейда есть на то, чтобы войти через пролом, после того как стена пробита. После этого оставшиеся снаружи ищут свой путь.</SAN_Tuning_CanopierRaidPlan_breachPassTicks_Desc>
+  <SAN_Tuning_CanopierRaidPlan_gunBreachMissShare>Ожидаемые промахи снарядов</SAN_Tuning_CanopierRaidPlan_gunBreachMissShare>
+  <SAN_Tuning_CanopierRaidPlan_gunBreachMissShare_Desc>Когда выбирается стена для полевого орудия, такая доля его снарядов считается промахом. Увеличьте значение — и будут выбираться только тонкие стены, на которые нужно немного снарядов.</SAN_Tuning_CanopierRaidPlan_gunBreachMissShare_Desc>
+  <SAN_Tuning_CanopierRaidPlan_infantryGliderNever>Типы, которые не летают на планерах</SAN_Tuning_CanopierRaidPlan_infantryGliderNever>
+  <SAN_Tuning_CanopierRaidPlan_infantryGliderNever_Desc>Эти типы никогда не садятся в идущие с рейдом пехотные планеры и всегда прыгают с парашютом. Командир и сапёры не садятся никогда, внесены они в список или нет.</SAN_Tuning_CanopierRaidPlan_infantryGliderNever_Desc>
+  <SAN_Tuning_CanopierRaidPlan_waveMenMin>Мин. на волну</SAN_Tuning_CanopierRaidPlan_waveMenMin>
+  <SAN_Tuning_CanopierRaidPlan_waveMenMin_Desc>Рейд, в котором нельзя набрать в каждую волну столько людей, приходит в меньшее число волн. Увеличьте значение — и небольшие рейды будут делиться меньше.</SAN_Tuning_CanopierRaidPlan_waveMenMin_Desc>
+  <SAN_Tuning_CanopierRaidPlan_squadDropRadius>Радиус десанта отряда</SAN_Tuning_CanopierRaidPlan_squadDropRadius>
+  <SAN_Tuning_CanopierRaidPlan_squadDropRadius_Desc>На каком расстоянии вокруг одной точки отряд спускается на парашютах. Уменьшите значение — и отряд приземлится кучно и сразу вступит в бой вместе.</SAN_Tuning_CanopierRaidPlan_squadDropRadius_Desc>
+  <SAN_Tuning_SAN_RaidPlan_Commune_squadDropRadius>Радиус десанта</SAN_Tuning_SAN_RaidPlan_Commune_squadDropRadius>
+  <SAN_Tuning_SAN_RaidPlan_Commune_squadDropRadius_Desc>На каком расстоянии вокруг одной точки спускаются люди из одного самолёта. Уменьшите значение — и они приземлятся кучно.</SAN_Tuning_SAN_RaidPlan_Commune_squadDropRadius_Desc>
   <SAN_Tuning_SAN_TransportTuning_baseMishapChance_Section>Происшествия при приземлении</SAN_Tuning_SAN_TransportTuning_baseMishapChance_Section>
   <SAN_Tuning_SAN_TransportTuning_baseMishapChance>Шанс происшествия при приземлении (необученный пилот)</SAN_Tuning_SAN_TransportTuning_baseMishapChance>
   <SAN_Tuning_SAN_TransportTuning_baseMishapChance_Desc>Шанс, что каждый прыгающий приземлится с головокружением, когда навык пилотирования пилота равен 0. Снижается с ростом навыка. Чем выше, тем больше происшествий.</SAN_Tuning_SAN_TransportTuning_baseMishapChance_Desc>
@@ -595,7 +767,7 @@
   <SAN_Tuning_SAN_TransportTuning_podDestroyChance>Шанс уничтожения подбитой транспортной капсулы</SAN_Tuning_SAN_TransportTuning_podDestroyChance>
   <SAN_Tuning_SAN_TransportTuning_podDestroyChance_Desc>Шанс, что транспортная капсула, поражённая зенитным огнём, развалится и убьёт всех внутри. Чем выше, тем рискованнее сброс капсулами.</SAN_Tuning_SAN_TransportTuning_podDestroyChance_Desc>
   <SAN_Tuning_SAN_TransportTuning_hurriedDropShare>Подбитый вражеский транспорт: доля несброшенных</SAN_Tuning_SAN_TransportTuning_hurriedDropShare>
-  <SAN_Tuning_SAN_TransportTuning_hurriedDropShare_Desc>Доля рейдеров, которые не успевают покинуть подбитый зенитным огнём вражеский транспорт и улетают обратно с ним. Наши всегда сбрасывают всех. Чем выше, тем меньше становится подбитый рейд.</SAN_Tuning_SAN_TransportTuning_hurriedDropShare_Desc>
+  <SAN_Tuning_SAN_TransportTuning_hurriedDropShare_Desc>Доля рейдеров, которые не успевают покинуть подбитый зенитным огнём вражеский транспорт и улетают обратно с ним. Командиры всегда прыгают. Наши всегда сбрасывают всех. Чем выше, тем меньше становится подбитый рейд.</SAN_Tuning_SAN_TransportTuning_hurriedDropShare_Desc>
   <SAN_Tuning_SAN_TransportTuning_flakPieces_Section>Зенитный урон</SAN_Tuning_SAN_TransportTuning_flakPieces_Section>
   <SAN_Tuning_SAN_TransportTuning_flakPieces>Осколков за зенитное попадание</SAN_Tuning_SAN_TransportTuning_flakPieces>
   <SAN_Tuning_SAN_TransportTuning_flakPieces_Desc>Сколько осколков попадает в человека за одно зенитное попадание. Используется также для выживших при крушении. Чем выше, тем тяжелее ранения.</SAN_Tuning_SAN_TransportTuning_flakPieces_Desc>
@@ -780,4 +952,5 @@
   <SAN_Tuning_SAN_CanopierTuning_coverDef_Section>Укрытие</SAN_Tuning_SAN_CanopierTuning_coverDef_Section>
   <SAN_Tuning_SAN_CanopierTuning_coverDef>Укладываемое укрытие</SAN_Tuning_SAN_CanopierTuning_coverDef>
   <SAN_Tuning_SAN_CanopierTuning_coverDef_Desc>Укрытие, которое раскладывают осадные лагеря, фронтовые штабы, места снабжения и застрявшие отряды (постройка в одну клетку, которую можно построить). По умолчанию — мешки с песком.</SAN_Tuning_SAN_CanopierTuning_coverDef_Desc>
+  <SAN_Tuning_SAN_RaidPlan_Commune_pioneers_Section>Рейды с проломом стены</SAN_Tuning_SAN_RaidPlan_Commune_pioneers_Section>
 </LanguageData>

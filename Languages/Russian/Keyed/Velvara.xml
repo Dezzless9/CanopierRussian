@@ -73,6 +73,7 @@
   <SAN_Settings_AirRaidCallsGunners>Воздушная тревога вызывает расчёты зенитных орудий (по умолчанию: вкл.)</SAN_Settings_AirRaidCallsGunners>
   <SAN_Settings_AirRaidCallsGunnersDesc>Когда включено, при появлении врагов с неба (дымовая метка, транспорт, десантники, планеры, транспортные капсулы) назначенные наводчик и заряжающий каждого зенитного орудия идут к нему по работе «ПВО» — при необходимости их будят или отрывают от отдыха. Когда тревога кончается, они уходят с орудия. Когда выключено, никто не вызывается (их по-прежнему можно посадить вручную). Применяется сразу.</SAN_Settings_AirRaidCallsGunnersDesc>
   <SAN_Velvara_LocatorHeard>Звукоулавливатель: шум моторов с направления «{0}» — {1} примерно через {2} с.</SAN_Velvara_LocatorHeard>
+  <SAN_Velvara_LocatorHeardPods>Звукоулавливатель: с неба что-то падает — вражеские транспортные капсулы примерно через {0} с.</SAN_Velvara_LocatorHeardPods>
   <SAN_Velvara_HeardTransport>вражеский транспорт</SAN_Velvara_HeardTransport>
   <SAN_Velvara_HeardGliders>волна вражеских планеров</SAN_Velvara_HeardGliders>
   <SAN_Velvara_DirN>север</SAN_Velvara_DirN>
