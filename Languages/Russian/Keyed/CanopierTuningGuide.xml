@@ -95,7 +95,7 @@
   <SAN_Tuning_SAN_RaidPlan_National_raidLossShare_Up>Несут больше потерь, прежде чем отступить</SAN_Tuning_SAN_RaidPlan_National_raidLossShare_Up>
   <SAN_Tuning_SAN_RaidPlan_National_raidLossShare_Down>Отступают раньше</SAN_Tuning_SAN_RaidPlan_National_raidLossShare_Down>
   <SAN_Settings_RaidParachuteOn>Они прыгают с транспортных самолётов на парашютах. В крупных рейдах прилетает несколько самолётов.</SAN_Settings_RaidParachuteOn>
-  <SAN_Settings_RaidParachuteOff>Они приходят пешком или любым другим способом, какой выберет ванильная игра. Миномётная осада тоже не приходит.</SAN_Settings_RaidParachuteOff>
+  <SAN_Settings_RaidParachuteOff>Они приходят пешком или любым другим способом, какой выберет ванильная игра. Парашютная осада не приходит, а ванильная миномётная — может.</SAN_Settings_RaidParachuteOff>
   <SAN_Settings_RaidSiegeOn>Они сбрасывают миномёты и мешки с песком на парашютах, разбивают лагерь и обстреливают вас.</SAN_Settings_RaidSiegeOn>
   <SAN_Settings_RaidSiegeOff>Осады нет: они сразу идут в атаку.</SAN_Settings_RaidSiegeOff>
   <SAN_Settings_RaidCombatStyleOn>Ретар атакует единой массой, а Кадерир сражается штурмовыми, огневыми и снайперскими отрядами.</SAN_Settings_RaidCombatStyleOn>

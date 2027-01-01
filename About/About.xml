@@ -16,9 +16,14 @@
   <loadAfter>
     <li>san.canopier</li>
     <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
     <li>CETeam.CombatExtended</li>
+    <li>wowgag.EvolvingEnemyStrongholds</li>
+    <li>Nals.FacialAnimation</li>
+    <li>Mlie.ShowMeYourHands</li>
   </loadAfter>
-  <description>Неофициальный русский перевод Canopier для RimWorld 1.7. Нужны оригинальный Canopier, Harmony, Biotech и Odyssey.
+  <description>Неофициальный русский перевод Canopier для RimWorld 1.7. Нужны оригинальный Canopier и Harmony; Biotech, Odyssey, Ideology и Combat Extended поддерживаются, если включены.
 
 Перевод выполнен с помощью ИИ. Заметили ошибку или опечатку? Напишите в комментариях.</description>
 </ModMetaData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Gun_DoranSMG.description>Пистолет-пулемёт, штампованный из листового металла, дёшев в массовом производстве. Лёгкий, но стреляет медленнее пистолета-пулемёта «Реда». Точен только на близкой дистанции.</SAN_Gun_DoranSMG.description>
+  <SAN_Gun_DoranSMG.label>пистолет-пулемёт «Доран»</SAN_Gun_DoranSMG.label>
+  <SAN_Gun_DoranSMG.verbs.Verb_ShootCanopier.label>пистолет-пулемёт «Доран»</SAN_Gun_DoranSMG.verbs.Verb_ShootCanopier.label>
+</LanguageData>

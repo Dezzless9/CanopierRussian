@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Gun_VeyanRevolver.description>Лёгкий шестизарядный револьвер, который быстро наводится. Неточен на большой дистанции. Ствол откидывается, чтобы зарядить все шесть патронов разом.</SAN_Gun_VeyanRevolver.description>
+  <SAN_Gun_VeyanRevolver.label>револьвер «Веян»</SAN_Gun_VeyanRevolver.label>
+  <SAN_Gun_VeyanRevolver.verbs.Verb_ShootCanopier.label>револьвер «Веян»</SAN_Gun_VeyanRevolver.verbs.Verb_ShootCanopier.label>
+</LanguageData>

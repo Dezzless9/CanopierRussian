@@ -8,6 +8,11 @@
   <SAN_Tank_BoardCommander>Сесть командиром</SAN_Tank_BoardCommander>
   <SAN_Tank_SeatTaken>{0} уже сидит на этом месте</SAN_Tank_SeatTaken>
   <SAN_Tank_Seats>Водитель: {0} · Наводчик: {1} · Командир: {2}</SAN_Tank_Seats>
+  <SAN_Tank_SeatsTwo>Водитель: {0} · Наводчик: {1}</SAN_Tank_SeatsTwo>
+  <SAN_Tank_SeatsLoader>Водитель: {0} · Наводчик: {1} · Заряжающий: {2}</SAN_Tank_SeatsLoader>
+  <SAN_Tank_BoardLoader>Сесть заряжающим</SAN_Tank_BoardLoader>
+  <SAN_Tank_BoardDescTwo>Выберите колониста для посадки, затем место: водитель или наводчик. Чтобы машина ехала, нужен водитель, чтобы стрелять — наводчик.</SAN_Tank_BoardDescTwo>
+  <SAN_Tank_BoardDescLoader>Выберите колониста для посадки, затем место: водитель, наводчик или заряжающий. Чтобы машина ехала, нужен водитель, чтобы стрелять — наводчик. Заряжающий сокращает паузу между очередями.</SAN_Tank_BoardDescLoader>
   <SAN_Tank_CrewFull>Свободных мест нет</SAN_Tank_CrewFull>
   <SAN_Tank_NotOurCrew>Экипаж бронеавтомобиля могут составлять только колонисты</SAN_Tank_NotOurCrew>
   <SAN_Tank_CrewNoPath>{0} не может добраться до бронеавтомобиля</SAN_Tank_CrewNoPath>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_FlakTankGun.description>20-мм автопушка орудия «Велвара», установленная на корпусе машины.</SAN_FlakTankGun.description>
+  <SAN_FlakTankGun.label>20-мм зенитная автопушка</SAN_FlakTankGun.label>
+  <SAN_FlakTankGun.verbs.Verb_ShootTank.label>20-мм зенитная автопушка</SAN_FlakTankGun.verbs.Verb_ShootTank.label>
+  <SAN_NavraFlakOrder.description>Собрать один зенитный танк: зенитное орудие «Велвара» на корпусе «Навры». Экипаж — два человека: водитель и наводчик.\n\nСильные стороны: может сбивать вражеские транспортники, планеры и транспортные капсулы, а также быстро стреляет очередями по пехоте.\nСлабые стороны: открыт сверху, поэтому наводчика могут подстрелить. Тонкая броня, а против бронеавтомобилей он слаб.\n\nЕго можно разместить только в центре сборочной площадки. После завершения зенитный танк встаёт на площадке. Зенитные снаряды для него нужно изготовить и зарядить отдельно.</SAN_NavraFlakOrder.description>
+  <SAN_NavraFlakOrder.label>зенитный танк «Навра»</SAN_NavraFlakOrder.label>
+  <SAN_NavraFlakPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_NavraFlakPawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_NavraFlakPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_NavraFlakPawn.comps.CompRefuelable.fuelLabel>
+  <SAN_NavraFlakPawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_NavraFlakPawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_NavraFlakPawn.description>Зенитное орудие «Велвара», установленное на корпусе лёгкого танка «Навра». Танк движется вместе с войсками и охраняет небо.\n\nСильные стороны: может сбивать вражеские транспортники, планеры и транспортные капсулы, а также быстро стреляет очередями по пехоте.\nСлабые стороны: открыт сверху, поэтому наводчика могут подстрелить. Тонкая броня, а против бронеавтомобилей он слаб.\n\nЛоб прочный, а корма — самое слабое место. Водитель сидит внутри; наводчик стоит за орудием, стреляет из него и сам меняет магазины. Внутри перевозится до 16 упаковок зенитных снарядов; одной упаковки хватает на одну очередь. Их загружают грузчики. Можно доставить транспортным самолётом или планером. Транспортный самолёт может перевезти только одну машину.</SAN_NavraFlakPawn.description>
+  <SAN_NavraFlakPawn.label>зенитный танк «Навра»</SAN_NavraFlakPawn.label>
+  <SAN_NavraFlakPawn.tools.0.label>корпус</SAN_NavraFlakPawn.tools.0.label>
+  <SAN_VelraviOrder.description>Собрать один зенитный бронеавтомобиль «Велрави»: зенитное орудие «Велвара» на корпусе бронеавтомобиля. Экипаж — три человека: водитель, наводчик и заряжающий.\n\nСильные стороны: может сбивать вражеские транспортники, планеры и транспортные капсулы, а также быстро стреляет очередями по пехоте.\nСлабые стороны: открыт сверху, поэтому наводчика и заряжающего могут подстрелить. Слаб против бронеавтомобилей.\n\nЕго можно разместить только в центре сборочной площадки. После завершения зенитный бронеавтомобиль встаёт на площадке. Зенитные снаряды для него нужно изготовить и зарядить отдельно.</SAN_VelraviOrder.description>
+  <SAN_VelraviOrder.label>зенитный бронеавтомобиль «Велрави»</SAN_VelraviOrder.label>
+  <SAN_VelraviPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_VelraviPawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_VelraviPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_VelraviPawn.comps.CompRefuelable.fuelLabel>
+  <SAN_VelraviPawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_VelraviPawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_VelraviPawn.description>Зенитное орудие «Велвара», установленное на корпусе бронеавтомобиля. «Велрави» означает «тот, кто охраняет небо».\n\nСильные стороны: может сбивать вражеские транспортники, планеры и транспортные капсулы, а также быстро стреляет очередями по пехоте.\nСлабые стороны: открыт сверху, поэтому наводчика и заряжающего могут подстрелить. Слаб против бронеавтомобилей.\n\nКорпус у него тот же, что у бронеавтомобиля «Велсетель», поэтому он медленнее, но прочнее зенитного танка «Навра». Лоб прочный, а корма — самое слабое место. Водитель сидит внутри; наводчик и заряжающий стоят за орудием. Если заряжающий на борту, перерывы между очередями короче. Внутри перевозится до 16 упаковок зенитных снарядов; одной упаковки хватает на одну очередь. Их загружают грузчики. Можно доставить планером.</SAN_VelraviPawn.description>
+  <SAN_VelraviPawn.label>зенитный бронеавтомобиль «Велрави»</SAN_VelraviPawn.label>
+  <SAN_VelraviPawn.tools.0.label>корпус</SAN_VelraviPawn.tools.0.label>
+</LanguageData>

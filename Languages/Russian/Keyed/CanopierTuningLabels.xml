@@ -15,34 +15,24 @@
   <SAN_Tuning_SAN_OperationsTuning_jobPartialEnough_Desc>Если доставлена хотя бы такая доля припасов, это считается частичным успехом и оплачивается. Застрявший отряд платит за каждого спасённого, даже за одного; спасите хотя бы такую долю — и один из них может присоединиться к вам. Увеличьте значение, чтобы усложнить оба задания.</SAN_Tuning_SAN_OperationsTuning_jobPartialEnough_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplyDays_Section>Задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyDays_Section>
   <SAN_Tuning_SAN_OperationsTuning_supplyDays>Срок задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyDays>
-  <SAN_Tuning_SAN_OperationsTuning_supplyDays_Desc>Сколько дней отведено на сброс припасов осаждённому форпосту, прежде чем задание провалится. Увеличьте значение для большего запаса времени.</SAN_Tuning_SAN_OperationsTuning_supplyDays_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_supplyDays_Desc>Сколько дней отведено на сброс припасов осаждённому форпосту. Увеличьте значение для большего запаса времени.</SAN_Tuning_SAN_OperationsTuning_supplyDays_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplyRingRadius>Радиус кольца форпоста снабжения</SAN_Tuning_SAN_OperationsTuning_supplyRingRadius>
   <SAN_Tuning_SAN_OperationsTuning_supplyRingRadius_Desc>Радиус кольца из мешков с песком вокруг форпоста снабжения. Припасы засчитываются, только если упадут внутрь него. Чем шире, тем проще сбрасывать.</SAN_Tuning_SAN_OperationsTuning_supplyRingRadius_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue>Множитель оплаты задания на снабжение</SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue>
   <SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue_Desc>Оплата — рыночная стоимость требуемых припасов, умноженная на это значение, в серебре. Увеличьте значение, чтобы платили больше.</SAN_Tuning_SAN_OperationsTuning_supplySilverPerValue_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplyGoodwill>Доброжелательность за задание на снабжение</SAN_Tuning_SAN_OperationsTuning_supplyGoodwill>
   <SAN_Tuning_SAN_OperationsTuning_supplyGoodwill_Desc>Доброжелательность, получаемая от заказчика за полную доставку. За частичную доставку начисляется соответствующая доля.</SAN_Tuning_SAN_OperationsTuning_supplyGoodwill_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_siegeBonusShare>Доплата за разгром осаждающих</SAN_Tuning_SAN_OperationsTuning_siegeBonusShare>
-  <SAN_Tuning_SAN_OperationsTuning_siegeBonusShare_Desc>Разгром осаждающих у места снабжения добавляет эту долю оплаты как дополнительное серебро. Увеличьте значение, чтобы бой лучше вознаграждался.</SAN_Tuning_SAN_OperationsTuning_siegeBonusShare_Desc>
   <SAN_Tuning_SAN_OperationsTuning_siegeBonusGoodwill>Доп. доброжелательность за разгром осаждающих</SAN_Tuning_SAN_OperationsTuning_siegeBonusGoodwill>
   <SAN_Tuning_SAN_OperationsTuning_siegeBonusGoodwill_Desc>Дополнительная доброжелательность за разгром осаждающих у места снабжения.</SAN_Tuning_SAN_OperationsTuning_siegeBonusGoodwill_Desc>
   <SAN_Tuning_SAN_OperationsTuning_extractionDays_Section>Задания на эвакуацию</SAN_Tuning_SAN_OperationsTuning_extractionDays_Section>
   <SAN_Tuning_SAN_OperationsTuning_extractionDays>Срок задания на эвакуацию</SAN_Tuning_SAN_OperationsTuning_extractionDays>
   <SAN_Tuning_SAN_OperationsTuning_extractionDays_Desc>Сколько дней отведено, чтобы вывезти застрявший отряд небесным крюком (пролетающий самолёт подхватывает трос аэростата). Увеличьте значение для большего запаса времени.</SAN_Tuning_SAN_OperationsTuning_extractionDays_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_extractionGoodwill>Доброжелательность за задание на эвакуацию</SAN_Tuning_SAN_OperationsTuning_extractionGoodwill>
-  <SAN_Tuning_SAN_OperationsTuning_extractionGoodwill_Desc>Доброжелательность, получаемая от заказчика за спасение всего отряда. За спасение части начисляется соответствующая доля.</SAN_Tuning_SAN_OperationsTuning_extractionGoodwill_Desc>
   <SAN_Tuning_SAN_OperationsTuning_extractionFirstWaveTicks>Первая вражеская волна при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionFirstWaveTicks>
   <SAN_Tuning_SAN_OperationsTuning_extractionFirstWaveTicks_Desc>Время после высадки ваших людей на месте эвакуации до прихода первой вражеской волны. Увеличьте значение, чтобы было больше времени на подготовку.</SAN_Tuning_SAN_OperationsTuning_extractionFirstWaveTicks_Desc>
   <SAN_Tuning_SAN_OperationsTuning_extractionWaveEveryTicks>Интервал вражеских волн при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionWaveEveryTicks>
   <SAN_Tuning_SAN_OperationsTuning_extractionWaveEveryTicks_Desc>Время между вражескими волнами на месте эвакуации. Уменьшите значение, чтобы передышки было меньше.</SAN_Tuning_SAN_OperationsTuning_extractionWaveEveryTicks_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_extractionMaxWaves>Число вражеских волн при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionMaxWaves>
-  <SAN_Tuning_SAN_OperationsTuning_extractionMaxWaves_Desc>Наибольшее число вражеских волн на месте эвакуации; после этого они больше не приходят. Увеличьте значение, чтобы задерживаться было труднее.</SAN_Tuning_SAN_OperationsTuning_extractionMaxWaves_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_extractionWaveShare>Сила вражеских волн при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionWaveShare>
-  <SAN_Tuning_SAN_OperationsTuning_extractionWaveShare_Desc>Очки угрозы одной вражеской волны на месте эвакуации как доля очков угрозы задания. Увеличьте значение, чтобы волны были сильнее.</SAN_Tuning_SAN_OperationsTuning_extractionWaveShare_Desc>
   <SAN_Tuning_SAN_OperationsTuning_extractionJoinChance>Шанс присоединения спасённого</SAN_Tuning_SAN_OperationsTuning_extractionJoinChance>
   <SAN_Tuning_SAN_OperationsTuning_extractionJoinChance_Desc>Когда спасено достаточно членов отряда для частичного успеха или лучше, это шанс, что один из них останется в вашей колонии. Увеличьте значение, чтобы получать больше новобранцев.</SAN_Tuning_SAN_OperationsTuning_extractionJoinChance_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_extractionSquadSize>Размер застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_extractionSquadSize>
-  <SAN_Tuning_SAN_OperationsTuning_extractionSquadSize_Desc>Сколько человек в застрявшем отряде. Чем больше, тем больше аэростатов и вылетов понадобится для эвакуации.</SAN_Tuning_SAN_OperationsTuning_extractionSquadSize_Desc>
   <SAN_Tuning_SAN_OperationsTuning_extractionChainedTiles>Расстояние до следующей эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionChainedTiles>
   <SAN_Tuning_SAN_OperationsTuning_extractionChainedTiles_Desc>Когда форпост пал и за этим следует задание на эвакуацию, на каком расстоянии (в клетках карты мира) находится место отряда от павшего форпоста. Увеличьте значение для более дальних полётов.</SAN_Tuning_SAN_OperationsTuning_extractionChainedTiles_Desc>
   <SAN_Tuning_SAN_OperationsTuning_medevacPickupDays_Section>Задания на медэвакуацию</SAN_Tuning_SAN_OperationsTuning_medevacPickupDays_Section>
@@ -114,19 +104,13 @@
   <SAN_Tuning_SAN_OperationsTuning_supplyDefenderMinPoints_Desc>Наименьшие очки угрозы гарнизона форпоста снабжения.</SAN_Tuning_SAN_OperationsTuning_supplyDefenderMinPoints_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplyDefenderMaxPoints>Макс. угроза защитников форпоста</SAN_Tuning_SAN_OperationsTuning_supplyDefenderMaxPoints>
   <SAN_Tuning_SAN_OperationsTuning_supplyDefenderMaxPoints_Desc>Наибольшие очки угрозы гарнизона форпоста снабжения.</SAN_Tuning_SAN_OperationsTuning_supplyDefenderMaxPoints_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_supplyDefendersMax>Макс. число защитников форпоста</SAN_Tuning_SAN_OperationsTuning_supplyDefendersMax>
-  <SAN_Tuning_SAN_OperationsTuning_supplyDefendersMax_Desc>Наибольшее число союзных защитников на форпосте снабжения.</SAN_Tuning_SAN_OperationsTuning_supplyDefendersMax_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_supplyBesiegersMax>Макс. число осаждающих</SAN_Tuning_SAN_OperationsTuning_supplyBesiegersMax>
-  <SAN_Tuning_SAN_OperationsTuning_supplyBesiegersMax_Desc>Наибольшее число врагов, осаждающих форпост снабжения. Увеличьте значение, чтобы осаду было труднее разгромить.</SAN_Tuning_SAN_OperationsTuning_supplyBesiegersMax_Desc>
   <SAN_Tuning_SAN_OperationsTuning_extractionRefillShare_Section>Размер задания на спасение</SAN_Tuning_SAN_OperationsTuning_extractionRefillShare_Section>
   <SAN_Tuning_SAN_OperationsTuning_extractionRefillShare>Сила застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_extractionRefillShare>
   <SAN_Tuning_SAN_OperationsTuning_extractionRefillShare_Desc>Очки угрозы, используемые для создания членов застрявшего отряда, как доля очков угрозы задания. Увеличьте значение, чтобы члены отряда были крепче.</SAN_Tuning_SAN_OperationsTuning_extractionRefillShare_Desc>
   <SAN_Tuning_SAN_OperationsTuning_extractionRefillMinPoints>Мин. угроза застрявшего отряда</SAN_Tuning_SAN_OperationsTuning_extractionRefillMinPoints>
   <SAN_Tuning_SAN_OperationsTuning_extractionRefillMinPoints_Desc>Наименьшие очки угрозы, используемые для создания членов застрявшего отряда.</SAN_Tuning_SAN_OperationsTuning_extractionRefillMinPoints_Desc>
   <SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver>Базовая оплата медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver>
-  <SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver_Desc>Базовое серебро за задание на медэвакуацию; сверху добавляется доля, зависящая от очков угрозы.</SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_medevacSilverPerPoint>Оплата медэвакуации за очко угрозы</SAN_Tuning_SAN_OperationsTuning_medevacSilverPerPoint>
-  <SAN_Tuning_SAN_OperationsTuning_medevacSilverPerPoint_Desc>Серебро, добавляемое к оплате медэвакуации за каждое очко угрозы. Увеличьте значение, чтобы в поздней игре платили больше.</SAN_Tuning_SAN_OperationsTuning_medevacSilverPerPoint_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver_Desc>Базовое серебро за задание на медэвакуацию.</SAN_Tuning_SAN_OperationsTuning_medevacBaseSilver_Desc>
   <SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare_Section>Шансы происшествий с планером</SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare_Section>
   <SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare>Доля второго пилота планера</SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare>
   <SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare_Desc>Доля навыка пилотирования (по умолчанию — Интеллект) второго по мастерству пассажира, учитываемая в навыке посадки планера. Увеличьте значение, чтобы второй пилот значил больше.</SAN_Tuning_SAN_OperationsTuning_gliderCopilotShare_Desc>
@@ -150,7 +134,7 @@
   <SAN_Tuning_SAN_OperationsTuning_gliderRoughStopSoft_Desc>Шероховатость, добавляемая за каждый объект, когда планер останавливается о другой корпус планера или, если это наш или союзный планер, о что-то наше (оба не разрушены).</SAN_Tuning_SAN_OperationsTuning_gliderRoughStopSoft_Desc>
   <SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Section>Урон от происшествий с планером</SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Section>
   <SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage>Урон от наезда планера</SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage>
-  <SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Desc>Тупой урон, который один раз получает каждый, кто окажется на пути скользящего на посадку планера.</SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Desc>Тупой урон, который один раз получает любой человек или животное на пути скользящего на посадку планера.</SAN_Tuning_SAN_OperationsTuning_gliderRunOverDamage_Desc>
   <SAN_Tuning_SAN_OperationsTuning_gliderRunBuildingDamage>Урон планера по постройкам</SAN_Tuning_SAN_OperationsTuning_gliderRunBuildingDamage>
   <SAN_Tuning_SAN_OperationsTuning_gliderRunBuildingDamage_Desc>Тупой урон, который скользящий на посадку планер наносит каждой постройке на пути; урон идёт по прочности материала: деревянные стены обычно ломаются, сталь и камень выдерживают. Планер останавливается перед тем, что устояло.</SAN_Tuning_SAN_OperationsTuning_gliderRunBuildingDamage_Desc>
   <SAN_Tuning_SAN_OperationsTuning_gliderVehicleRoughKnocks>Ударов по технике при жёсткой посадке</SAN_Tuning_SAN_OperationsTuning_gliderVehicleRoughKnocks>
@@ -192,11 +176,7 @@
   <SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints_Section>Место медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints_Section>
   <SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints>Сила медиков медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints>
   <SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints_Desc>Очки угрозы медиков заказчика, охраняющих пациента на месте медэвакуации. Увеличьте значение, чтобы медики были крепче.</SAN_Tuning_SAN_OperationsTuning_medevacMedicPoints_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_medevacMedicMax>Макс. число медиков медэвакуации</SAN_Tuning_SAN_OperationsTuning_medevacMedicMax>
-  <SAN_Tuning_SAN_OperationsTuning_medevacMedicMax_Desc>Наибольшее число медиков, охраняющих пациента на месте медэвакуации.</SAN_Tuning_SAN_OperationsTuning_medevacMedicMax_Desc>
-  <SAN_Tuning_SAN_OperationsTuning_extractionWaveMax_Section>Прочее по заданиям</SAN_Tuning_SAN_OperationsTuning_extractionWaveMax_Section>
-  <SAN_Tuning_SAN_OperationsTuning_extractionWaveMax>Макс. размер волны при эвакуации</SAN_Tuning_SAN_OperationsTuning_extractionWaveMax>
-  <SAN_Tuning_SAN_OperationsTuning_extractionWaveMax_Desc>Наибольшее число врагов в одной волне на месте эвакуации, какими бы высокими ни были очки.</SAN_Tuning_SAN_OperationsTuning_extractionWaveMax_Desc>
+  <SAN_Tuning_SAN_OperationsTuning_jobClientWeight_Section>Прочее по заданиям</SAN_Tuning_SAN_OperationsTuning_jobClientWeight_Section>
   <SAN_Tuning_SAN_OperationsTuning_jobClientWeight>Предпочтение фракций по заданиям</SAN_Tuning_SAN_OperationsTuning_jobClientWeight>
   <SAN_Tuning_SAN_OperationsTuning_jobClientWeight_Desc>Фракции, спасающие товарищей, предлагают задания на эвакуацию во столько раз чаще остальных. 1 — без предпочтения.</SAN_Tuning_SAN_OperationsTuning_jobClientWeight_Desc>
   <SAN_Tuning_SAN_OperationsTuning_supplyGuardRadius>Дистанция охраны припасов</SAN_Tuning_SAN_OperationsTuning_supplyGuardRadius>
@@ -596,7 +576,7 @@
   <SAN_Tuning_CanopierRaidPlan_commanderJoinsAtMen_Desc>Если в отряде осталось столько бойцов или меньше (не считая командира), командир выходит вперёд и тоже вступает в бой. Увеличьте значение — и он вступит раньше.</SAN_Tuning_CanopierRaidPlan_commanderJoinsAtMen_Desc>
   <SAN_Tuning_CanopierRaidPlan_fireLineDistance_Section>Как они сражаются</SAN_Tuning_CanopierRaidPlan_fireLineDistance_Section>
   <SAN_Tuning_CanopierRaidPlan_fireLineDistance>Дистанция огневого отряда</SAN_Tuning_CanopierRaidPlan_fireLineDistance>
-  <SAN_Tuning_CanopierRaidPlan_fireLineDistance_Desc>На каком расстоянии от наших построек стоит и стреляет огневой отряд (тот, что с пулемётами). Уменьшите значение — он подойдёт ближе.</SAN_Tuning_CanopierRaidPlan_fireLineDistance_Desc>
+  <SAN_Tuning_CanopierRaidPlan_fireLineDistance_Desc>На каком расстоянии от наших построек стоит и стреляет огневой отряд. Уменьшите значение — он подойдёт ближе.</SAN_Tuning_CanopierRaidPlan_fireLineDistance_Desc>
   <SAN_Tuning_CanopierRaidPlan_sniperLineDistance>Дистанция снайперского отряда</SAN_Tuning_CanopierRaidPlan_sniperLineDistance>
   <SAN_Tuning_CanopierRaidPlan_sniperLineDistance_Desc>На каком расстоянии от наших построек стоит и стреляет снайперский отряд. Увеличьте значение — он будет стрелять издалека.</SAN_Tuning_CanopierRaidPlan_sniperLineDistance_Desc>
   <SAN_Tuning_CanopierRaidPlan_sniperKeepDistance>Снайперский отряд держит дистанцию</SAN_Tuning_CanopierRaidPlan_sniperKeepDistance>

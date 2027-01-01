@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Gun_VeyanRevolver_Unique.comps.CompEquippableAbilityReloadable_Canopier.chargeNoun>заряд</SAN_Gun_VeyanRevolver_Unique.comps.CompEquippableAbilityReloadable_Canopier.chargeNoun>
+  <SAN_Gun_VeyanRevolver_Unique.comps.CompEquippableAbilityReloadable_Canopier.cooldownGerund>перезарядка</SAN_Gun_VeyanRevolver_Unique.comps.CompEquippableAbilityReloadable_Canopier.cooldownGerund>
+  <SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.0>револьвер «Веян»</SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.0>
+  <SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.1>револьвер</SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.1>
+  <SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.2>шестизарядник</SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.2>
+  <SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.3>железка</SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.3>
+  <SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.4>курок</SAN_Gun_VeyanRevolver_Unique.comps.CompUniqueWeapon.namerLabels.4>
+  <SAN_Gun_VeyanRevolver_Unique.description>Револьвер «Веян» с индивидуально подогнанными деталями.</SAN_Gun_VeyanRevolver_Unique.description>
+  <SAN_Gun_VeyanRevolver_Unique.label>уникальный револьвер «Веян»</SAN_Gun_VeyanRevolver_Unique.label>
+  <SAN_Gun_VeyanRevolver_Unique.verbs.Verb_ShootCanopier.label>уникальный револьвер «Веян»</SAN_Gun_VeyanRevolver_Unique.verbs.Verb_ShootCanopier.label>
+</LanguageData>

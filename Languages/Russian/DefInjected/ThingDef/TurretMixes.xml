@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_NavraBT42Pawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_NavraBT42Pawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_NavraBT42Pawn.comps.CompRefuelable.fuelLabel>топливо</SAN_NavraBT42Pawn.comps.CompRefuelable.fuelLabel>
+  <SAN_NavraBT42Pawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_NavraBT42Pawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_NavraBT42Pawn.description>Танк с 114-мм башней бронеавтомобиля «Редморта» на корпусе «Навры». Его можно собрать только командой «Заменить башню» на сборочной площадке.\n\nСильные стороны: его снаряды дают широкий разброс и летят далеко, что удобно для обстрела скученной пехоты из-за линии фронта.\nСлабые стороны: тяжёлая башня на маленьком корпусе делает его медленнее бронеавтомобиля. Тонкая броня и медленная перезарядка.\n\nЛоб прочный, а корма — самое слабое место. Внутри едут водитель, наводчик и командир. Внутри перевозится до 30 снарядов; их загружают грузчики. Можно доставить транспортным самолётом или планером. Транспортный самолёт может перевезти только одну машину.</SAN_NavraBT42Pawn.description>
+  <SAN_NavraBT42Pawn.label>танк «Навра-Редморта»</SAN_NavraBT42Pawn.label>
+  <SAN_NavraBT42Pawn.tools.0.label>корпус</SAN_NavraBT42Pawn.tools.0.label>
+  <SAN_NavraBT7Pawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_NavraBT7Pawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_NavraBT7Pawn.comps.CompRefuelable.fuelLabel>топливо</SAN_NavraBT7Pawn.comps.CompRefuelable.fuelLabel>
+  <SAN_NavraBT7Pawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_NavraBT7Pawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_NavraBT7Pawn.description>Танк с 45-мм башней бронеавтомобиля «Ретсетель» на корпусе «Навры». Его можно собрать только командой «Заменить башню» на сборочной площадке.\n\nСильные стороны: быстрее бронеавтомобиля, а из четырёх таких танков его дешевле всех собрать.\nСлабые стороны: тонкая броня.\n\nЛоб прочный, а корма — самое слабое место. Внутри едут водитель, наводчик и командир. Внутри перевозится до 60 снарядов; их загружают грузчики. Можно доставить транспортным самолётом или планером. Транспортный самолёт может перевезти только одну машину.</SAN_NavraBT7Pawn.description>
+  <SAN_NavraBT7Pawn.label>танк «Навра-Ретсетель»</SAN_NavraBT7Pawn.label>
+  <SAN_NavraBT7Pawn.tools.0.label>корпус</SAN_NavraBT7Pawn.tools.0.label>
+  <SAN_NavraSdkfz234Pawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_NavraSdkfz234Pawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_NavraSdkfz234Pawn.comps.CompRefuelable.fuelLabel>топливо</SAN_NavraSdkfz234Pawn.comps.CompRefuelable.fuelLabel>
+  <SAN_NavraSdkfz234Pawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_NavraSdkfz234Pawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_NavraSdkfz234Pawn.description>Танк с 50-мм башней бронеавтомобиля «Кадерсетель» на корпусе «Навры». Его можно собрать только командой «Заменить башню» на сборочной площадке.\n\nСильные стороны: маленький корпус позволяет точно стрелять издалека и быстро уничтожать бронеавтомобили.\nСлабые стороны: тонкая броня, а орудие стреляет медленно, поэтому против пехоты он слаб.\n\nЛоб прочный, а корма — самое слабое место. Внутри едут водитель, наводчик и командир. Внутри перевозится до 48 снарядов; их загружают грузчики. Можно доставить транспортным самолётом или планером. Транспортный самолёт может перевезти только одну машину.</SAN_NavraSdkfz234Pawn.description>
+  <SAN_NavraSdkfz234Pawn.label>танк «Навра-Кадерсетель»</SAN_NavraSdkfz234Pawn.label>
+  <SAN_NavraSdkfz234Pawn.tools.0.label>корпус</SAN_NavraSdkfz234Pawn.tools.0.label>
+  <SAN_NavraStuartPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_NavraStuartPawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_NavraStuartPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_NavraStuartPawn.comps.CompRefuelable.fuelLabel>
+  <SAN_NavraStuartPawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_NavraStuartPawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_NavraStuartPawn.description>Танк с 37-мм башней бронеавтомобиля «Велсетель» на корпусе «Навры». Его можно собрать только командой «Заменить башню» на сборочной площадке.\n\nСильные стороны: быстрее бронеавтомобиля, а орудие и спаренный пулемёт стреляют быстро — силён против пехоты вблизи.\nСлабые стороны: тонкая броня и слабые снаряды.\n\nЛоб прочный, а корма — самое слабое место. Внутри едут водитель, наводчик и командир. Внутри перевозится до 60 снарядов; их загружают грузчики. Можно доставить транспортным самолётом или планером. Транспортный самолёт может перевезти только одну машину.</SAN_NavraStuartPawn.description>
+  <SAN_NavraStuartPawn.label>танк «Навра-Велсетель»</SAN_NavraStuartPawn.label>
+  <SAN_NavraStuartPawn.tools.0.label>корпус</SAN_NavraStuartPawn.tools.0.label>
+  <SAN_PumaNavraPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_PumaNavraPawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_PumaNavraPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_PumaNavraPawn.comps.CompRefuelable.fuelLabel>
+  <SAN_PumaNavraPawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_PumaNavraPawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_PumaNavraPawn.description>Бронеавтомобиль с башней лёгкого танка «Навра». Его можно собрать только командой «Заменить башню» на сборочной площадке.\n\nСильные стороны: два человека могут управлять им и стрелять из него, а сам он чуть быстрее других бронеавтомобилей. Он пробивает борта и корму бронеавтомобилей, а с пехотой справляется пулемётом.\nСлабые стороны: лоб бронеавтомобилей он пробивает с трудом.\n\nЛоб прочный, а корма — самое слабое место. Внутри едут водитель и наводчик, а сверху могут разместиться ещё четверо. Внутри перевозится до 60 снарядов; их загружают грузчики. Можно доставить планером.</SAN_PumaNavraPawn.description>
+  <SAN_PumaNavraPawn.label>бронеавтомобиль «Навра»</SAN_PumaNavraPawn.label>
+  <SAN_PumaNavraPawn.tools.0.label>корпус</SAN_PumaNavraPawn.tools.0.label>
+</LanguageData>

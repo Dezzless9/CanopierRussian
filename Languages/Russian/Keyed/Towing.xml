@@ -15,6 +15,12 @@
   <SAN_Vehicle_MassAboard>На борту и на буксире</SAN_Vehicle_MassAboard>
   <SAN_Vehicle_OutsideArea>Вне разрешённой зоны</SAN_Vehicle_OutsideArea>
   <SAN_Vehicle_CaravanCannotMove>{0} не может двигаться, поэтому не может войти в караван: {1}</SAN_Vehicle_CaravanCannotMove>
+  <SAN_Vehicle_FuelRangeLabel>Топливо техники</SAN_Vehicle_FuelRangeLabel>
+  <SAN_Vehicle_FuelRange>{0} клеток</SAN_Vehicle_FuelRange>
+  <SAN_Vehicle_FuelRangeTip>Насколько далеко техника может уехать на топливе в баках. Чтобы уехать дальше, берите с собой химтопливо.</SAN_Vehicle_FuelRangeTip>
+  <SAN_Vehicle_FuelBarTip>Расход — {0} химтоплива на клетку карты мира. Топлива в баке хватит на {1} клеток.</SAN_Vehicle_FuelBarTip>
+  <SAN_Vehicle_CaravanFuel>Топливо техники: {0}</SAN_Vehicle_CaravanFuel>
+  <SAN_Vehicle_CaravanOutOfFuel>{0}: у {1} закончилось топливо, поэтому караван перешёл на пешую скорость. Загрузите химтопливо, чтобы снова ускориться.</SAN_Vehicle_CaravanOutOfFuel>
   <SAN_Vehicle_CaravanCrewFetch>Экипаж {0} сходит, чтобы собрать груз каравана, и вернётся на борт перед отправлением.</SAN_Vehicle_CaravanCrewFetch>
   <SAN_Vehicle_LoadCannotMove>{0} не может двигаться, поэтому его нельзя погрузить: {1}</SAN_Vehicle_LoadCannotMove>
   <SAN_Vehicle_HullInWay>Здесь стоит техника</SAN_Vehicle_HullInWay>

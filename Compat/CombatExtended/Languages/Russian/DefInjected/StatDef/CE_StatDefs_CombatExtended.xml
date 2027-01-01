@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <SAN_VehicleShootingAccuracy.label>точность стрельбы</SAN_VehicleShootingAccuracy.label>
-  <SAN_VehicleShootingAccuracy.description>Шанс, что орудие техники не промахнётся, на каждую клетку дальности выстрела.</SAN_VehicleShootingAccuracy.description>
+  <SAN_VehicleShootingAccuracy.description>Базовый шанс не промахнуться на каждую клетку дальности выстрела.\n\nНа шанс попасть влияют и многие другие факторы.\n\nПояснение к шансу попадания для любого выстрела можно увидеть, выбрав стрелка и наведя курсор на цель.</SAN_VehicleShootingAccuracy.description>
 </LanguageData>

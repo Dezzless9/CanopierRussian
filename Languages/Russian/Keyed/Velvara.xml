@@ -65,7 +65,7 @@
   <SAN_Velvara_OurTransportHitAll>Наш транспорт получил попадание от вражеской ПВО и тянет за собой дым. Отряд всё равно прыгает.</SAN_Velvara_OurTransportHitAll>
   <SAN_Velvara_OurTransportDownLabel>Наш транспорт сбит</SAN_Velvara_OurTransportDownLabel>
   <SAN_Velvara_OurTransportDownText>{0} получил попадание от вражеской ПВО и упал на этой карте. Самолёт потерян.\n\nОтряд всё равно прыгнул с падающей машины. Людей из кабины ({1} чел.) выбросило вокруг обломков, и {2} из них живы — они ранены, и их нужно быстро доставить к нам.\n\nИз обломков можно добыть немного стали и компонентов.</SAN_Velvara_OurTransportDownText>
-  <SAN_Velvara_AirRaidAlarm>Воздушная тревога: враги идут с неба. Наводчики направляются к зенитным орудиям.</SAN_Velvara_AirRaidAlarm>
+  <SAN_Velvara_AirRaidAlarm>Воздушная тревога: враги идут с неба.</SAN_Velvara_AirRaidAlarm>
   <SAN_Velvara_AlarmLine>Воздушная тревога</SAN_Velvara_AlarmLine>
   <SAN_Velvara_GunnerIs>Наводчик: {0}</SAN_Velvara_GunnerIs>
   <SAN_Velvara_GunnerNoWork>(работа «ПВО» отключена — не придёт)</SAN_Velvara_GunnerNoWork>

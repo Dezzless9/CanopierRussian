@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Bullet_NeranSniper.label>пуля снайперской винтовки «Неран»</SAN_Bullet_NeranSniper.label>
+  <SAN_Gun_NeranSniper.description>Снайперская винтовка с продольно-скользящим затвором, стреляющая тонкой быстрой пулей, которая хорошо пробивает броню. Точно бьёт на большой дистанции, но неточна вблизи. Пуля проходит навылет, поэтому цели при попадании не замедляются.</SAN_Gun_NeranSniper.description>
+  <SAN_Gun_NeranSniper.label>снайперская винтовка «Неран»</SAN_Gun_NeranSniper.label>
+  <SAN_Gun_NeranSniper.verbs.Verb_ShootCanopier.label>снайперская винтовка «Неран»</SAN_Gun_NeranSniper.verbs.Verb_ShootCanopier.label>
+</LanguageData>

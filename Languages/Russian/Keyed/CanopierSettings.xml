@@ -142,4 +142,13 @@
   <SAN_Tuning_Off>Выкл.</SAN_Tuning_Off>
   <SAN_Settings_RaidTag_SAN_Canopier_Commune>Ретар</SAN_Settings_RaidTag_SAN_Canopier_Commune>
   <SAN_Settings_RaidTag_SAN_Canopier_National>Кадерир</SAN_Settings_RaidTag_SAN_Canopier_National>
+  <SAN_Settings_QualityFullShort>Полное</SAN_Settings_QualityFullShort>
+  <SAN_Settings_QualityHalfShort>Половинное</SAN_Settings_QualityHalfShort>
+  <SAN_Settings_Litter>Детей за рождение</SAN_Settings_Litter>
+  <SAN_Settings_LitterDesc>Сколько детей канопирская мать рождает за один раз. Действует со следующего рождения.</SAN_Settings_LitterDesc>
+  <SAN_Settings_LitterOne>Только один</SAN_Settings_LitterOne>
+  <SAN_Settings_LitterOneDesc>Всегда один ребёнок.</SAN_Settings_LitterOneDesc>
+  <SAN_Settings_LitterUpTo>До {0}</SAN_Settings_LitterUpTo>
+  <SAN_Settings_LitterUpToDefault>До {0} (по умолчанию)</SAN_Settings_LitterUpToDefault>
+  <SAN_Settings_LitterShare>{0}: {1}%</SAN_Settings_LitterShare>
 </LanguageData>

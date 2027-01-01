@@ -7,9 +7,9 @@
   <SAN_AirborneTransport_DifferentTargetRequired>Выберите цель, отличную от исходного поселения.</SAN_AirborneTransport_DifferentTargetRequired>
   <SAN_AirborneTransport_OutboundFuelRequired>Для полёта туда и обратно требуется химтопливо: {0}, но загружено только {1}.</SAN_AirborneTransport_OutboundFuelRequired>
   <SAN_AirborneTransport_ParadropComplete>Десантирование завершено. Транспорт возвращается на базу.</SAN_AirborneTransport_ParadropComplete>
-  <SAN_AirborneTransport_NoReturnBase>Не осталось подходящего родного поселения, поэтому транспорт аварийно приземлился прямо в месте высадки.</SAN_AirborneTransport_NoReturnBase>
+  <SAN_AirborneTransport_NoReturnBase>Не осталось подходящего родного поселения, поэтому транспорт не смог вернуться и остался на месте.</SAN_AirborneTransport_NoReturnBase>
   <SAN_AirborneTransport_AircraftMissing>Самолёт воздушного транспорта не удалось найти для обратного рейса, и он был потерян. Пассажиры и груз к тому моменту уже были благополучно выгружены.</SAN_AirborneTransport_AircraftMissing>
-  <SAN_AirborneTransport_ReturnFuelInsufficient>Транспорту не хватило топлива на обратный путь (требуется химтоплива: {0}, загружено: {1}), поэтому он совершил аварийную посадку в месте высадки.</SAN_AirborneTransport_ReturnFuelInsufficient>
+  <SAN_AirborneTransport_ReturnFuelInsufficient>Транспорту не хватило топлива на обратный путь (требуется химтоплива: {0}, загружено: {1}), поэтому он не смог вернуться и остался на месте.</SAN_AirborneTransport_ReturnFuelInsufficient>
   <SAN_AirborneTransport_SetDownAsCaravan>Из-за нехватки топлива транспорт сел на месте и превратился в караван. Заправьте его топливом из груза каравана, чтобы он снова смог лететь.</SAN_AirborneTransport_SetDownAsCaravan>
   <SAN_AirborneTransport_ReturnFuelShortSetDown>Ожидающему транспорту не хватает топлива, чтобы долететь домой (требуется: {0}, загружено: {1}), и он садится на месте.</SAN_AirborneTransport_ReturnFuelShortSetDown>
   <SAN_AirborneTransport_ReturnLegFuelShortSetDown>Транспорту не хватает топлива, чтобы вернуться на базу (требуется: {0}, загружено: {1}), и он садится на месте со всеми людьми и грузом на борту.</SAN_AirborneTransport_ReturnLegFuelShortSetDown>
@@ -21,11 +21,19 @@
   <SAN_AirborneTransport_WildernessTarget>Десантирование в дикую местность</SAN_AirborneTransport_WildernessTarget>
   <SAN_AirborneTransport_ChooseDropCell>Выберите место приземления. Щёлкните правой кнопкой или нажмите Esc, чтобы отменить и вернуться к выбору цели на карте мира.</SAN_AirborneTransport_ChooseDropCell>
   <SAN_AirborneTransport_CancelDropCell>Выбрать другую цель на карте мира</SAN_AirborneTransport_CancelDropCell>
+  <SAN_AirborneTransport_DropHint>Щелчок: задать точку сброса / Удерживайте и тяните: задать направление полёта</SAN_AirborneTransport_DropHint>
+  <SAN_AirborneTransport_DropHintDrag>Отпустите, чтобы задать направление / Правая кнопка: снова выбрать точку</SAN_AirborneTransport_DropHintDrag>
+  <SAN_AirborneTransport_DropHintSettled>Нажмите «Запуск», чтобы вылететь / Правая кнопка: снова выбрать точку</SAN_AirborneTransport_DropHintSettled>
+  <SAN_AirborneTransport_DropLaunch>Запуск</SAN_AirborneTransport_DropLaunch>
+  <SAN_AirborneTransport_DropPickAgain>Выбрать точку заново</SAN_AirborneTransport_DropPickAgain>
+  <SAN_AirborneTransport_DropUnscouted>Это место не разведано. Позиции врагов и зенитных орудий неизвестны.</SAN_AirborneTransport_DropUnscouted>
   <SAN_AirborneTransport_QuestSiteNoPreview>С этим местом связано задание, поэтому его карта заранее не открывается для выбора места приземления. Высадка произойдёт ближе к краю.</SAN_AirborneTransport_QuestSiteNoPreview>
   <SAN_AirborneTransport_TargetMapGenerationFailed>Не удалось сгенерировать карту цели. Выберите другое место на карте мира.</SAN_AirborneTransport_TargetMapGenerationFailed>
   <SAN_AirborneTransport_LaunchStateChanged>Пока выбиралось место приземления, состояние транспорта изменилось, поэтому вылет отменён.</SAN_AirborneTransport_LaunchStateChanged>
   <SAN_AirborneTransport_NoPilotCandidates>Нет колонистов, которых можно назначить пилотом.</SAN_AirborneTransport_NoPilotCandidates>
   <SAN_AirborneTransport_PilotRequired>Перед вылетом транспорта нужно назначить пилота.</SAN_AirborneTransport_PilotRequired>
+  <SAN_AirborneTransport_PilotUnfit>Пилот не в состоянии лететь.</SAN_AirborneTransport_PilotUnfit>
+  <SAN_AirborneTransport_ConfirmLeaveBehind>При переформировании каравана самолёт останется здесь. Всё равно продолжить?</SAN_AirborneTransport_ConfirmLeaveBehind>
   <SAN_AirborneTransport_VisitOrAttackTitle>Десантирование: {0}</SAN_AirborneTransport_VisitOrAttackTitle>
   <SAN_AirborneTransport_VisitOption>Посетить</SAN_AirborneTransport_VisitOption>
   <SAN_AirborneTransport_AttackOption>Атаковать</SAN_AirborneTransport_AttackOption>
@@ -78,6 +86,7 @@
   <SAN_AirborneTransport_VisitNeedsPassengers>Для визита нужен хотя бы один колонист на борту, кроме экипажа, способный возглавить караван (не сбитый с ног, не пленник и не раб). Если караван формировать не из кого, то и груз нести некому.</SAN_AirborneTransport_VisitNeedsPassengers>
   <SAN_AirborneTransport_VisitNoPassengers>На борту не нашлось никого, кто мог бы посетить {0}; самолёт летит домой с грузом.</SAN_AirborneTransport_VisitNoPassengers>
   <SAN_AirborneTransport_NoTank>{0}: бронеавтомобиль нельзя сбросить с транспортного самолёта на парашюте. Бронеавтомобили доставляются только планером. Отмените погрузку, чтобы выгрузить его, а затем загрузите его в планер.</SAN_AirborneTransport_NoTank>
+  <SAN_AirborneTransport_TankLimit>{0}: транспорт перевозит только {1} танк(а) такого типа. Остальные загрузите в планер.</SAN_AirborneTransport_TankLimit>
   <SAN_AirborneTransport_NoForeignVehicle>{0}: эту машину нельзя погрузить в транспорт. Отмените погрузку, чтобы выгрузить её.</SAN_AirborneTransport_NoForeignVehicle>
   <SAN_AirborneTransport_GiftCommand>Отправить подарок</SAN_AirborneTransport_GiftCommand>
   <SAN_AirborneTransport_GiftCommandDesc>Отправить предметы, людей и животных на борту в поселение другой фракции в качестве подарка. Транспорт не садится: он сбрасывает подарок на парашютах и возвращается туда, откуда вылетел. Всё и все на борту, кроме пилота и второго пилота, будут отданы; отданные люди не вернутся. Расходует топливо на путь туда и обратно.</SAN_AirborneTransport_GiftCommandDesc>
@@ -100,10 +109,10 @@
   <SAN_Scout_NotHostile>Разведывательный полёт достиг цели, но эта фракция больше не враг, поэтому он поворачивает назад без разведки.</SAN_Scout_NotHostile>
   <SAN_Scout_Gone>Разведывательный полёт достиг цели, но базы для разведки уже не осталось.</SAN_Scout_Gone>
   <SAN_Scout_Call>Разведывательный полёт</SAN_Scout_Call>
-  <SAN_Scout_CallDesc>Воздушный транспорт пролетает над {0}, имея на борту только пилота и второго пилота, разведывает объект за один проход и возвращается домой. Он не садится, и отряд на борту не нужен.\n\nРазведанная база не устраивает засаду, когда вы высаживаетесь на неё. Шанс успеха, время ожидания, а также рост бдительности и потеря доброжелательности при неудаче определяются правилами мода Evolving Enemy Strongholds.</SAN_Scout_CallDesc>
+  <SAN_Scout_CallDesc>Воздушный транспорт пролетает над {0}, имея на борту только пилота и второго пилота, разведывает объект за один проход и возвращается домой. Он не садится, и отряд на борту не нужен.\n\nРазведанная база не устраивает засаду, когда вы высаживаетесь на неё. Когда вы высаживаетесь на разведанную базу, показываются позиции врагов и радиус действия её зенитных орудий. Шанс успеха, время ожидания, а также рост бдительности и потеря доброжелательности при неудаче определяются правилами мода Evolving Enemy Strongholds.</SAN_Scout_CallDesc>
   <SAN_Scout_AlreadyBooked>Разведывательный полёт к этой базе уже забронирован или уже в воздухе</SAN_Scout_AlreadyBooked>
   <SAN_Scout_ScoutedTag>разведано · происшествие при приземлении −{0} п.п.</SAN_Scout_ScoutedTag>
-  <SAN_Scout_CallDescOwn>Воздушный транспорт пролетает над {0}, имея на борту только пилота и второго пилота, за один проход проводит разведку и возвращается домой. Он не садится, и отряд на борту не нужен.\n\nЕсли всё удастся, придёт разведдонесение (гарнизон, бронеавтомобили, орудия), а в течение {2} дн. происшествие при приземлении при высадке на эту базу будет менее вероятным на {1} п.п. Если не удастся, нас заметят.</SAN_Scout_CallDescOwn>
+  <SAN_Scout_CallDescOwn>Воздушный транспорт пролетает над {0}, имея на борту только пилота и второго пилота, за один проход проводит разведку и возвращается домой. Он не садится, и отряд на борту не нужен.\n\nЕсли всё удастся, придёт разведдонесение (гарнизон, бронеавтомобили, орудия), а в течение {2} дн. происшествие при приземлении при высадке на эту базу будет менее вероятным на {1} п.п. Когда вы высаживаетесь на разведанную базу, показываются позиции врагов и радиус действия её зенитных орудий. Если не удастся, нас заметят.</SAN_Scout_CallDescOwn>
   <SAN_Scout_UnderGuns>Зенитных орудий: {0} — шанс успеха −{1} п.п. Если проход не удастся, каждое орудие поражает обнаруженный самолёт с шансом {2}, и тот возвращается домой, теряя по {3} ед. прочности за каждое попадание (но никогда не погибает).</SAN_Scout_UnderGuns>
   <SAN_Scout_Flak>Замеченный над {0} самолёт {1} попал под зенитный огонь. Прочность −{2}. По возвращении домой ему потребуется ремонт.</SAN_Scout_Flak>
   <SAN_Scout_OwnFresh>уже разведано — действует {0} дн.</SAN_Scout_OwnFresh>
@@ -112,6 +121,7 @@
   <SAN_Scout_OwnReportLabel>Разведдонесение: {0}</SAN_Scout_OwnReportLabel>
   <SAN_Scout_OwnReportText>Наш транспорт пролетел над {0} ({1}) и осмотрел базу.</SAN_Scout_OwnReportText>
   <SAN_Scout_OwnReportGarrison>гарнизон около {0} (оценка)</SAN_Scout_OwnReportGarrison>
+  <SAN_Scout_OwnReportBesiegers>осаждающих около {0} (оценка)</SAN_Scout_OwnReportBesiegers>
   <SAN_Scout_OwnReportGarrisonUnknown>гарнизон подсчитать не удалось</SAN_Scout_OwnReportGarrisonUnknown>
   <SAN_Scout_OwnReportTanks>фракция использует бронеавтомобили — возможна техника</SAN_Scout_OwnReportTanks>
   <SAN_Scout_OwnReportGuns>возможны орудийные позиции, например миномёты</SAN_Scout_OwnReportGuns>

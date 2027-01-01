@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <SAN_Research_AirborneTransport.description>Позволяет построить воздушный транспорт, способный десантировать войска и грузы на большие расстояния и возвращаться на базу.</SAN_Research_AirborneTransport.description>
   <SAN_Research_AirborneTransport.label>воздушный транспорт</SAN_Research_AirborneTransport.label>
   <SAN_Research_AuxiliaryFuelTanks.description>Установить в фюзеляж воздушного транспорта вспомогательные топливные системы, чтобы ещё на ступень повысить эффективность расхода топлива.</SAN_Research_AuxiliaryFuelTanks.description>
   <SAN_Research_AuxiliaryFuelTanks.label>дополнительные топливные баки</SAN_Research_AuxiliaryFuelTanks.label>
-  <SAN_Research_CommuneGuns.description>Позволяет получить чертежи основного стрелкового оружия Ретара: винтовки «Рети» и пистолета-пулемёта «Реда».</SAN_Research_CommuneGuns.description>
+  <SAN_Research_CommuneGuns.description>Позволяет получить чертежи основного стрелкового оружия Ретара: винтовки «Рети», пистолетов-пулемётов «Реда» и «Доран», револьвера «Веян» и снайперской винтовки «Аверан».</SAN_Research_CommuneGuns.description>
   <SAN_Research_CommuneGuns.label>чертежи оружия Ретара</SAN_Research_CommuneGuns.label>
   <SAN_Research_FactionTanks.description>Позволяет получить чертежи трёх башен Ретара и Кадерира, устанавливаемых на корпус десантного бронеавтомобиля: 45-мм «Ретсетель», 114-мм «Редморта» и 50-мм «Кадерсетель».</SAN_Research_FactionTanks.description>
   <SAN_Research_FactionTanks.label>чертежи башен фракций</SAN_Research_FactionTanks.label>
@@ -16,11 +16,13 @@
   <SAN_Research_Glider.label>штурмовой планер</SAN_Research_Glider.label>
   <SAN_Research_Kettenkrad.description>Позволяет построить «Варан» — компактный воздушный полугусеничный тягач для быстрой переброски лёгкой артиллерии, боеприпасов и небольших отрядов по полю боя.</SAN_Research_Kettenkrad.description>
   <SAN_Research_Kettenkrad.label>тягач «Варан»</SAN_Research_Kettenkrad.label>
-  <SAN_Research_Locust.description>Позволяет построить «Велсетель» — бронеавтомобиль с 37-мм орудием, доставляемый на поле боя планером, — и снаряды для него.</SAN_Research_Locust.description>
+  <SAN_Research_LightTank.description>Позволяет построить «Навру» — лёгкий и быстрый двухместный танк — и снаряды для него. Воздушный транспорт может перевезти один такой танк и сбросить его на парашюте.</SAN_Research_LightTank.description>
+  <SAN_Research_LightTank.label>лёгкий танк</SAN_Research_LightTank.label>
+  <SAN_Research_Locust.description>Позволяет построить «Велсетель» — бронеавтомобиль с 37-мм орудием, доставляемый на поле боя планером.</SAN_Research_Locust.description>
   <SAN_Research_Locust.label>десантный бронеавтомобиль</SAN_Research_Locust.label>
   <SAN_Research_LongRangeNavigation.description>Позволяет освоить расчёт маршрутов с учётом ветра и высоты, снижая расход топлива воздушного транспорта и увеличивая радиус действия.</SAN_Research_LongRangeNavigation.description>
   <SAN_Research_LongRangeNavigation.label>дальняя навигация</SAN_Research_LongRangeNavigation.label>
-  <SAN_Research_NationalGuns.description>Позволяет получить чертежи основного стрелкового оружия Кадерира: винтовки «Кадери», штурмовой винтовки «Дерен» и пулемёта «Кайла».</SAN_Research_NationalGuns.description>
+  <SAN_Research_NationalGuns.description>Позволяет получить чертежи основного стрелкового оружия Кадерира: винтовки «Кадери», штурмовой винтовки «Дерен», пулемёта «Кайла», пистолета-пулемёта «Нела» и снайперской винтовки «Неран».</SAN_Research_NationalGuns.description>
   <SAN_Research_NationalGuns.label>чертежи оружия Кадерира</SAN_Research_NationalGuns.label>
   <SAN_Research_Radio.description>Восстанавливает основы разрозненной десантной доктрины канопиров и полевой связи. Служит фундаментом для всех последующих исследований воздушной техники и операций.</SAN_Research_Radio.description>
   <SAN_Research_Radio.label>основы десанта</SAN_Research_Radio.label>

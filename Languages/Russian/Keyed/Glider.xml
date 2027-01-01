@@ -5,7 +5,7 @@
   <SAN_Glider_Unlink>Отцепить</SAN_Glider_Unlink>
   <SAN_Glider_UnlinkDesc>Отцепиться от самолёта.</SAN_Glider_UnlinkDesc>
   <SAN_Glider_Launch>Начать штурм</SAN_Glider_Launch>
-  <SAN_Glider_LaunchDesc>Отбуксируйте к цели прицепленные планеры ({0} шт.) и отцепите их над ней. Обратного пути нет — всем, кто приземлится, придётся идти обратно в зону действия небесного крюка.\n\nКаждый планер приземляется по отдельному броску; управляет им тот, кто на борту.</SAN_Glider_LaunchDesc>
+  <SAN_Glider_LaunchDesc>Отбуксируйте прицепленные планеры ({0} шт.). Если цель в пределах дальности полёта транспорта туда и обратно, их отцепляют над ней; если дальше — транспорт летит так далеко, откуда ещё может вернуться, отцепляет их там, и дальше они планируют сами. Обратного пути нет — всем, кто приземлится за пределами дальности туда и обратно, придётся идти обратно в зону действия небесного крюка.\n\nКаждый планер приземляется по отдельному броску; управляет им тот, кто на борту.</SAN_Glider_LaunchDesc>
   <SAN_Glider_TransportCooldown>Самолёт ещё не может снова лететь ({0})</SAN_Glider_TransportCooldown>
   <SAN_Glider_TransportHoldNotEmpty>На транспорте есть кто-то, кроме экипажа, или кто-то ещё назначен на погрузку — сначала разгрузите его или отмените погрузку</SAN_Glider_TransportHoldNotEmpty>
   <SAN_Glider_OutOfRange>Вне дальности планера</SAN_Glider_OutOfRange>
@@ -19,9 +19,9 @@
   <SAN_Glider_CrewShort>Экипаж {0}/{1}</SAN_Glider_CrewShort>
   <SAN_Glider_LandingOdds>Удачная {0}% / жёсткая {1}% / разбиться {2}% (на открытом грунте — хуже среди деревьев и построек)</SAN_Glider_LandingOdds>
   <SAN_Glider_LandedClean>Планер сел чисто</SAN_Glider_LandedClean>
-  <SAN_Glider_LandedRough>Планер сел жёстко — люди пострадали</SAN_Glider_LandedRough>
+  <SAN_Glider_LandedRough>Планер сел жёстко — всех на борту тошнит, а некоторые могут пострадать</SAN_Glider_LandedRough>
   <SAN_Glider_LandedWreck>Планер разбился — люди тяжело ранены</SAN_Glider_LandedWreck>
-  <SAN_Glider_ParadropLocked>Самолёт, буксирующий планер, не может лететь на десантирование</SAN_Glider_ParadropLocked>
+  <SAN_Glider_ParadropLocked>Самолёт с прицепленным планером может летать только на буксировке планеров. Отцепите планер, чтобы выполнить другой полёт.</SAN_Glider_ParadropLocked>
   <SAN_Glider_TransportNoPilot>Самолёту не назначен пилот</SAN_Glider_TransportNoPilot>
   <SAN_Glider_TransportNoFuel>Самолёту не хватает топлива</SAN_Glider_TransportNoFuel>
   <SAN_Glider_NoneHitched>Позади него ничего не прицеплено</SAN_Glider_NoneHitched>

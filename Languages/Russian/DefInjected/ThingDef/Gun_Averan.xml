@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Bullet_AveranSniper.label>пуля снайперской винтовки «Аверан»</SAN_Bullet_AveranSniper.label>
+  <SAN_Gun_AveranSniper.description>Снайперская винтовка с продольно-скользящим затвором, стреляющая тяжёлой пулей. Бьёт дальше, а цели при попадании ненадолго замедляются. Прицеливание занимает много времени, а вблизи винтовка неточна.</SAN_Gun_AveranSniper.description>
+  <SAN_Gun_AveranSniper.label>снайперская винтовка «Аверан»</SAN_Gun_AveranSniper.label>
+  <SAN_Gun_AveranSniper.verbs.Verb_ShootCanopier.label>снайперская винтовка «Аверан»</SAN_Gun_AveranSniper.verbs.Verb_ShootCanopier.label>
+</LanguageData>

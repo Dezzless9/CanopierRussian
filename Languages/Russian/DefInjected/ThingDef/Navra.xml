@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_NavraGun.description>7,92-мм противотанковое ружьё лёгкого танка «Навра».</SAN_NavraGun.description>
+  <SAN_NavraGun.label>7,92-мм противотанковое ружьё</SAN_NavraGun.label>
+  <SAN_NavraGun.verbs.Verb_ShootTank.label>7,92-мм противотанковое ружьё</SAN_NavraGun.verbs.Verb_ShootTank.label>
+  <SAN_NavraOrder.description>Собрать один лёгкий танк «Навра». Экипаж — два человека: водитель и наводчик.\n\nСильные стороны: на него уходит мало материалов, и он движется быстрее бронеавтомобилей. Его противотанковое ружьё пробивает борта и корму бронеавтомобилей, а пулемёт справляется с пехотой.\nСлабые стороны: тонкая броня, а лоб бронеавтомобилей он пробивает с трудом.\n\nЕго можно разместить только в центре сборочной площадки. После завершения танк встаёт на площадке. Снаряды для него нужно изготовить и зарядить отдельно.</SAN_NavraOrder.description>
+  <SAN_NavraOrder.label>лёгкий танк «Навра»</SAN_NavraOrder.label>
+  <SAN_NavraPawn.comps.CompRefuelable.fuelGizmoLabel>химтопливо</SAN_NavraPawn.comps.CompRefuelable.fuelGizmoLabel>
+  <SAN_NavraPawn.comps.CompRefuelable.fuelLabel>топливо</SAN_NavraPawn.comps.CompRefuelable.fuelLabel>
+  <SAN_NavraPawn.comps.CompRefuelable.outOfFuelMessage>нет топлива</SAN_NavraPawn.comps.CompRefuelable.outOfFuelMessage>
+  <SAN_NavraPawn.description>Лёгкий танк, который доставляют транспортным самолётом или планером, с противотанковым ружьём и пулемётом. «Навра» означает «перемещение с места на место».\n\nСильные стороны: на него уходит мало материалов, и он движется быстрее бронеавтомобилей. Его противотанковое ружьё пробивает борта и корму бронеавтомобилей, а пулемёт справляется с пехотой.\nСлабые стороны: тонкая броня, а лоб бронеавтомобилей он пробивает с трудом.\n\nЛоб прочный, а корма — самое слабое место. Внутри едут водитель и наводчик. Внутри перевозится до 60 снарядов; их загружают грузчики. Транспортный самолёт может перевезти только одну машину.</SAN_NavraPawn.description>
+  <SAN_NavraPawn.label>лёгкий танк «Навра»</SAN_NavraPawn.label>
+  <SAN_NavraPawn.tools.0.label>корпус</SAN_NavraPawn.tools.0.label>
+  <SAN_Projectile_NavraGun.label>7,92-мм бронебойный снаряд</SAN_Projectile_NavraGun.label>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SAN_Gun_NelaSMG.description>Пистолет-пулемёт, который стреляет медленно, но слабо отдаёт. Бьёт чуть дальше пистолета-пулемёта «Доран», однако вблизи слабее.</SAN_Gun_NelaSMG.description>
+  <SAN_Gun_NelaSMG.label>пистолет-пулемёт «Нела»</SAN_Gun_NelaSMG.label>
+  <SAN_Gun_NelaSMG.verbs.Verb_ShootCanopier.label>пистолет-пулемёт «Нела»</SAN_Gun_NelaSMG.verbs.Verb_ShootCanopier.label>
+</LanguageData>
