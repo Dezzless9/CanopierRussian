@@ -23,7 +23,7 @@
     <li>Nals.FacialAnimation</li>
     <li>Mlie.ShowMeYourHands</li>
   </loadAfter>
-  <description>Неофициальный русский перевод Canopier для RimWorld 1.7. Нужны оригинальный Canopier и Harmony; Biotech, Odyssey, Ideology и Combat Extended поддерживаются, если включены.
+  <description>Неофициальный русский перевод Canopier для RimWorld 1.7. Нужны оригинальный Canopier и Harmony. Biotech, Odyssey, Ideology и Combat Extended рекомендуются: без них перевод работает, а с ними переведены и их строки.
 
 Перевод выполнен с помощью ИИ. Заметили ошибку или опечатку? Напишите в комментариях.</description>
 </ModMetaData>
